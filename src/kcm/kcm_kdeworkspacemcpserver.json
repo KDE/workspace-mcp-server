@@ -1,0 +1,9 @@
+{
+    "KPlugin": {
+        "Description": "Configuration of KDE Workspace MCP Server",
+        "Icon": "preferences-desktop",
+        "Name": "KDE Workspace MCP Server"
+    },
+    "X-KDE-Keywords": "MCP,AI,LLM,Workspace",
+    "X-KDE-Weight": 700
+}
