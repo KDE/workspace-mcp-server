@@ -12,8 +12,9 @@ if(USE_MOLD_LINKER AND NOT DEFINED CMAKE_LINKER_TYPE)
     endif()
 endif()
 
-set(KF_MIN_VERSION "6.20.0")
-set(QT_REQUIRED_VERSION "6.9.0")
+set(KF_MIN_VERSION "6.30.0")
+set(QT_REQUIRED_VERSION "6.10.0")
+set(KTEXTADDONS_MIN_VERSION "2.3.0")
 
 find_package(ECM ${KF_MIN_VERSION} CONFIG REQUIRED)
 set(CMAKE_MODULE_PATH ${ECM_MODULE_PATH})
@@ -94,8 +95,10 @@ endif()
 
 find_package(Qt6 ${QT_REQUIRED_VERSION} CONFIG REQUIRED Core)
 
+find_package(KF6TextAutoGenerateTextMcpProtocolCore ${KTEXTADDONS_MIN_VERSION} CONFIG REQUIRED)
+
 ecm_set_disabled_deprecation_versions(QT 6.12.0
-    KF 6.21.0
+    KF 6.32.0
 )
 
 option(USE_UNITY_CMAKE_SUPPORT "Use UNITY cmake support (speedup compile time)" OFF)
