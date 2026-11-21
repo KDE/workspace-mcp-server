@@ -144,4 +144,10 @@ ecm_qt_install_logging_categories(EXPORT KDEWORKSPACEMCP FILE kdeworkspacemcp.ca
 
 ki18n_install(po)
 
+if(GIT_SOURCE_TARBALL)
+    if(DEFINED kde_configure_git_pre_commit_hook)
+        kde_configure_git_pre_commit_hook(CHECKS CLANG_FORMAT)
+    endif()
+endif()
+
 ecm_feature_summary(WHAT ALL FATAL_ON_MISSING_REQUIRED_PACKAGES)
