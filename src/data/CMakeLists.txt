@@ -2,3 +2,4 @@
 # SPDX-License-Identifier: BSD-3-Clause
 
 install(FILES org.kde.kdeworkspacemcp.desktop DESTINATION ${KDE_INSTALL_AUTOSTARTDIR})
+install(FILES kdeworkspacemcp.notifyrc DESTINATION ${KDE_INSTALL_KNOTIFYRCDIR})
