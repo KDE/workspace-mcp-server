@@ -14,6 +14,14 @@ target_sources(
         main.cpp
         kdeworkspacemcpprotocolmanager.h
         kdeworkspacemcpprotocolmanager.cpp
+        common/toolbase.h
+        common/toolbase.cpp
+        virtualdesktop/virtualdesktopdbus.h
+        virtualdesktop/virtualdesktopdbus.cpp
+        virtualdesktop/virtualdesktopcounttool.h
+        virtualdesktop/virtualdesktopcounttool.cpp
+        virtualdesktop/setvirtualdesktopcounttool.h
+        virtualdesktop/setvirtualdesktopcounttool.cpp
 )
 
 target_link_libraries(
@@ -24,6 +32,7 @@ target_link_libraries(
     KF6::ConfigCore
     KF6::Crash
     KF6::DBusAddons
+    KF6::Notifications
     Qt::DBus
 )
 

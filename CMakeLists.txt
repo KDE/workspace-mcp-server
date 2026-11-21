@@ -112,6 +112,7 @@ find_package(
         Config
         Crash
         DBusAddons
+        Notifications
 )
 
 find_package(KF6TextAutoGenerateTextMcpProtocolCore ${KTEXTADDONS_MIN_VERSION} CONFIG REQUIRED)
@@ -137,6 +138,7 @@ if(BUILD_TESTING)
 endif()
 
 add_subdirectory(src)
+add_subdirectory(data)
 
 ecm_qt_install_logging_categories(EXPORT KDEWORKSPACEMCP FILE kdeworkspacemcp.categories DESTINATION ${KDE_INSTALL_LOGGINGCATEGORIESDIR})
 
