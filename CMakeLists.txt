@@ -93,7 +93,26 @@ if(GIT_SOURCE_TARBALL)
     endif()
 endif()
 
-find_package(Qt6 ${QT_REQUIRED_VERSION} CONFIG REQUIRED Core)
+find_package(
+    Qt6
+    ${QT_REQUIRED_VERSION}
+    CONFIG
+    REQUIRED
+        Core
+        DBus
+)
+
+find_package(
+    KF6
+    ${KF_MIN_VERSION}
+    REQUIRED
+    COMPONENTS
+        I18n
+        CoreAddons
+        Config
+        Crash
+        DBusAddons
+)
 
 find_package(KF6TextAutoGenerateTextMcpProtocolCore ${KTEXTADDONS_MIN_VERSION} CONFIG REQUIRED)
 
@@ -116,5 +135,11 @@ if(BUILD_TESTING)
     find_package(Qt6 ${QT_REQUIRED_VERSION} CONFIG REQUIRED Test)
     add_definitions(-DBUILD_TESTING)
 endif()
+
+add_subdirectory(src)
+
+ecm_qt_install_logging_categories(EXPORT KDEWORKSPACEMCP FILE kdeworkspacemcp.categories DESTINATION ${KDE_INSTALL_LOGGINGCATEGORIESDIR})
+
+ki18n_install(po)
 
 ecm_feature_summary(WHAT ALL FATAL_ON_MISSING_REQUIRED_PACKAGES)

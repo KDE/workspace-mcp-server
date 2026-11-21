@@ -1,0 +1,34 @@
+# SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+# SPDX-License-Identifier: BSD-3-Clause
+add_definitions(-DTRANSLATION_DOMAIN=\"kdeworkspacemcp\")
+
+add_executable(kdeworkspacemcp)
+target_compile_definitions(kdeworkspacemcp PRIVATE KDE_WORKSPACE_MCP_VERSION="${PROJECT_VERSION}")
+ecm_qt_declare_logging_category(kdeworkspacemcp HEADER kdeworkspacemcp_debug.h IDENTIFIER KDE_WORKSPACE_MCP_LOG
+    CATEGORY_NAME org.kde.kdeworkspacemcp DESCRIPTION "kde workspace mcp" EXPORT KDEWORKSPACEMCP
+)
+
+target_sources(
+    kdeworkspacemcp
+    PRIVATE
+        main.cpp
+        kdeworkspacemcpprotocolmanager.h
+        kdeworkspacemcpprotocolmanager.cpp
+)
+
+target_link_libraries(
+    kdeworkspacemcp
+    KF6::TextAutoGenerateTextMcpProtocolCore
+    KF6::I18n
+    KF6::CoreAddons
+    KF6::ConfigCore
+    KF6::Crash
+    KF6::DBusAddons
+    Qt::DBus
+)
+
+install(
+    TARGETS
+        kdeworkspacemcp
+        ${KDE_INSTALL_TARGETS_DEFAULT_ARGS}
+)

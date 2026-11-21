@@ -1,0 +1,84 @@
+/*
+   SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+
+   SPDX-License-Identifier: GPL-2.0-or-later
+*/
+
+#include "kdeworkspacemcpprotocolmanager.h"
+#include <KConfigGroup>
+#include <KLocalizedString>
+#include <KSharedConfig>
+#include <QCoreApplication>
+#include <QUrl>
+#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerUtils>
+#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolSettings>
+
+using namespace Qt::Literals::StringLiterals;
+
+namespace
+{
+constexpr int toolsPageSize = 50;
+}
+
+KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
+    : TextAutoGenerateTextMcpProtocolCore::McpProtocolServerProtocolManager{
+          TextAutoGenerateTextMcpProtocolCore::McpProtocolPlugin::TransportType::StreamableHttp,
+          parent}
+{
+    TextAutoGenerateTextMcpProtocolCore::McpProtocolImplementation serverInfo;
+    serverInfo.setName(u"kde_workspace_mcp_protocol"_s);
+    serverInfo.setVersion(u"1.0"_s);
+    setServerInfo(serverInfo);
+    setInstructions(i18n("Manage the KDE workspace"));
+    setToolsPageSize(toolsPageSize);
+}
+
+KdeWorkspaceMcpProtocolManager::~KdeWorkspaceMcpProtocolManager() = default;
+
+bool KdeWorkspaceMcpProtocolManager::start(const QString &url)
+{
+    if (url.isEmpty()) {
+        const KConfigGroup group(KSharedConfig::openConfig(u"kdeworkspacemcprc"_s), u"General"_s);
+        if (!group.readEntry("Enabled", false)) {
+            return false;
+        }
+        loadSettingsAndStart();
+    } else {
+        mUrlFromCommandLine = true;
+        TextAutoGenerateTextMcpProtocolCore::McpProtocolSettings settings;
+        settings.setServerUrl(QUrl(url));
+        setSettings(settings);
+        McpProtocolServerProtocolManager::start();
+    }
+    return true;
+}
+
+void KdeWorkspaceMcpProtocolManager::loadSettingsAndStart()
+{
+    const KSharedConfigPtr config = KSharedConfig::openConfig(u"kdeworkspacemcprc"_s);
+    TextAutoGenerateTextMcpProtocolCore::McpProtocolServerUtils::loadSettings(config,
+                                                                              this,
+                                                                              [this](const TextAutoGenerateTextMcpProtocolCore::McpProtocolSettings &settings) {
+                                                                                  setSettings(settings);
+                                                                                  McpProtocolServerProtocolManager::start();
+                                                                              });
+}
+
+void KdeWorkspaceMcpProtocolManager::reload()
+{
+    // --url given on command line: config file is not used
+    if (mUrlFromCommandLine) {
+        return;
+    }
+    const KSharedConfigPtr config = KSharedConfig::openConfig(u"kdeworkspacemcprc"_s);
+    config->reparseConfiguration();
+    const KConfigGroup group(config, u"General"_s);
+    stop();
+    if (!group.readEntry("Enabled", false)) {
+        QCoreApplication::quit();
+        return;
+    }
+    loadSettingsAndStart();
+}
+
+#include "moc_kdeworkspacemcpprotocolmanager.cpp"
