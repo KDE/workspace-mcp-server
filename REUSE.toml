@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "kde-workspace-mcp"
+SPDX-PackageSupplier = "Montel Laurent <montel@kde.org>"
+SPDX-PackageDownloadLocation = "https://invent.kde.org/utils/kde-workspace-mcp"
+
+[[annotations]]
+path = ["src/kcm/kcm_kdeworkspacemcpserver.json"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "none"
+SPDX-License-Identifier = "CC0-1.0"
