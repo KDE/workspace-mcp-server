@@ -19,6 +19,8 @@ MCP protocol library.
 - `set_virtual_desktop_count` (destructive): change the number of virtual
   desktops (`count`, from 1 to 25). Desktops are added or removed at the
   end; windows on removed desktops are moved to the remaining ones.
+- `switch_virtual_desktop`: make a virtual desktop the current one
+  (`desktop`, numbered from 1 as listed by `virtual_desktop_count`).
 
 ## Confirmation
 

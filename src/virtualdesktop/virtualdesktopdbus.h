@@ -38,4 +38,5 @@ struct State {
 
 [[nodiscard]] QDBusPendingCall createDesktop(uint position, const QString &name);
 [[nodiscard]] QDBusPendingCall removeDesktop(const QString &id);
+[[nodiscard]] QDBusPendingCall setCurrentDesktop(const QString &id);
 }

@@ -7,6 +7,7 @@
 #include <QDBusArgument>
 #include <QDBusConnection>
 #include <QDBusMessage>
+#include <QDBusVariant>
 
 using namespace Qt::Literals::StringLiterals;
 namespace
@@ -62,5 +63,12 @@ QDBusPendingCall VirtualDesktopDBus::removeDesktop(const QString &id)
 {
     QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, u"removeDesktop"_s);
     message.setArguments({id});
+    return QDBusConnection::sessionBus().asyncCall(message);
+}
+
+QDBusPendingCall VirtualDesktopDBus::setCurrentDesktop(const QString &id)
+{
+    QDBusMessage message = QDBusMessage::createMethodCall(service, path, u"org.freedesktop.DBus.Properties"_s, u"Set"_s);
+    message.setArguments({interface, u"current"_s, QVariant::fromValue(QDBusVariant(id))});
     return QDBusConnection::sessionBus().asyncCall(message);
 }

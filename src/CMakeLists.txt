@@ -22,6 +22,8 @@ target_sources(
         virtualdesktop/virtualdesktopcounttool.cpp
         virtualdesktop/setvirtualdesktopcounttool.h
         virtualdesktop/setvirtualdesktopcounttool.cpp
+        virtualdesktop/switchvirtualdesktoptool.h
+        virtualdesktop/switchvirtualdesktoptool.cpp
 )
 
 target_link_libraries(
