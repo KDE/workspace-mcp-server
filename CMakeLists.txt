@@ -4,6 +4,10 @@ cmake_minimum_required(VERSION 3.29)
 
 project(kde-workspace-mcp VERSION 0.1.0 LANGUAGES CXX)
 
+if(NOT CMAKE_SYSTEM_NAME STREQUAL "Linux")
+    message(FATAL_ERROR "kde-workspace-assist only supports Linux for the moment.")
+endif()
+
 option(USE_MOLD_LINKER "Use the mold linker when available (much faster link times)" ON)
 if(USE_MOLD_LINKER AND NOT DEFINED CMAKE_LINKER_TYPE)
     find_program(MOLD_EXECUTABLE mold)
