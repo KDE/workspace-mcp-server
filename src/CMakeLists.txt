@@ -36,7 +36,6 @@ target_link_libraries(
     KF6::ConfigCore
     KF6::Crash
     KF6::DBusAddons
-    KF6::Notifications
     Qt::DBus
 )
 

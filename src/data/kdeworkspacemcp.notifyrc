@@ -1,9 +1,0 @@
-[Global]
-IconName=preferences-desktop
-Name=KdeWorkspaceMcp
-Comment=Notification
-
-[Event/Mcp-Tool-Confirmation]
-Name=MCP Tool Asks Confirmation
-Action=Popup
-Urgency=Normal

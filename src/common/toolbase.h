@@ -5,19 +5,14 @@
 */
 #pragma once
 
-#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerTool>
+#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerConfirmationTool>
 
-class ToolBase : public TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool
+class ToolBase : public TextAutoGenerateTextMcpProtocolCore::McpProtocolServerConfirmationTool
 {
 public:
     ToolBase();
     ~ToolBase() override;
 
-    void call(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call) final;
-
 protected:
-    [[nodiscard]] virtual bool askModify() const;
-
-private:
-    virtual void doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call) = 0;
+    [[nodiscard]] bool askModify() const override;
 };

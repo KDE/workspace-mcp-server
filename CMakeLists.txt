@@ -18,7 +18,7 @@ endif()
 
 set(KF_MIN_VERSION "6.30.0")
 set(QT_REQUIRED_VERSION "6.10.0")
-set(KTEXTADDONS_MIN_VERSION "2.3.45")
+set(KTEXTADDONS_MIN_VERSION "2.3.46")
 
 find_package(ECM ${KF_MIN_VERSION} CONFIG REQUIRED)
 set(CMAKE_MODULE_PATH ${ECM_MODULE_PATH})
@@ -151,7 +151,6 @@ find_package(
         Config
         Crash
         DBusAddons
-        Notifications
         KCMUtils
 )
 

@@ -29,7 +29,9 @@ MCP protocol library.
 Tools that modify the workspace ask for confirmation through a persistent
 notification showing the tool name and its arguments. The call is refused
 when the user rejects or dismisses the notification, or after 60 seconds
-without an answer. Only one confirmation can be pending at a time.
+without an answer. Only one notification is shown at a time: other calls
+wait their turn. The notification event is provided by KTextAddons
+(`textautogeneratetextmcpprotocol.notifyrc`).
 
 Read-only tools never ask for confirmation. Confirmation can be disabled
 with `AskModify=false` in the `[General]` group of `kdeworkspacemcprc`.
@@ -57,8 +59,8 @@ Debug output uses the `org.kde.kdeworkspacemcp` logging category.
 - Linux or FreeBSD
 - Qt >= 6.10 (Core, DBus, Widgets)
 - KDE Frameworks >= 6.30 (I18n, CoreAddons, Config, Crash, DBusAddons,
-  Notifications, KCMUtils)
-- KTextAddons >= 2.3.45 (TextAutoGenerateTextMcpProtocolCore and
+  KCMUtils)
+- KTextAddons >= 2.3.46 (TextAutoGenerateTextMcpProtocolCore and
   TextAutoGenerateTextMcpProtocolWidgets)
 - KWin (for virtual desktop tools)
 
