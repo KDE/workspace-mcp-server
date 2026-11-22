@@ -171,6 +171,12 @@ if(BUILD_TESTING)
     add_definitions(-DBUILD_TESTING)
 endif()
 
+add_definitions(-DQT_NO_CONTEXTLESS_CONNECT)
+if(ECM_VERSION VERSION_GREATER_EQUAL "6.33.0")
+    add_definitions(-DQT_LEAN_HEADERS=2)
+endif()
+add_definitions(-DQT_NO_JAVA_STYLE_ITERATORS)
+
 add_subdirectory(src)
 
 ecm_qt_install_logging_categories(EXPORT KDEWORKSPACEMCP FILE kdeworkspacemcp.categories DESTINATION ${KDE_INSTALL_LOGGINGCATEGORIESDIR})
