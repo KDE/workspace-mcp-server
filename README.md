@@ -21,6 +21,8 @@ MCP protocol library.
   end; windows on removed desktops are moved to the remaining ones.
 - `switch_virtual_desktop`: make a virtual desktop the current one
   (`desktop`, numbered from 1 as listed by `virtual_desktop_count`).
+- `set_virtual_desktop_name`: rename a virtual desktop (`desktop`, numbered
+  from 1, and `name`, at most 100 characters).
 
 ## Confirmation
 

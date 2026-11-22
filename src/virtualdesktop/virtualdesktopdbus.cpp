@@ -59,6 +59,13 @@ QDBusPendingCall VirtualDesktopDBus::createDesktop(uint position, const QString 
     return QDBusConnection::sessionBus().asyncCall(message);
 }
 
+QDBusPendingCall VirtualDesktopDBus::setDesktopName(const QString &id, const QString &name)
+{
+    QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, u"setDesktopName"_s);
+    message.setArguments({id, name});
+    return QDBusConnection::sessionBus().asyncCall(message);
+}
+
 QDBusPendingCall VirtualDesktopDBus::removeDesktop(const QString &id)
 {
     QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, u"removeDesktop"_s);

@@ -6,6 +6,7 @@
 
 #include "kdeworkspacemcpprotocolmanager.h"
 #include "virtualdesktop/setvirtualdesktopcounttool.h"
+#include "virtualdesktop/setvirtualdesktopnametool.h"
 #include "virtualdesktop/switchvirtualdesktoptool.h"
 #include "virtualdesktop/virtualdesktopcounttool.h"
 #include <KConfigGroup>
@@ -38,6 +39,7 @@ KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<VirtualDesktopCountTool>());
     addTool(std::make_unique<SetVirtualDesktopCountTool>());
     addTool(std::make_unique<SwitchVirtualDesktopTool>());
+    addTool(std::make_unique<SetVirtualDesktopNameTool>());
 }
 
 KdeWorkspaceMcpProtocolManager::~KdeWorkspaceMcpProtocolManager() = default;
