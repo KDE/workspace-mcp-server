@@ -5,10 +5,9 @@
 */
 #pragma once
 #include <KCModule>
-class QCheckBox;
 namespace TextAutoGenerateTextMcpProtocolWidgets
 {
-class McpProtocolServerConfigureWidget;
+class MCPServerConfigurationModuleWidget;
 }
 class KdeWorkspaceMCPServerConfigurationModule : public KCModule
 {
@@ -21,9 +20,5 @@ public:
     void defaults() override;
 
 private:
-    void slotConfigChanged();
-    void reloadServer();
-    TextAutoGenerateTextMcpProtocolWidgets::McpProtocolServerConfigureWidget *const mMcpProtocolServerConfigureWidget;
-    QCheckBox *const mEnabled;
-    QCheckBox *const mConfirmModify;
+    TextAutoGenerateTextMcpProtocolWidgets::MCPServerConfigurationModuleWidget *const mConfigurationWidget;
 };

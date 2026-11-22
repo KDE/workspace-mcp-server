@@ -18,6 +18,5 @@ target_link_libraries(
     KF6::I18n
     KF6::TextAutoGenerateTextMcpProtocolCore
     KF6::TextAutoGenerateTextMcpProtocolWidgets
-    Qt::DBus
     Qt::Widgets
 )
