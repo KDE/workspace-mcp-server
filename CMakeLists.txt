@@ -4,8 +4,8 @@ cmake_minimum_required(VERSION 3.29)
 
 project(kde-workspace-mcp VERSION 0.1.0 LANGUAGES CXX)
 
-if(NOT CMAKE_SYSTEM_NAME STREQUAL "Linux")
-    message(FATAL_ERROR "kde-workspace-assist only supports Linux for the moment.")
+if(NOT CMAKE_SYSTEM_NAME MATCHES "Linux|FreeBSD")
+    message(FATAL_ERROR "kde-workspace-assist only supports Linux and FreeBSD for the moment.")
 endif()
 
 option(USE_MOLD_LINKER "Use the mold linker when available (much faster link times)" ON)
