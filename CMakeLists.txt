@@ -167,12 +167,6 @@ if(USE_UNITY_CMAKE_SUPPORT)
     set(CMAKE_UNITY_BUILD ON)
 endif()
 
-option(BUILD_COVERAGE "Build with coverage support" OFF)
-if(BUILD_COVERAGE)
-    add_compile_options(--coverage)
-    add_link_options(--coverage)
-endif()
-
 if(BUILD_TESTING)
     find_package(Qt6 ${QT_REQUIRED_VERSION} CONFIG REQUIRED Test)
     add_definitions(-DBUILD_TESTING)
