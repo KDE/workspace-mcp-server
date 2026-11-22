@@ -68,14 +68,17 @@ ToolBase::ToolBase() = default;
 
 ToolBase::~ToolBase() = default;
 
+bool ToolBase::askModify() const
+{
+    KSharedConfigPtr config = KSharedConfig::openConfig(u"kdeworkspacemcprc"_s);
+    KConfigGroup group = config->group(u"General"_s);
+    return group.readEntry("AskModify", true);
+}
+
 void ToolBase::call(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call)
 {
     const auto tool = definition();
-    KSharedConfigPtr config = KSharedConfig::openConfig(u"kdeworkspacemcprc"_s);
-    KConfigGroup group = config->group(u"General"_s);
-    const bool askModify = group.readEntry("AskModify", true);
-
-    if (const auto annotations = tool.annotations(); !askModify || (annotations && annotations->readOnlyHint().value_or(false))) {
+    if (const auto annotations = tool.annotations(); (annotations && annotations->readOnlyHint().value_or(false)) || !askModify()) {
         doCall(call);
         return;
     }

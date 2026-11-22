@@ -15,6 +15,9 @@ public:
 
     void call(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call) final;
 
+protected:
+    [[nodiscard]] virtual bool askModify() const;
+
 private:
     virtual void doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call) = 0;
 };
