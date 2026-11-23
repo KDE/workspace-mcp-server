@@ -26,3 +26,10 @@ QDBusPendingCall ScreenSaverDBus::getActive()
     const QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, u"GetActive"_s);
     return QDBusConnection::sessionBus().asyncCall(message);
 }
+
+QDBusPendingCall ScreenSaverDBus::setActive(bool active)
+{
+    QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, u"SetActive"_s);
+    message.setArguments({active});
+    return QDBusConnection::sessionBus().asyncCall(message);
+}

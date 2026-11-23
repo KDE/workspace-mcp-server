@@ -36,6 +36,8 @@ target_sources(
         screensaver/locktool.h
         screensaver/screensavergetactivetool.cpp
         screensaver/screensavergetactivetool.h
+        screensaver/screensaversetactivetool.cpp
+        screensaver/screensaversetactivetool.h
 )
 
 target_link_libraries(
