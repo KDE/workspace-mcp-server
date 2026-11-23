@@ -38,6 +38,18 @@ target_sources(
         screensaver/screensavergetactivetool.h
         screensaver/screensaversetactivetool.cpp
         screensaver/screensaversetactivetool.h
+        activities/activitiesdbus.h
+        activities/activitiesdbus.cpp
+        activities/activitieslisttool.h
+        activities/activitieslisttool.cpp
+        activities/activitiesswitchtool.h
+        activities/activitiesswitchtool.cpp
+        activities/activitiescreatetool.h
+        activities/activitiescreatetool.cpp
+        activities/activitiessetnametool.h
+        activities/activitiessetnametool.cpp
+        activities/activitiesremovetool.h
+        activities/activitiesremovetool.cpp
 )
 
 target_link_libraries(

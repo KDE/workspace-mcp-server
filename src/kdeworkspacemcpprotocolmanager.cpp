@@ -5,6 +5,11 @@
 */
 
 #include "kdeworkspacemcpprotocolmanager.h"
+#include "activities/activitiescreatetool.h"
+#include "activities/activitieslisttool.h"
+#include "activities/activitiesremovetool.h"
+#include "activities/activitiessetnametool.h"
+#include "activities/activitiesswitchtool.h"
 #include "screensaver/locktool.h"
 #include "screensaver/screensavergetactivetool.h"
 #include "screensaver/screensaversetactivetool.h"
@@ -46,6 +51,11 @@ KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<LockTool>());
     addTool(std::make_unique<ScreenSaverGetActiveTool>());
     addTool(std::make_unique<ScreenSaverSetActiveTool>());
+    addTool(std::make_unique<ActivitiesListTool>());
+    addTool(std::make_unique<ActivitiesSwitchTool>());
+    addTool(std::make_unique<ActivitiesCreateTool>());
+    addTool(std::make_unique<ActivitiesSetNameTool>());
+    addTool(std::make_unique<ActivitiesRemoveTool>());
 }
 
 KdeWorkspaceMcpProtocolManager::~KdeWorkspaceMcpProtocolManager() = default;
