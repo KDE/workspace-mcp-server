@@ -12,9 +12,9 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const QString service = u"org.kde.KWin"_s;
-const QString path = u"/VirtualDesktopManager"_s;
-const QString interface = u"org.kde.KWin.VirtualDesktopManager"_s;
+const QString service = u"org.kde.screensaver"_s;
+const QString path = u"/ScreenSaver"_s;
+const QString interface = u"org.freedesktop.ScreenSaver"_s;
 }
 
 QDBusPendingCall ScreenSaverDBus::setCurrentDesktop(const QString &id)
