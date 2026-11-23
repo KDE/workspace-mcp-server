@@ -4,6 +4,7 @@
    SPDX-License-Identifier: GPL-2.0-or-later
 */
 #include "setvirtualdesktopnametool.h"
+#include "common/toolutils.h"
 #include "virtualdesktopdbus.h"
 #include <KLocalizedString>
 #include <QDBusPendingCallWatcher>
@@ -18,7 +19,10 @@ namespace
 // Desktop names are shown in pager and overview: keep them short
 constexpr qsizetype maximumNameLength = 100;
 
-void renameDesktop(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call, const VirtualDesktopDBus::State &state, int desktop, const QString &name)
+void renameDesktop(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call,
+                   const VirtualDesktopDBus::State &state,
+                   int desktop,
+                   const QString &name)
 {
     // desktop is 1-based, KWin positions are 0-based
     const auto it = std::ranges::find(state.desktops, desktop - 1, &VirtualDesktopDBus::DesktopData::position);
@@ -52,21 +56,22 @@ SetVirtualDesktopNameTool::~SetVirtualDesktopNameTool() = default;
 
 TextAutoGenerateTextMcpProtocolCore::McpProtocolTool SetVirtualDesktopNameTool::definition() const
 {
-    return TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(
+    TextAutoGenerateTextMcpProtocolCore::McpProtocolTool tool = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(
         u"virtual_desktop_set_name"_s,
         i18n("Set Virtual Desktop Name"),
         u"Rename a virtual desktop"_s,
         TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::Modify,
-        QMap<QString, QJsonObject>{
-            {u"desktop"_s,
-             TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::schemaProperty(
-                 u"integer"_s,
-                 u"Number of the virtual desktop to rename, starting at 1 (as listed by virtual_desktop_count)"_s)},
-            {u"name"_s,
-             TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::schemaProperty(
-                 u"string"_s,
-                 u"New name of the virtual desktop, not empty, at most %1 characters"_s.arg(maximumNameLength))}},
+        QMap<QString, QJsonObject>{{u"desktop"_s,
+                                    TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::schemaProperty(
+                                        u"integer"_s,
+                                        u"Number of the virtual desktop to rename, starting at 1 (as listed by virtual_desktop_count)"_s)},
+                                   {u"name"_s,
+                                    TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::schemaProperty(
+                                        u"string"_s,
+                                        u"New name of the virtual desktop, not empty, at most %1 characters"_s.arg(maximumNameLength))}},
         {u"desktop"_s, u"name"_s});
+    ToolUtils::addToolMeta(tool, ToolUtils::VirtualDesktop);
+    return tool;
 }
 
 void SetVirtualDesktopNameTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call)

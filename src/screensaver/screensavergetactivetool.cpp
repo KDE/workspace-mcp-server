@@ -4,6 +4,7 @@
    SPDX-License-Identifier: GPL-2.0-or-later
 */
 #include "screensavergetactivetool.h"
+#include "common/toolutils.h"
 #include "screensaverdbus.h"
 #include <KLocalizedString>
 #include <QDBusPendingCallWatcher>
@@ -17,11 +18,13 @@ ScreenSaverGetActiveTool::~ScreenSaverGetActiveTool() = default;
 
 TextAutoGenerateTextMcpProtocolCore::McpProtocolTool ScreenSaverGetActiveTool::definition() const
 {
-    return TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(
-        u"screen_saver_get_active"_s,
-        i18n("Screen Saver Get Active"),
-        u"Return whether the screen saver is currently active"_s,
-        TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::ReadOnly);
+    TextAutoGenerateTextMcpProtocolCore::McpProtocolTool tool =
+        TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(u"screen_saver_get_active"_s,
+                                                                               i18n("Screen Saver Get Active"),
+                                                                               u"Return whether the screen saver is currently active"_s,
+                                                                               TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::ReadOnly);
+    ToolUtils::addToolMeta(tool, ToolUtils::ScreenSaver);
+    return tool;
 }
 
 void ScreenSaverGetActiveTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call)

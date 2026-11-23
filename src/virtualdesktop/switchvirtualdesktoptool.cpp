@@ -4,6 +4,7 @@
    SPDX-License-Identifier: GPL-2.0-or-later
 */
 #include "switchvirtualdesktoptool.h"
+#include "common/toolutils.h"
 #include "virtualdesktopdbus.h"
 #include <KLocalizedString>
 #include <QDBusPendingCallWatcher>
@@ -50,22 +51,24 @@ SwitchVirtualDesktopTool::~SwitchVirtualDesktopTool() = default;
 
 TextAutoGenerateTextMcpProtocolCore::McpProtocolTool SwitchVirtualDesktopTool::definition() const
 {
-    return TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(
+    TextAutoGenerateTextMcpProtocolCore::McpProtocolTool tool = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(
         u"virtual_desktop_switch"_s,
         i18n("Switch Virtual Desktop"),
         u"Make the given virtual desktop the current one"_s,
         TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::Modify,
-        QMap<QString, QJsonObject>{
-            {u"desktop"_s,
-             TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::schemaProperty(
-                 u"integer"_s,
-                 u"Number of the virtual desktop to switch to, starting at 1 (as listed by virtual_desktop_count)"_s)}},
+        QMap<QString, QJsonObject>{{u"desktop"_s,
+                                    TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::schemaProperty(
+                                        u"integer"_s,
+                                        u"Number of the virtual desktop to switch to, starting at 1 (as listed by virtual_desktop_count)"_s)}},
         {u"desktop"_s});
+    ToolUtils::addToolMeta(tool, ToolUtils::VirtualDesktop);
+    return tool;
 }
 
 void SwitchVirtualDesktopTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call)
 {
-    const std::optional<qint64> desktopValue = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(call->arguments().value(u"desktop"_s));
+    const std::optional<qint64> desktopValue =
+        TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(call->arguments().value(u"desktop"_s));
     if (!desktopValue || *desktopValue < 1 || *desktopValue > VirtualDesktopDBus::maximumCount) {
         call->finishWithText(i18n("Argument desktop must be an integer between 1 and %1", VirtualDesktopDBus::maximumCount), true);
         return;

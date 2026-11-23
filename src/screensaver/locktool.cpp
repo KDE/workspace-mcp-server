@@ -4,6 +4,7 @@
    SPDX-License-Identifier: GPL-2.0-or-later
 */
 #include "locktool.h"
+#include "common/toolutils.h"
 #include "screensaverdbus.h"
 #include <KLocalizedString>
 #include <QDBusPendingCallWatcher>
@@ -16,10 +17,13 @@ LockTool::~LockTool() = default;
 
 TextAutoGenerateTextMcpProtocolCore::McpProtocolTool LockTool::definition() const
 {
-    return TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(u"screen_saver_lock_screen"_s,
-                                                                                  i18n("Lock Screen"),
-                                                                                  u"Lock the screen of the current session"_s,
-                                                                                  TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::Modify);
+    TextAutoGenerateTextMcpProtocolCore::McpProtocolTool tool =
+        TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(u"screen_saver_lock_screen"_s,
+                                                                               i18n("Lock Screen"),
+                                                                               u"Lock the screen of the current session"_s,
+                                                                               TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::Modify);
+    ToolUtils::addToolMeta(tool, ToolUtils::ScreenSaver);
+    return tool;
 }
 
 void LockTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call)

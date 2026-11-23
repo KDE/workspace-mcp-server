@@ -4,6 +4,7 @@
    SPDX-License-Identifier: GPL-2.0-or-later
 */
 #include "setvirtualdesktopcounttool.h"
+#include "common/toolutils.h"
 #include "virtualdesktopdbus.h"
 #include <KLocalizedString>
 #include <QDBusPendingCallWatcher>
@@ -75,17 +76,18 @@ SetVirtualDesktopCountTool::~SetVirtualDesktopCountTool() = default;
 
 TextAutoGenerateTextMcpProtocolCore::McpProtocolTool SetVirtualDesktopCountTool::definition() const
 {
-    return TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(
+    TextAutoGenerateTextMcpProtocolCore::McpProtocolTool tool = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(
         u"virtual_desktop_set_count"_s,
         i18n("Set Virtual Desktop Count"),
         u"Change the number of virtual desktops. Desktops are added or removed at the end; windows on removed desktops are moved to remaining ones"_s,
         TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::Destructive,
-        QMap<QString, QJsonObject>{
-            {u"count"_s,
-             TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::schemaProperty(
-                 u"integer"_s,
-                 u"New number of virtual desktops, from 1 to %1"_s.arg(VirtualDesktopDBus::maximumCount))}},
+        QMap<QString, QJsonObject>{{u"count"_s,
+                                    TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::schemaProperty(
+                                        u"integer"_s,
+                                        u"New number of virtual desktops, from 1 to %1"_s.arg(VirtualDesktopDBus::maximumCount))}},
         {u"count"_s});
+    ToolUtils::addToolMeta(tool, ToolUtils::VirtualDesktop);
+    return tool;
 }
 
 void SetVirtualDesktopCountTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call)
