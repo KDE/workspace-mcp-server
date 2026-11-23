@@ -171,7 +171,7 @@ if(BUILD_TESTING)
     add_definitions(-DBUILD_TESTING)
 endif()
 
-add_compile_definitions(QT_ENABLE_STRICT_MODE_UP_TO=0x060B00)
+add_compile_definitions(QT_ENABLE_STRICT_MODE_UP_TO=0x060C00)
 add_definitions(-DQT_NO_CONTEXTLESS_CONNECT)
 if(ECM_VERSION VERSION_GREATER_EQUAL "6.33.0")
     add_definitions(-DQT_LEAN_HEADERS=2)
