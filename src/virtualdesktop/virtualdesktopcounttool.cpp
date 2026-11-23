@@ -17,7 +17,7 @@ VirtualDesktopCountTool::~VirtualDesktopCountTool() = default;
 
 TextAutoGenerateTextMcpProtocolCore::McpProtocolTool VirtualDesktopCountTool::definition() const
 {
-    return TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(u"virtual_desktop_count"_s,
+    return TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(u"virtual_desktop_get_count"_s,
                                                                                   i18n("Virtual Desktop Count"),
                                                                                   u"Return the number of virtual desktops, their names and the current one"_s,
                                                                                   TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::ReadOnly);

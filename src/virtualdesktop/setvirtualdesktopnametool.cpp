@@ -53,7 +53,7 @@ SetVirtualDesktopNameTool::~SetVirtualDesktopNameTool() = default;
 TextAutoGenerateTextMcpProtocolCore::McpProtocolTool SetVirtualDesktopNameTool::definition() const
 {
     return TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(
-        u"set_virtual_desktop_name"_s,
+        u"virtual_desktop_set_name"_s,
         i18n("Set Virtual Desktop Name"),
         u"Rename a virtual desktop"_s,
         TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::Modify,

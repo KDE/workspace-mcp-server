@@ -51,7 +51,7 @@ SwitchVirtualDesktopTool::~SwitchVirtualDesktopTool() = default;
 TextAutoGenerateTextMcpProtocolCore::McpProtocolTool SwitchVirtualDesktopTool::definition() const
 {
     return TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(
-        u"switch_virtual_desktop"_s,
+        u"virtual_desktop_switch"_s,
         i18n("Switch Virtual Desktop"),
         u"Make the given virtual desktop the current one"_s,
         TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::Modify,

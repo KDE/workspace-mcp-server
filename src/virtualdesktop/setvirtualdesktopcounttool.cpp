@@ -76,7 +76,7 @@ SetVirtualDesktopCountTool::~SetVirtualDesktopCountTool() = default;
 TextAutoGenerateTextMcpProtocolCore::McpProtocolTool SetVirtualDesktopCountTool::definition() const
 {
     return TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(
-        u"set_virtual_desktop_count"_s,
+        u"virtual_desktop_set_count"_s,
         i18n("Set Virtual Desktop Count"),
         u"Change the number of virtual desktops. Desktops are added or removed at the end; windows on removed desktops are moved to remaining ones"_s,
         TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::Destructive,
