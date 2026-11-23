@@ -17,9 +17,8 @@ const QString path = u"/ScreenSaver"_s;
 const QString interface = u"org.freedesktop.ScreenSaver"_s;
 }
 
-QDBusPendingCall ScreenSaverDBus::setCurrentDesktop(const QString &id)
+QDBusPendingCall ScreenSaverDBus::lock()
 {
-    QDBusMessage message = QDBusMessage::createMethodCall(service, path, u"org.freedesktop.DBus.Properties"_s, u"Set"_s);
-    message.setArguments({interface, u"current"_s, QVariant::fromValue(QDBusVariant(id))});
+    const QDBusMessage message = QDBusMessage::createMethodCall(service, path, u"org.freedesktop.DBus.Properties"_s, u"Lock"_s);
     return QDBusConnection::sessionBus().asyncCall(message);
 }

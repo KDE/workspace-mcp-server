@@ -14,5 +14,5 @@ class QDBusMessage;
 
 namespace ScreenSaverDBus
 {
-[[nodiscard]] QDBusPendingCall setCurrentDesktop(const QString &id);
+[[nodiscard]] QDBusPendingCall lock();
 }
