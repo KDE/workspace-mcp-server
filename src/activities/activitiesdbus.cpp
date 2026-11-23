@@ -102,6 +102,16 @@ QDBusPendingCall ActivitiesDBus::setCurrentActivity(const QString &id)
     return callMethod(u"SetCurrentActivity"_s, {id});
 }
 
+QDBusPendingCall ActivitiesDBus::nextActivity()
+{
+    return callMethod(u"NextActivity"_s);
+}
+
+QDBusPendingCall ActivitiesDBus::previousActivity()
+{
+    return callMethod(u"PreviousActivity"_s);
+}
+
 QDBusPendingCall ActivitiesDBus::addActivity(const QString &name)
 {
     return callMethod(u"AddActivity"_s, {name});

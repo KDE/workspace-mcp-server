@@ -44,6 +44,10 @@ target_sources(
         activities/activitieslisttool.cpp
         activities/activitiesswitchtool.h
         activities/activitiesswitchtool.cpp
+        activities/activitiesnexttool.h
+        activities/activitiesnexttool.cpp
+        activities/activitiesprevioustool.h
+        activities/activitiesprevioustool.cpp
         activities/activitiescreatetool.h
         activities/activitiescreatetool.cpp
         activities/activitiessetnametool.h

@@ -7,6 +7,8 @@
 #include "kdeworkspacemcpprotocolmanager.h"
 #include "activities/activitiescreatetool.h"
 #include "activities/activitieslisttool.h"
+#include "activities/activitiesnexttool.h"
+#include "activities/activitiesprevioustool.h"
 #include "activities/activitiesremovetool.h"
 #include "activities/activitiessetnametool.h"
 #include "activities/activitiesswitchtool.h"
@@ -53,6 +55,8 @@ KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<ScreenSaverSetActiveTool>());
     addTool(std::make_unique<ActivitiesListTool>());
     addTool(std::make_unique<ActivitiesSwitchTool>());
+    addTool(std::make_unique<ActivitiesNextTool>());
+    addTool(std::make_unique<ActivitiesPreviousTool>());
     addTool(std::make_unique<ActivitiesCreateTool>());
     addTool(std::make_unique<ActivitiesSetNameTool>());
     addTool(std::make_unique<ActivitiesRemoveTool>());

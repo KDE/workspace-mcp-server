@@ -42,6 +42,8 @@ struct FindResult {
 
 [[nodiscard]] QDBusPendingCall currentActivity();
 [[nodiscard]] QDBusPendingCall setCurrentActivity(const QString &id);
+[[nodiscard]] QDBusPendingCall nextActivity();
+[[nodiscard]] QDBusPendingCall previousActivity();
 [[nodiscard]] QDBusPendingCall addActivity(const QString &name);
 [[nodiscard]] QDBusPendingCall removeActivity(const QString &id);
 [[nodiscard]] QDBusPendingCall setActivityName(const QString &id, const QString &name);
