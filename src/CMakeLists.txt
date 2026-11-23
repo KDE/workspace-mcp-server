@@ -28,6 +28,8 @@ target_sources(
         virtualdesktop/setvirtualdesktopnametool.cpp
         screensaver/screensaverdbus.cpp
         screensaver/screensaverdbus.h
+        screensaver/locktool.cpp
+        screensaver/locktool.h
 )
 
 target_link_libraries(

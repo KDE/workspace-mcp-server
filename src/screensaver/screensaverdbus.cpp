@@ -4,10 +4,8 @@
    SPDX-License-Identifier: GPL-2.0-or-later
 */
 #include "screensaverdbus.h"
-#include <QDBusArgument>
 #include <QDBusConnection>
 #include <QDBusMessage>
-#include <QDBusVariant>
 
 using namespace Qt::Literals::StringLiterals;
 namespace
@@ -19,6 +17,6 @@ const QString interface = u"org.freedesktop.ScreenSaver"_s;
 
 QDBusPendingCall ScreenSaverDBus::lock()
 {
-    const QDBusMessage message = QDBusMessage::createMethodCall(service, path, u"org.freedesktop.DBus.Properties"_s, u"Lock"_s);
+    const QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, u"Lock"_s);
     return QDBusConnection::sessionBus().asyncCall(message);
 }

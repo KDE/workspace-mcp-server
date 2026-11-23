@@ -6,11 +6,6 @@
 #pragma once
 
 #include <QDBusPendingCall>
-#include <QList>
-#include <QString>
-#include <QVariantMap>
-
-class QDBusMessage;
 
 namespace ScreenSaverDBus
 {
