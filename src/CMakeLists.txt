@@ -26,6 +26,8 @@ target_sources(
         virtualdesktop/switchvirtualdesktoptool.cpp
         virtualdesktop/setvirtualdesktopnametool.h
         virtualdesktop/setvirtualdesktopnametool.cpp
+        screensaver/screensaverdbus.cpp
+        screensaver/screensaverdbus.h
 )
 
 target_link_libraries(
