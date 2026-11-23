@@ -16,7 +16,7 @@ LockTool::~LockTool() = default;
 
 TextAutoGenerateTextMcpProtocolCore::McpProtocolTool LockTool::definition() const
 {
-    return TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(u"lock_screen"_s,
+    return TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(u"screen_saver_lock_screen"_s,
                                                                                   i18n("Lock Screen"),
                                                                                   u"Lock the screen of the current session"_s,
                                                                                   TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::Modify);

@@ -30,6 +30,8 @@ target_sources(
         screensaver/screensaverdbus.h
         screensaver/locktool.cpp
         screensaver/locktool.h
+        screensaver/screensavergetactivetool.cpp
+        screensaver/screensavergetactivetool.h
 )
 
 target_link_libraries(

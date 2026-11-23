@@ -6,6 +6,7 @@
 
 #include "kdeworkspacemcpprotocolmanager.h"
 #include "screensaver/locktool.h"
+#include "screensaver/screensavergetactivetool.h"
 #include "virtualdesktop/setvirtualdesktopcounttool.h"
 #include "virtualdesktop/setvirtualdesktopnametool.h"
 #include "virtualdesktop/switchvirtualdesktoptool.h"
@@ -42,6 +43,7 @@ KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<SwitchVirtualDesktopTool>());
     addTool(std::make_unique<SetVirtualDesktopNameTool>());
     addTool(std::make_unique<LockTool>());
+    addTool(std::make_unique<ScreenSaverGetActiveTool>());
 }
 
 KdeWorkspaceMcpProtocolManager::~KdeWorkspaceMcpProtocolManager() = default;

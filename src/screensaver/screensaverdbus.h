@@ -10,4 +10,5 @@
 namespace ScreenSaverDBus
 {
 [[nodiscard]] QDBusPendingCall lock();
+[[nodiscard]] QDBusPendingCall getActive();
 }
