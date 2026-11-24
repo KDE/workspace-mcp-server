@@ -60,6 +60,10 @@ target_sources(
         activities/activitiessetdescriptiontool.cpp
         activities/activitiesremovetool.h
         activities/activitiesremovetool.cpp
+        windowmanager/windowmanagerdbus.h
+        windowmanager/windowmanagerdbus.cpp
+        windowmanager/showdesktoptool.h
+        windowmanager/showdesktoptool.cpp
 )
 
 target_link_libraries(
