@@ -20,6 +20,7 @@ enum TitleType : uint8_t {
     ScreenSaver,
     VirtualDesktop,
     Activities,
+    WindowManager,
 };
 
 void addToolMeta(TextAutoGenerateTextMcpProtocolCore::McpProtocolTool &tool, TitleType type);

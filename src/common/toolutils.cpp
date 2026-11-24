@@ -19,6 +19,8 @@ QString ToolUtils::groupTitleFromType(TitleType type)
         return i18n("Virtual Desktop");
     case Activities:
         return i18n("Activities");
+    case WindowManager:
+        return i18n("Window Manager");
     }
     Q_UNREACHABLE();
     return {};
@@ -33,6 +35,8 @@ QString ToolUtils::groupFromType(TitleType type)
         return u"virtual_desktop"_s;
     case Activities:
         return u"activities"_s;
+    case WindowManager:
+        return u"window_manager"_s;
     }
     Q_UNREACHABLE();
     return {};
