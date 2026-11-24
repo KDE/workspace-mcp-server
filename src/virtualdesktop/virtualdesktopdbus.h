@@ -17,6 +17,8 @@ namespace VirtualDesktopDBus
 {
 // KWin limits the number of virtual desktops (VirtualDesktopManager::maximum())
 constexpr int maximumCount = 25;
+// Desktop names are shown in pager and overview: keep them short
+constexpr qsizetype maximumNameLength = 100;
 
 struct DesktopData {
     int position = 0;

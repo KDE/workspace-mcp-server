@@ -30,6 +30,10 @@ target_sources(
         virtualdesktop/switchvirtualdesktoptool.cpp
         virtualdesktop/setvirtualdesktopnametool.h
         virtualdesktop/setvirtualdesktopnametool.cpp
+        virtualdesktop/createvirtualdesktoptool.h
+        virtualdesktop/createvirtualdesktoptool.cpp
+        virtualdesktop/removevirtualdesktoptool.h
+        virtualdesktop/removevirtualdesktoptool.cpp
         screensaver/screensaverdbus.cpp
         screensaver/screensaverdbus.h
         screensaver/locktool.cpp

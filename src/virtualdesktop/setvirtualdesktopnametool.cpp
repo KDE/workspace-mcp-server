@@ -16,9 +16,6 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-// Desktop names are shown in pager and overview: keep them short
-constexpr qsizetype maximumNameLength = 100;
-
 void renameDesktop(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call,
                    const VirtualDesktopDBus::State &state,
                    int desktop,
@@ -68,7 +65,7 @@ TextAutoGenerateTextMcpProtocolCore::McpProtocolTool SetVirtualDesktopNameTool::
                                    {u"name"_s,
                                     TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::schemaProperty(
                                         u"string"_s,
-                                        u"New name of the virtual desktop, not empty, at most %1 characters"_s.arg(maximumNameLength))}},
+                                        u"New name of the virtual desktop, not empty, at most %1 characters"_s.arg(VirtualDesktopDBus::maximumNameLength))}},
         {u"desktop"_s, u"name"_s});
     ToolUtils::addToolMeta(tool, ToolUtils::VirtualDesktop);
     return tool;
@@ -86,8 +83,8 @@ void SetVirtualDesktopNameTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpP
 
     const QJsonValue nameValue = arguments.value(u"name"_s);
     const QString name = nameValue.toString().simplified();
-    if (!nameValue.isString() || name.isEmpty() || name.size() > maximumNameLength) {
-        call->finishWithText(i18n("Argument name must be a non-empty string of at most %1 characters", maximumNameLength), true);
+    if (!nameValue.isString() || name.isEmpty() || name.size() > VirtualDesktopDBus::maximumNameLength) {
+        call->finishWithText(i18n("Argument name must be a non-empty string of at most %1 characters", VirtualDesktopDBus::maximumNameLength), true);
         return;
     }
 
