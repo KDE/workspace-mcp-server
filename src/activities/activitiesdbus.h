@@ -16,6 +16,7 @@ namespace ActivitiesDBus
 {
 // Activity names are shown in the activity switcher: keep them short
 constexpr qsizetype maximumNameLength = 100;
+constexpr qsizetype maximumDescriptionLength = 1000;
 
 struct ActivityData {
     QString id;
@@ -47,4 +48,5 @@ struct FindResult {
 [[nodiscard]] QDBusPendingCall addActivity(const QString &name);
 [[nodiscard]] QDBusPendingCall removeActivity(const QString &id);
 [[nodiscard]] QDBusPendingCall setActivityName(const QString &id, const QString &name);
+[[nodiscard]] QDBusPendingCall setActivityDescription(const QString &id, const QString &description);
 }

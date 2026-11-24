@@ -10,6 +10,7 @@
 #include "activities/activitiesnexttool.h"
 #include "activities/activitiesprevioustool.h"
 #include "activities/activitiesremovetool.h"
+#include "activities/activitiessetdescriptiontool.h"
 #include "activities/activitiessetnametool.h"
 #include "activities/activitiesswitchtool.h"
 #include "screensaver/locktool.h"
@@ -59,6 +60,7 @@ KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<ActivitiesPreviousTool>());
     addTool(std::make_unique<ActivitiesCreateTool>());
     addTool(std::make_unique<ActivitiesSetNameTool>());
+    addTool(std::make_unique<ActivitiesSetDescriptionTool>());
     addTool(std::make_unique<ActivitiesRemoveTool>());
 }
 

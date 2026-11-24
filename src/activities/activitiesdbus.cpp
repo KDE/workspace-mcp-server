@@ -126,3 +126,8 @@ QDBusPendingCall ActivitiesDBus::setActivityName(const QString &id, const QStrin
 {
     return callMethod(u"SetActivityName"_s, {id, name});
 }
+
+QDBusPendingCall ActivitiesDBus::setActivityDescription(const QString &id, const QString &description)
+{
+    return callMethod(u"SetActivityDescription"_s, {id, description});
+}

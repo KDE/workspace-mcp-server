@@ -52,6 +52,8 @@ target_sources(
         activities/activitiescreatetool.cpp
         activities/activitiessetnametool.h
         activities/activitiessetnametool.cpp
+        activities/activitiessetdescriptiontool.h
+        activities/activitiessetdescriptiontool.cpp
         activities/activitiesremovetool.h
         activities/activitiesremovetool.cpp
 )
