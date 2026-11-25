@@ -21,6 +21,7 @@ enum TitleType : uint8_t {
     VirtualDesktop,
     Activities,
     WindowManager,
+    Plasma,
 };
 
 void addToolMeta(TextAutoGenerateTextMcpProtocolCore::McpProtocolTool &tool, TitleType type);
