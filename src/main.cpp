@@ -13,6 +13,9 @@
 #include <QCommandLineParser>
 #include <QCoreApplication>
 #include <QDBusConnection>
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 47)
+#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerUtils>
+#endif
 
 using namespace Qt::Literals::StringLiterals;
 
@@ -42,7 +45,11 @@ int main(int argc, char **argv)
     aboutData.processCommandLine(&parser);
     if (parser.isSet(KdeWorkspaceMcpCommandLineParser::optionParserFromEnum(KdeWorkspaceMcpCommandLineParser::OptionParser::ListTools))) {
         const KdeWorkspaceMcpProtocolManager manager;
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 47)
+        TextAutoGenerateTextMcpProtocolCore::McpProtocolServerUtils::printTools(manager.tools());
+#else
         KdeWorkspaceMcpCommandLineParser::printTools(manager.tools());
+#endif
         return 0;
     }
 

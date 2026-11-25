@@ -4,6 +4,7 @@
    SPDX-License-Identifier: LGPL-2.0-or-later
 */
 #pragma once
+#include "textautogeneratetextmcpprotocolcore_version.h"
 #include <QList>
 #include <QString>
 class QCommandLineParser;
@@ -23,7 +24,9 @@ public:
     ~KdeWorkspaceMcpCommandLineParser();
 
     [[nodiscard]] static QString optionParserFromEnum(OptionParser e);
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION < QT_VERSION_CHECK(2, 3, 47)
     static void printTools(const QList<TextAutoGenerateTextMcpProtocolCore::McpProtocolTool> &lst);
+#endif
 
 private:
     void initializeCommandLine(QCommandLineParser *parser);
