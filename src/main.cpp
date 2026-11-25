@@ -4,6 +4,7 @@
    SPDX-License-Identifier: GPL-2.0-or-later
 */
 
+#include "kdeworkspacemcpcommandlineparser.h"
 #include "kdeworkspacemcpprotocolmanager.h"
 #include <KAboutData>
 #include <KCrash>
@@ -34,16 +35,21 @@ int main(int argc, char **argv)
     KCrash::initialize();
 
     QCommandLineParser parser;
-    const QCommandLineOption urlOption(u"url"_s, i18nc("@info:shell", "Url where server listens."), u"url"_s);
-    parser.addOption(urlOption);
+
+    KdeWorkspaceMcpCommandLineParser commandLineParser(&parser);
     aboutData.setupCommandLine(&parser);
     parser.process(app);
     aboutData.processCommandLine(&parser);
+    if (parser.isSet(KdeWorkspaceMcpCommandLineParser::optionParserFromEnum(KdeWorkspaceMcpCommandLineParser::OptionParser::ListTools))) {
+        const KdeWorkspaceMcpProtocolManager manager;
+        KdeWorkspaceMcpCommandLineParser::printTools(manager.tools());
+        return 0;
+    }
 
     const KDBusService service(KDBusService::Unique);
 
     KdeWorkspaceMcpProtocolManager manager;
-    if (!manager.start(parser.value(urlOption))) {
+    if (!manager.start(parser.value(KdeWorkspaceMcpCommandLineParser::optionParserFromEnum(KdeWorkspaceMcpCommandLineParser::OptionParser::Url)))) {
         return 0;
     }
     QDBusConnection::sessionBus().registerObject(u"/"_s, &manager, QDBusConnection::ExportScriptableSlots);

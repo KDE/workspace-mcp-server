@@ -76,6 +76,8 @@ target_sources(
         cursortheme/cursorthemegetthemestool.cpp
         cursortheme/cursorthemesetthemetool.h
         cursortheme/cursorthemesetthemetool.cpp
+        kdeworkspacemcpcommandlineparser.h
+        kdeworkspacemcpcommandlineparser.cpp
 )
 
 target_link_libraries(
