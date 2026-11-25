@@ -62,6 +62,8 @@ target_sources(
         windowmanager/windowmanagerdbus.cpp
         windowmanager/showdesktoptool.h
         windowmanager/showdesktoptool.cpp
+        colorscheme/colorschemegetthemestool.h
+        colorscheme/colorschemegetthemestool.cpp
 )
 
 target_link_libraries(
