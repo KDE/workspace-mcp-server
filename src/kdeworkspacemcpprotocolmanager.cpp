@@ -14,6 +14,7 @@
 #include "activities/activitiessetnametool.h"
 #include "activities/activitiesswitchtool.h"
 #include "colorscheme/colorschemegetthemestool.h"
+#include "cursortheme/cursorthemegetthemestool.h"
 #include "desktoptheme/desktopthemegetthemestool.h"
 #include "screensaver/locktool.h"
 #include "screensaver/screensavergetactivetool.h"
@@ -72,6 +73,7 @@ KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<ShowDesktopTool>());
     addTool(std::make_unique<ColorSchemeGetThemesTool>());
     addTool(std::make_unique<DesktopThemeGetThemesTool>());
+    addTool(std::make_unique<CursorThemeGetThemesTool>());
 }
 
 KdeWorkspaceMcpProtocolManager::~KdeWorkspaceMcpProtocolManager() = default;

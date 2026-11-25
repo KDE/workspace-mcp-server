@@ -66,6 +66,8 @@ target_sources(
         colorscheme/colorschemegetthemestool.cpp
         desktoptheme/desktopthemegetthemestool.h
         desktoptheme/desktopthemegetthemestool.cpp
+        cursortheme/cursorthemegetthemestool.h
+        cursortheme/cursorthemegetthemestool.cpp
 )
 
 target_link_libraries(
