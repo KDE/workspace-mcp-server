@@ -19,7 +19,7 @@ DesktopThemeGetThemesTool::~DesktopThemeGetThemesTool() = default;
 TextAutoGenerateTextMcpProtocolCore::McpProtocolTool DesktopThemeGetThemesTool::definition() const
 {
     TextAutoGenerateTextMcpProtocolCore::McpProtocolTool tool =
-        TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(u"desktop_theme_list"_s,
+        TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(u"plasma_desktop_theme_list"_s,
                                                                                i18n("List Desktop Themes"),
                                                                                u"Return the installed Plasma desktop themes and the current one"_s,
                                                                                TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::ReadOnly);

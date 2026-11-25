@@ -19,7 +19,7 @@ ColorSchemeGetThemesTool::~ColorSchemeGetThemesTool() = default;
 TextAutoGenerateTextMcpProtocolCore::McpProtocolTool ColorSchemeGetThemesTool::definition() const
 {
     TextAutoGenerateTextMcpProtocolCore::McpProtocolTool tool =
-        TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(u"color_scheme_list"_s,
+        TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(u"plasma_color_scheme_list"_s,
                                                                                i18n("List Color Schemes"),
                                                                                u"Return the installed Plasma color schemes and the current one"_s,
                                                                                TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::ReadOnly);
