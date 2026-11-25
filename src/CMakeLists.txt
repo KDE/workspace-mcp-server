@@ -18,6 +18,8 @@ target_sources(
         common/toolbase.cpp
         common/toolutils.cpp
         common/toolutils.h
+        common/plasmaapplyprocess.h
+        common/plasmaapplyprocess.cpp
         virtualdesktop/virtualdesktopdbus.h
         virtualdesktop/virtualdesktopdbus.cpp
         virtualdesktop/virtualdesktopcounttool.h
@@ -64,10 +66,16 @@ target_sources(
         windowmanager/showdesktoptool.cpp
         colorscheme/colorschemegetthemestool.h
         colorscheme/colorschemegetthemestool.cpp
+        colorscheme/colorschemesetthemetool.h
+        colorscheme/colorschemesetthemetool.cpp
         desktoptheme/desktopthemegetthemestool.h
         desktoptheme/desktopthemegetthemestool.cpp
+        desktoptheme/desktopthemesetthemetool.h
+        desktoptheme/desktopthemesetthemetool.cpp
         cursortheme/cursorthemegetthemestool.h
         cursortheme/cursorthemegetthemestool.cpp
+        cursortheme/cursorthemesetthemetool.h
+        cursortheme/cursorthemesetthemetool.cpp
 )
 
 target_link_libraries(
