@@ -6,6 +6,8 @@
 
 #include "toolutils.h"
 #include <KLocalizedString>
+#include <QProcess>
+#include <QProcessEnvironment>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolCommonUtils>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolTool>
 using namespace Qt::Literals::StringLiterals;
@@ -49,4 +51,13 @@ QString ToolUtils::groupFromType(TitleType type)
 void ToolUtils::addToolMeta(TextAutoGenerateTextMcpProtocolCore::McpProtocolTool &tool, TitleType type)
 {
     TextAutoGenerateTextMcpProtocolCore::McpProtocolCommonUtils::addToolMeta(tool, groupFromType(type), groupTitleFromType(type));
+}
+
+void ToolUtils::forceLanguage(QProcess *proc)
+{
+    QProcessEnvironment env = QProcessEnvironment::systemEnvironment();
+    // Force untranslated output so it can be parsed
+    env.insert(u"LANGUAGE"_s, u"C"_s);
+    env.insert(u"LC_ALL"_s, u"C"_s);
+    proc->setProcessEnvironment(env);
 }

@@ -37,11 +37,7 @@ void ColorSchemeGetThemesTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpPr
 
     // call is the parent: the process is deleted if the client cancels the request
     auto process = new QProcess(call);
-    QProcessEnvironment env = QProcessEnvironment::systemEnvironment();
-    // Force untranslated output so it can be parsed
-    env.insert(u"LANGUAGE"_s, u"C"_s);
-    env.insert(u"LC_ALL"_s, u"C"_s);
-    process->setProcessEnvironment(env);
+    ToolUtils::forceLanguage(process);
 
     QObject::connect(process, &QProcess::errorOccurred, call, [call, process](QProcess::ProcessError error) {
         if (error != QProcess::FailedToStart) {

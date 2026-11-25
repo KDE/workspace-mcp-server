@@ -9,7 +9,7 @@
 #include <QString>
 
 class QJsonObject;
-
+class QProcess;
 namespace TextAutoGenerateTextMcpProtocolCore
 {
 class McpProtocolTool;
@@ -27,4 +27,5 @@ enum TitleType : uint8_t {
 void addToolMeta(TextAutoGenerateTextMcpProtocolCore::McpProtocolTool &tool, TitleType type);
 [[nodiscard]] QString groupFromType(TitleType type);
 [[nodiscard]] QString groupTitleFromType(TitleType type);
+void forceLanguage(QProcess *proc);
 }
