@@ -14,15 +14,73 @@ MCP protocol library.
 
 ## Tools
 
-- `virtual_desktop_count` (read-only): return the number of virtual
+Tools are grouped by category. Tools marked "read-only" never change the
+workspace; the others ask for confirmation (see below).
+
+### Virtual desktops (KWin)
+
+- `virtual_desktop_get_count` (read-only): return the number of virtual
   desktops, their names and the current one.
-- `set_virtual_desktop_count` (destructive): change the number of virtual
+- `virtual_desktop_set_count` (destructive): change the number of virtual
   desktops (`count`, from 1 to 25). Desktops are added or removed at the
   end; windows on removed desktops are moved to the remaining ones.
-- `switch_virtual_desktop`: make a virtual desktop the current one
-  (`desktop`, numbered from 1 as listed by `virtual_desktop_count`).
-- `set_virtual_desktop_name`: rename a virtual desktop (`desktop`, numbered
+- `virtual_desktop_switch`: make a virtual desktop the current one
+  (`desktop`, numbered from 1 as listed by `virtual_desktop_get_count`).
+- `virtual_desktop_set_name`: rename a virtual desktop (`desktop`, numbered
   from 1, and `name`, at most 100 characters).
+- `virtual_desktop_create`: create a virtual desktop (optional `name` and
+  `position`, numbered from 1; by default it is added after the last one).
+- `virtual_desktop_remove` (destructive): remove a virtual desktop
+  (`desktop`, numbered from 1). Windows on it are moved to the remaining
+  desktops; the last desktop cannot be removed.
+
+### Activities
+
+- `activities_list` (read-only): return the activities with their ids,
+  names, descriptions, states and the current one.
+- `activities_switch`: make an activity the current one (`activity`, id or
+  name).
+- `activities_next` / `activities_previous`: switch to the next or previous
+  activity.
+- `activities_create`: create an activity (`name`) and return its id.
+- `activities_set_name`: rename an activity (`activity`, `name`).
+- `activities_set_description`: set the description of an activity
+  (`activity`, `description`; an empty string clears it).
+- `activities_remove`: remove an activity (`activity`); the last one cannot
+  be removed.
+
+### Screen saver
+
+- `screen_saver_get_active` (read-only): return whether the screen saver is
+  active.
+- `screen_saver_set_active`: activate the screen saver, which locks the
+  screen (`active`; deactivation is not supported).
+- `screen_saver_lock_screen`: lock the screen of the current session.
+
+### Window manager
+
+- `show_desktop`: show the desktop by minimizing all windows, or restore
+  them (`show`).
+
+### Plasma appearance
+
+- `plasma_color_scheme_list` (read-only) / `plasma_color_scheme_set`: list
+  the installed color schemes, or apply one (`name`).
+- `plasma_desktop_theme_list` (read-only) / `plasma_desktop_theme_set`:
+  list the installed desktop themes, or apply one (`name`).
+- `plasma_cursor_theme_list` (read-only) / `plasma_cursor_theme_set`: list
+  the installed cursor themes as "Display Name [id]", or apply one (`name`,
+  the id between brackets).
+
+### Clipboard (Klipper)
+
+- `plasma_clipboard_get_contents` (read-only): return the current text
+  contents of the clipboard.
+- `plasma_clipboard_set_contents`: replace the clipboard contents with
+  `text`.
+- `plasma_clipboard_get_history` (read-only): return the clipboard history
+  as a JSON array of strings, most recent first.
+- `plasma_clipboard_clear_history`: clear the whole clipboard history.
 
 ## Confirmation
 
@@ -50,6 +108,8 @@ file:
 kdeworkspacemcp --url http://127.0.0.1:8080/mcp
 ```
 
+`kdeworkspacemcp --list-tools` prints the supported tools and exits.
+
 Only one instance runs per session (`org.kde.kdeworkspacemcp` on D-Bus).
 
 Debug output uses the `org.kde.kdeworkspacemcp` logging category.
@@ -62,7 +122,10 @@ Debug output uses the `org.kde.kdeworkspacemcp` logging category.
   KCMUtils)
 - KTextAddons >= 2.3.46 (TextAutoGenerateTextMcpProtocolCore and
   TextAutoGenerateTextMcpProtocolWidgets)
-- KWin (for virtual desktop tools)
+- At runtime, the Plasma services used by the tools: KWin (virtual
+  desktops, show desktop), the activity manager (`kactivitymanagerd`), the
+  screen locker, Klipper (clipboard) and the `plasma-apply-colorscheme`,
+  `plasma-apply-desktoptheme` and `plasma-apply-cursortheme` commands
 
 ## Build
 
