@@ -19,6 +19,10 @@
 #include "cursortheme/cursorthemesetthemetool.h"
 #include "desktoptheme/desktopthemegetthemestool.h"
 #include "desktoptheme/desktopthemesetthemetool.h"
+#include "klipper/klipperclearhistorytool.h"
+#include "klipper/klippergetcontentstool.h"
+#include "klipper/klippergethistorytool.h"
+#include "klipper/klippersetcontentstool.h"
 #include "screensaver/locktool.h"
 #include "screensaver/screensavergetactivetool.h"
 #include "screensaver/screensaversetactivetool.h"
@@ -80,6 +84,10 @@ KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<DesktopThemeSetThemeTool>());
     addTool(std::make_unique<CursorThemeGetThemesTool>());
     addTool(std::make_unique<CursorThemeSetThemeTool>());
+    addTool(std::make_unique<KlipperGetContentsTool>());
+    addTool(std::make_unique<KlipperSetContentsTool>());
+    addTool(std::make_unique<KlipperGetHistoryTool>());
+    addTool(std::make_unique<KlipperClearHistoryTool>());
 }
 
 KdeWorkspaceMcpProtocolManager::~KdeWorkspaceMcpProtocolManager() = default;

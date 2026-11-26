@@ -76,6 +76,16 @@ target_sources(
         cursortheme/cursorthemegetthemestool.cpp
         cursortheme/cursorthemesetthemetool.h
         cursortheme/cursorthemesetthemetool.cpp
+        klipper/klipperdbus.h
+        klipper/klipperdbus.cpp
+        klipper/klippergetcontentstool.h
+        klipper/klippergetcontentstool.cpp
+        klipper/klippersetcontentstool.h
+        klipper/klippersetcontentstool.cpp
+        klipper/klippergethistorytool.h
+        klipper/klippergethistorytool.cpp
+        klipper/klipperclearhistorytool.h
+        klipper/klipperclearhistorytool.cpp
         kdeworkspacemcpcommandlineparser.h
         kdeworkspacemcpcommandlineparser.cpp
 )
