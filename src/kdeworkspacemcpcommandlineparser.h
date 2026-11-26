@@ -18,6 +18,7 @@ public:
     enum class OptionParser : uint8_t {
         ListTools = 0,
         Url,
+        SelfTest,
     };
 
     explicit KdeWorkspaceMcpCommandLineParser(QCommandLineParser *parser);

@@ -170,6 +170,10 @@ if(ECM_VERSION VERSION_GREATER_EQUAL "6.33.0")
 endif()
 add_definitions(-DQT_NO_JAVA_STYLE_ITERATORS)
 
+if(BUILD_TESTING)
+    find_package(Qt6 ${QT_REQUIRED_VERSION} REQUIRED NO_MODULE COMPONENTS Test)
+endif()
+
 add_subdirectory(src)
 
 ecm_qt_install_logging_categories(EXPORT KDEWORKSPACEMCP FILE kdeworkspacemcp.categories DESTINATION ${KDE_INSTALL_LOGGINGCATEGORIESDIR})
