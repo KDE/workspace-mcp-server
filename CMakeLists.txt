@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: BSD-3-Clause
 cmake_minimum_required(VERSION 3.29)
 
-project(kde-workspace-mcp VERSION 0.2.0 LANGUAGES CXX)
+project(kde-workspace-mcp VERSION 0.3.0 LANGUAGES CXX)
 
 if(NOT CMAKE_SYSTEM_NAME MATCHES "Linux|FreeBSD")
     message(FATAL_ERROR "kde-workspace-assist only supports Linux and FreeBSD for the moment.")
