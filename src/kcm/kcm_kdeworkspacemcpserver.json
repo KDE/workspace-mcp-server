@@ -5,5 +5,6 @@
         "Name": "KDE Workspace MCP Server"
     },
     "X-KDE-Keywords": "MCP,AI,LLM,Workspace",
+    "X-KDE-System-Settings-Parent-Category": "security-privacy",
     "X-KDE-Weight": 700
 }
