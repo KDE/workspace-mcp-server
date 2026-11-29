@@ -1,7 +1,7 @@
 version = 1
 SPDX-PackageName = "kde-workspace-mcp"
 SPDX-PackageSupplier = "Montel Laurent <montel@kde.org>"
-SPDX-PackageDownloadLocation = "https://invent.kde.org/utils/kde-workspace-mcp"
+SPDX-PackageDownloadLocation = "https://invent.kde.org/system/workspace-mcp-server"
 
 [[annotations]]
 path = ["src/kcm/kcm_kdeworkspacemcpserver.json"]
