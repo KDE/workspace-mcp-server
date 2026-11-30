@@ -106,6 +106,20 @@ target_sources(
         plasma/plasmashelltoggleactivitymanagertool.cpp
         plasma/plasmashelltoggledashboardtool.h
         plasma/plasmashelltoggledashboardtool.cpp
+        kwineffects/kwineffectsdbus.h
+        kwineffects/kwineffectsdbus.cpp
+        kwineffects/kwineffectslisttool.h
+        kwineffects/kwineffectslisttool.cpp
+        kwineffects/kwineffectsloadtool.h
+        kwineffects/kwineffectsloadtool.cpp
+        kwineffects/kwineffectsunloadtool.h
+        kwineffects/kwineffectsunloadtool.cpp
+        kwineffects/kwineffectstoggletool.h
+        kwineffects/kwineffectstoggletool.cpp
+        kwineffects/kwineffectsisloadedtool.h
+        kwineffects/kwineffectsisloadedtool.cpp
+        kwineffects/kwineffectsissupportedtool.h
+        kwineffects/kwineffectsissupportedtool.cpp
         kdeworkspacemcpcommandlineparser.h
         kdeworkspacemcpcommandlineparser.cpp
 )

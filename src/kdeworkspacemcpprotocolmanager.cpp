@@ -23,6 +23,12 @@
 #include "klipper/klippergetcontentstool.h"
 #include "klipper/klippergethistorytool.h"
 #include "klipper/klippersetcontentstool.h"
+#include "kwineffects/kwineffectsisloadedtool.h"
+#include "kwineffects/kwineffectsissupportedtool.h"
+#include "kwineffects/kwineffectslisttool.h"
+#include "kwineffects/kwineffectsloadtool.h"
+#include "kwineffects/kwineffectstoggletool.h"
+#include "kwineffects/kwineffectsunloadtool.h"
 #include "plasma/plasmashellgeteditmodetool.h"
 #include "plasma/plasmashelltoggleactivitymanagertool.h"
 #include "plasma/plasmashelltoggledashboardtool.h"
@@ -104,6 +110,12 @@ KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<PlasmaShellToggleWidgetExplorerTool>());
     addTool(std::make_unique<PlasmaShellToggleActivityManagerTool>());
     addTool(std::make_unique<PlasmaShellToggleDashboardTool>());
+    addTool(std::make_unique<KWinEffectsListTool>());
+    addTool(std::make_unique<KWinEffectsLoadTool>());
+    addTool(std::make_unique<KWinEffectsUnloadTool>());
+    addTool(std::make_unique<KWinEffectsToggleTool>());
+    addTool(std::make_unique<KWinEffectsIsLoadedTool>());
+    addTool(std::make_unique<KWinEffectsIsSupportedTool>());
 }
 
 KdeWorkspaceMcpProtocolManager::~KdeWorkspaceMcpProtocolManager() = default;
