@@ -26,6 +26,8 @@ workspace; the others ask for confirmation (see below).
   end; windows on removed desktops are moved to the remaining ones.
 - `virtual_desktop_switch`: make a virtual desktop the current one
   (`desktop`, numbered from 1 as listed by `virtual_desktop_get_count`).
+- `virtual_desktop_next` / `virtual_desktop_previous`: switch to the next or
+  previous virtual desktop (wraps around if enabled in KWin).
 - `virtual_desktop_set_name`: rename a virtual desktop (`desktop`, numbered
   from 1, and `name`, at most 100 characters).
 - `virtual_desktop_create`: create a virtual desktop (optional `name` and

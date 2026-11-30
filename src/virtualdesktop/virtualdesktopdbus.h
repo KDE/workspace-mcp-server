@@ -42,4 +42,7 @@ struct State {
 [[nodiscard]] QDBusPendingCall removeDesktop(const QString &id);
 [[nodiscard]] QDBusPendingCall setCurrentDesktop(const QString &id);
 [[nodiscard]] QDBusPendingCall setDesktopName(const QString &id, const QString &name);
+// Switch to the next or previous desktop, wrapping around if enabled in KWin
+[[nodiscard]] QDBusPendingCall nextDesktop();
+[[nodiscard]] QDBusPendingCall previousDesktop();
 }

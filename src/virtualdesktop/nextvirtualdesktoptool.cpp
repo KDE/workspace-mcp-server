@@ -1,0 +1,43 @@
+/*
+   SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+
+   SPDX-License-Identifier: GPL-2.0-or-later
+*/
+#include "nextvirtualdesktoptool.h"
+#include "common/toolutils.h"
+#include "virtualdesktopdbus.h"
+#include <KLocalizedString>
+#include <QDBusPendingCallWatcher>
+#include <QDBusPendingReply>
+#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolCall>
+
+using namespace Qt::Literals::StringLiterals;
+
+NextVirtualDesktopTool::NextVirtualDesktopTool() = default;
+NextVirtualDesktopTool::~NextVirtualDesktopTool() = default;
+
+TextAutoGenerateTextMcpProtocolCore::McpProtocolTool NextVirtualDesktopTool::definition() const
+{
+    TextAutoGenerateTextMcpProtocolCore::McpProtocolTool tool = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(
+        u"virtual_desktop_next"_s,
+        i18n("Next Virtual Desktop"),
+        u"Switch to the next virtual desktop, in the order listed by virtual_desktop_get_count (wraps around if enabled in KWin)"_s,
+        TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::Modify);
+    ToolUtils::addToolMeta(tool, ToolUtils::VirtualDesktop);
+    return tool;
+}
+
+void NextVirtualDesktopTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call)
+{
+    // call is the parent: watcher is deleted if the client cancels the request
+    auto watcher = new QDBusPendingCallWatcher(VirtualDesktopDBus::nextDesktop(), call);
+    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, call, [call](QDBusPendingCallWatcher *watcher) {
+        watcher->deleteLater();
+        const QDBusPendingReply<> reply = *watcher;
+        if (reply.isError()) {
+            call->finishWithText(i18n("Unable to switch to the next virtual desktop: %1", reply.error().message()), true);
+            return;
+        }
+        call->finishWithText(i18n("Switched to the next virtual desktop"));
+    });
+}

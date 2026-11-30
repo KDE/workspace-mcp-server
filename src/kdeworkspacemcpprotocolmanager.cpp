@@ -27,6 +27,8 @@
 #include "screensaver/screensavergetactivetool.h"
 #include "screensaver/screensaversetactivetool.h"
 #include "virtualdesktop/createvirtualdesktoptool.h"
+#include "virtualdesktop/nextvirtualdesktoptool.h"
+#include "virtualdesktop/previousvirtualdesktoptool.h"
 #include "virtualdesktop/removevirtualdesktoptool.h"
 #include "virtualdesktop/setvirtualdesktopcounttool.h"
 #include "virtualdesktop/setvirtualdesktopnametool.h"
@@ -63,6 +65,8 @@ KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<VirtualDesktopCountTool>());
     addTool(std::make_unique<SetVirtualDesktopCountTool>());
     addTool(std::make_unique<SwitchVirtualDesktopTool>());
+    addTool(std::make_unique<NextVirtualDesktopTool>());
+    addTool(std::make_unique<PreviousVirtualDesktopTool>());
     addTool(std::make_unique<SetVirtualDesktopNameTool>());
     addTool(std::make_unique<CreateVirtualDesktopTool>());
     addTool(std::make_unique<RemoveVirtualDesktopTool>());

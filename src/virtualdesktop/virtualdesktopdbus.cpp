@@ -15,6 +15,8 @@ namespace
 const QString service = u"org.kde.KWin"_s;
 const QString path = u"/VirtualDesktopManager"_s;
 const QString interface = u"org.kde.KWin.VirtualDesktopManager"_s;
+const QString kwinPath = u"/KWin"_s;
+const QString kwinInterface = u"org.kde.KWin"_s;
 
 [[nodiscard]] QList<VirtualDesktopDBus::DesktopData> desktopsFromArgument(const QDBusArgument &argument)
 {
@@ -77,5 +79,17 @@ QDBusPendingCall VirtualDesktopDBus::setCurrentDesktop(const QString &id)
 {
     QDBusMessage message = QDBusMessage::createMethodCall(service, path, u"org.freedesktop.DBus.Properties"_s, u"Set"_s);
     message.setArguments({interface, u"current"_s, QVariant::fromValue(QDBusVariant(id))});
+    return QDBusConnection::sessionBus().asyncCall(message);
+}
+
+QDBusPendingCall VirtualDesktopDBus::nextDesktop()
+{
+    const QDBusMessage message = QDBusMessage::createMethodCall(service, kwinPath, kwinInterface, u"nextDesktop"_s);
+    return QDBusConnection::sessionBus().asyncCall(message);
+}
+
+QDBusPendingCall VirtualDesktopDBus::previousDesktop()
+{
+    const QDBusMessage message = QDBusMessage::createMethodCall(service, kwinPath, kwinInterface, u"previousDesktop"_s);
     return QDBusConnection::sessionBus().asyncCall(message);
 }
