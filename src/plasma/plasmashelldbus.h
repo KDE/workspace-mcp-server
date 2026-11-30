@@ -10,4 +10,7 @@
 namespace PlasmaShellDBus
 {
 [[nodiscard]] QDBusPendingCall editMode();
+[[nodiscard]] QDBusPendingCall toggleWidgetExplorer();
+[[nodiscard]] QDBusPendingCall toggleActivityManager();
+[[nodiscard]] QDBusPendingCall toggleDashboard();
 }

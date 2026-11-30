@@ -21,3 +21,21 @@ QDBusPendingCall PlasmaShellDBus::editMode()
     message.setArguments({interface, u"editMode"_s});
     return QDBusConnection::sessionBus().asyncCall(message);
 }
+
+QDBusPendingCall PlasmaShellDBus::toggleWidgetExplorer()
+{
+    const QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, u"toggleWidgetExplorer"_s);
+    return QDBusConnection::sessionBus().asyncCall(message);
+}
+
+QDBusPendingCall PlasmaShellDBus::toggleActivityManager()
+{
+    const QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, u"toggleActivityManager"_s);
+    return QDBusConnection::sessionBus().asyncCall(message);
+}
+
+QDBusPendingCall PlasmaShellDBus::toggleDashboard()
+{
+    const QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, u"toggleDashboard"_s);
+    return QDBusConnection::sessionBus().asyncCall(message);
+}

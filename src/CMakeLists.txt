@@ -100,6 +100,12 @@ target_sources(
         plasma/plasmashelldbus.cpp
         plasma/plasmashellgeteditmodetool.h
         plasma/plasmashellgeteditmodetool.cpp
+        plasma/plasmashelltogglewidgetexplorertool.h
+        plasma/plasmashelltogglewidgetexplorertool.cpp
+        plasma/plasmashelltoggleactivitymanagertool.h
+        plasma/plasmashelltoggleactivitymanagertool.cpp
+        plasma/plasmashelltoggledashboardtool.h
+        plasma/plasmashelltoggledashboardtool.cpp
         kdeworkspacemcpcommandlineparser.h
         kdeworkspacemcpcommandlineparser.cpp
 )
