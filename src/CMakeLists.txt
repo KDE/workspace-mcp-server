@@ -96,6 +96,10 @@ target_sources(
         wallpaper/wallpapergettool.cpp
         wallpaper/wallpapersettool.h
         wallpaper/wallpapersettool.cpp
+        plasma/plasmashelldbus.h
+        plasma/plasmashelldbus.cpp
+        plasma/plasmashellgeteditmodetool.h
+        plasma/plasmashellgeteditmodetool.cpp
         kdeworkspacemcpcommandlineparser.h
         kdeworkspacemcpcommandlineparser.cpp
 )

@@ -23,6 +23,7 @@
 #include "klipper/klippergetcontentstool.h"
 #include "klipper/klippergethistorytool.h"
 #include "klipper/klippersetcontentstool.h"
+#include "plasma/plasmashellgeteditmodetool.h"
 #include "screensaver/locktool.h"
 #include "screensaver/screensavergetactivetool.h"
 #include "screensaver/screensaversetactivetool.h"
@@ -96,6 +97,7 @@ KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<KlipperClearHistoryTool>());
     addTool(std::make_unique<WallpaperGetTool>());
     addTool(std::make_unique<WallpaperSetTool>());
+    addTool(std::make_unique<PlasmaShellGetEditModeTool>());
 }
 
 KdeWorkspaceMcpProtocolManager::~KdeWorkspaceMcpProtocolManager() = default;
