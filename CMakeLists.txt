@@ -163,7 +163,7 @@ if(BUILD_TESTING)
     add_definitions(-DBUILD_TESTING)
 endif()
 
-if(ECM_VERSION VERSION_GREATER_EQUAL "6.33.0")
+if(KF6_VERSION VERSION_GREATER_EQUAL "6.33.0")
     add_compile_definitions(QT_ENABLE_STRICT_MODE_UP_TO=0x060C00)
 else()
     add_definitions(-DQT_NO_JAVA_STYLE_ITERATORS)
