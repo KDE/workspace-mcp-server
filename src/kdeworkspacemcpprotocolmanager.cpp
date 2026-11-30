@@ -34,6 +34,8 @@
 #include "virtualdesktop/setvirtualdesktopnametool.h"
 #include "virtualdesktop/switchvirtualdesktoptool.h"
 #include "virtualdesktop/virtualdesktopcounttool.h"
+#include "wallpaper/wallpapergettool.h"
+#include "wallpaper/wallpapersettool.h"
 #include "windowmanager/showdesktoptool.h"
 #include <KConfigGroup>
 #include <KLocalizedString>
@@ -92,6 +94,8 @@ KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<KlipperSetContentsTool>());
     addTool(std::make_unique<KlipperGetHistoryTool>());
     addTool(std::make_unique<KlipperClearHistoryTool>());
+    addTool(std::make_unique<WallpaperGetTool>());
+    addTool(std::make_unique<WallpaperSetTool>());
 }
 
 KdeWorkspaceMcpProtocolManager::~KdeWorkspaceMcpProtocolManager() = default;

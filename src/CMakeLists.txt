@@ -90,6 +90,12 @@ target_sources(
         klipper/klippergethistorytool.cpp
         klipper/klipperclearhistorytool.h
         klipper/klipperclearhistorytool.cpp
+        wallpaper/wallpaperdbus.h
+        wallpaper/wallpaperdbus.cpp
+        wallpaper/wallpapergettool.h
+        wallpaper/wallpapergettool.cpp
+        wallpaper/wallpapersettool.h
+        wallpaper/wallpapersettool.cpp
         kdeworkspacemcpcommandlineparser.h
         kdeworkspacemcpcommandlineparser.cpp
 )

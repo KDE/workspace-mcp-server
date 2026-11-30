@@ -59,7 +59,7 @@ TextAutoGenerateTextMcpProtocolCore::McpProtocolTool SwitchVirtualDesktopTool::d
         QMap<QString, QJsonObject>{{u"desktop"_s,
                                     TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::schemaProperty(
                                         u"integer"_s,
-                                        u"Number of the virtual desktop to switch to, starting at 1 (as listed by virtual_desktop_count)"_s)}},
+                                        u"Number of the virtual desktop to switch to, starting at 1 (as listed by virtual_desktop_get_count)"_s)}},
         {u"desktop"_s});
     ToolUtils::addToolMeta(tool, ToolUtils::VirtualDesktop);
     return tool;

@@ -1,0 +1,19 @@
+/*
+   SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+
+   SPDX-License-Identifier: GPL-2.0-or-later
+*/
+#pragma once
+#include "common/toolbase.h"
+
+class WallpaperGetTool : public ToolBase
+{
+public:
+    WallpaperGetTool();
+    ~WallpaperGetTool() override;
+
+    [[nodiscard]] TextAutoGenerateTextMcpProtocolCore::McpProtocolTool definition() const override;
+
+private:
+    void doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call) override;
+};

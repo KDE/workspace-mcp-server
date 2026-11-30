@@ -61,7 +61,7 @@ TextAutoGenerateTextMcpProtocolCore::McpProtocolTool SetVirtualDesktopNameTool::
         QMap<QString, QJsonObject>{{u"desktop"_s,
                                     TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::schemaProperty(
                                         u"integer"_s,
-                                        u"Number of the virtual desktop to rename, starting at 1 (as listed by virtual_desktop_count)"_s)},
+                                        u"Number of the virtual desktop to rename, starting at 1 (as listed by virtual_desktop_get_count)"_s)},
                                    {u"name"_s,
                                     TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::schemaProperty(
                                         u"string"_s,
