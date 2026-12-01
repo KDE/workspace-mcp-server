@@ -4,6 +4,7 @@
    SPDX-License-Identifier: GPL-2.0-or-later
 */
 
+#include "kdeworkspacemcp_debug.h"
 #include "kdeworkspacemcpcommandlineparser.h"
 #include "kdeworkspacemcpprotocolmanager.h"
 #include <KAboutData>
@@ -13,7 +14,9 @@
 #include <QCommandLineParser>
 #include <QCoreApplication>
 #include <QDBusConnection>
+#include <QDBusConnectionInterface>
 #include <QTimer>
+#include <cstdio>
 #if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 47)
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerUtils>
 #endif
@@ -54,7 +57,15 @@ int main(int argc, char **argv)
         return 0;
     }
 
+    if (QDBusConnection::sessionBus().interface()->isServiceRegistered(u"org.kde.kdeworkspacemcp"_s)) {
+        fprintf(stderr, "%s\n", qPrintable(i18n("KDE Workspace MCP Server is already running.")));
+        return 1;
+    }
+
     const KDBusService service(KDBusService::Unique);
+    QObject::connect(&service, &KDBusService::activateRequested, &app, [](const QStringList &arguments, const QString &workingDirectory) {
+        qCInfo(KDE_WORKSPACE_MCP_LOG) << "Another instance tried to start, arguments:" << arguments << "working directory:" << workingDirectory;
+    });
 
     KdeWorkspaceMcpProtocolManager manager;
     if (!manager.start(parser.value(KdeWorkspaceMcpCommandLineParser::optionParserFromEnum(KdeWorkspaceMcpCommandLineParser::OptionParser::Url)))) {
