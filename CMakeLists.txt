@@ -144,6 +144,7 @@ find_package(
         Crash
         DBusAddons
         KCMUtils
+        Package
 )
 
 find_package(KF6TextAutoGenerateTextMcpProtocolCore ${KTEXTADDONS_MIN_VERSION} CONFIG REQUIRED)

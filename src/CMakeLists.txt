@@ -122,6 +122,8 @@ target_sources(
         kwineffects/kwineffectsissupportedtool.cpp
         kdeworkspacemcpcommandlineparser.h
         kdeworkspacemcpcommandlineparser.cpp
+        plasmawidget/plasmawidgetlistavailabletool.cpp
+        plasmawidget/plasmawidgetlistavailabletool.h
 )
 
 target_link_libraries(
@@ -133,6 +135,7 @@ target_link_libraries(
     KF6::Crash
     KF6::DBusAddons
     Qt::DBus
+    KF6::Package
 )
 
 install(
