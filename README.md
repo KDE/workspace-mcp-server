@@ -93,6 +93,10 @@ configuration is not changed. `effect` is the id of the effect (for example
   shown above all windows).
 - `plasma_widget_list` (read-only): return the installed Plasma
   widgets (applets) with their plugin id and name.
+- `plasma_desktop_widget_add`: add a widget to the desktop of a screen
+  (`plugin`, a plugin id as listed by `plasma_widget_list`, and optional
+  `screen`). Fails when the widget is not installed or when Plasma is
+  immutable (widgets locked).
 
 ### Wallpaper
 

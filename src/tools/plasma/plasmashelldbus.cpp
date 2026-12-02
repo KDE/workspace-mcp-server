@@ -45,3 +45,10 @@ QDBusPendingCall PlasmaShellDBus::immutable()
     const QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, u"immutable"_s);
     return QDBusConnection::sessionBus().asyncCall(message);
 }
+
+QDBusPendingCall PlasmaShellDBus::evaluateScript(const QString &script)
+{
+    QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, u"evaluateScript"_s);
+    message.setArguments({script});
+    return QDBusConnection::sessionBus().asyncCall(message);
+}

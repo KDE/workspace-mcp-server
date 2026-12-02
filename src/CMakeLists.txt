@@ -126,6 +126,10 @@ target_sources(
         kdeworkspacemcpcommandlineparser.cpp
         tools/plasmawidget/plasmawidgetlistavailabletool.cpp
         tools/plasmawidget/plasmawidgetlistavailabletool.h
+        tools/plasmawidget/plasmawidgetutils.cpp
+        tools/plasmawidget/plasmawidgetutils.h
+        tools/plasmawidget/plasmawidgetaddtool.cpp
+        tools/plasmawidget/plasmawidgetaddtool.h
 )
 
 target_link_libraries(

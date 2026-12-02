@@ -34,6 +34,7 @@
 #include "tools/plasma/plasmashelltoggleactivitymanagertool.h"
 #include "tools/plasma/plasmashelltoggledashboardtool.h"
 #include "tools/plasma/plasmashelltogglewidgetexplorertool.h"
+#include "tools/plasmawidget/plasmawidgetaddtool.h"
 #include "tools/plasmawidget/plasmawidgetlistavailabletool.h"
 #include "tools/screensaver/locktool.h"
 #include "tools/screensaver/screensavergetactivetool.h"
@@ -120,6 +121,7 @@ KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<KWinEffectsIsSupportedTool>());
     addTool(std::make_unique<PlasmaWidgetListAvailableTool>());
     addTool(std::make_unique<PlasmaShellImmutableTool>());
+    addTool(std::make_unique<PlasmaWidgetAddTool>());
 }
 
 KdeWorkspaceMcpProtocolManager::~KdeWorkspaceMcpProtocolManager() = default;

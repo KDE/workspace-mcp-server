@@ -14,4 +14,5 @@ namespace PlasmaShellDBus
 [[nodiscard]] QDBusPendingCall toggleActivityManager();
 [[nodiscard]] QDBusPendingCall toggleDashboard();
 [[nodiscard]] QDBusPendingCall immutable();
+[[nodiscard]] QDBusPendingCall evaluateScript(const QString &script);
 }
