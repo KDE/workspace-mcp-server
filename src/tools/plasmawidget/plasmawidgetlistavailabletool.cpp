@@ -7,7 +7,10 @@
 #include "common/toolutils.h"
 #include <KLocalizedString>
 #include <KPackage/PackageLoader>
+#include <KPluginMetaData>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolCall>
+
+#include <algorithm>
 
 using namespace Qt::Literals::StringLiterals;
 
@@ -27,7 +30,17 @@ TextAutoGenerateTextMcpProtocolCore::McpProtocolTool PlasmaWidgetListAvailableTo
 
 void PlasmaWidgetListAvailableTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call)
 {
-    const QList<KPluginMetaData> applets = KPackage::PackageLoader::self()->listPackages(u"Plasma/Applet"_s);
+    QList<KPluginMetaData> applets = KPackage::PackageLoader::self()->listPackages(u"Plasma/Applet"_s);
+    // Applets compiled as binary plugins (QML embedded in the .so) have no KPackage directory
+    const QList<KPluginMetaData> plugins = KPluginMetaData::findPlugins(u"plasma/applets"_s, {}, KPluginMetaData::AllowEmptyMetaData);
+    for (const KPluginMetaData &plugin : plugins) {
+        const bool alreadyListed = std::any_of(applets.cbegin(), applets.cend(), [&plugin](const KPluginMetaData &md) {
+            return md.pluginId() == plugin.pluginId();
+        });
+        if (!alreadyListed) {
+            applets.append(plugin);
+        }
+    }
 
     QStringList lines;
     lines.reserve(applets.count() + 1);
