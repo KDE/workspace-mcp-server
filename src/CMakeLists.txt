@@ -100,6 +100,8 @@ target_sources(
         tools/plasma/plasmashelldbus.cpp
         tools/plasma/plasmashellgeteditmodetool.h
         tools/plasma/plasmashellgeteditmodetool.cpp
+        tools/plasma/plasmashellimmutabletool.h
+        tools/plasma/plasmashellimmutabletool.cpp
         tools/plasma/plasmashelltogglewidgetexplorertool.h
         tools/plasma/plasmashelltogglewidgetexplorertool.cpp
         tools/plasma/plasmashelltoggleactivitymanagertool.h

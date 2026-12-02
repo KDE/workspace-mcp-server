@@ -30,6 +30,7 @@
 #include "tools/kwineffects/kwineffectstoggletool.h"
 #include "tools/kwineffects/kwineffectsunloadtool.h"
 #include "tools/plasma/plasmashellgeteditmodetool.h"
+#include "tools/plasma/plasmashellimmutabletool.h"
 #include "tools/plasma/plasmashelltoggleactivitymanagertool.h"
 #include "tools/plasma/plasmashelltoggledashboardtool.h"
 #include "tools/plasma/plasmashelltogglewidgetexplorertool.h"
@@ -118,6 +119,7 @@ KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<KWinEffectsIsLoadedTool>());
     addTool(std::make_unique<KWinEffectsIsSupportedTool>());
     addTool(std::make_unique<PlasmaWidgetListAvailableTool>());
+    addTool(std::make_unique<PlasmaShellImmutableTool>());
 }
 
 KdeWorkspaceMcpProtocolManager::~KdeWorkspaceMcpProtocolManager() = default;

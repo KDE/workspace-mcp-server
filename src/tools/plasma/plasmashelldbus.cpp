@@ -39,3 +39,9 @@ QDBusPendingCall PlasmaShellDBus::toggleDashboard()
     const QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, u"toggleDashboard"_s);
     return QDBusConnection::sessionBus().asyncCall(message);
 }
+
+QDBusPendingCall PlasmaShellDBus::immutable()
+{
+    const QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, u"immutable"_s);
+    return QDBusConnection::sessionBus().asyncCall(message);
+}

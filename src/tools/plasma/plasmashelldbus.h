@@ -13,4 +13,5 @@ namespace PlasmaShellDBus
 [[nodiscard]] QDBusPendingCall toggleWidgetExplorer();
 [[nodiscard]] QDBusPendingCall toggleActivityManager();
 [[nodiscard]] QDBusPendingCall toggleDashboard();
+[[nodiscard]] QDBusPendingCall immutable();
 }
