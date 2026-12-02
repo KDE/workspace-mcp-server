@@ -7,7 +7,7 @@ SPDX-License-Identifier: CC0-1.0
 
 [MCP](https://modelcontextprotocol.io) server for the KDE Plasma workspace.
 It lets an MCP client (for example an LLM assistant) query and change the
-workspace through KWin and other Plasma D-Bus services.
+workspace through KWin, the Plasma shell and other Plasma D-Bus services.
 
 The server uses the Streamable HTTP transport provided by the KTextAddons
 MCP protocol library.
@@ -63,6 +63,44 @@ workspace; the others ask for confirmation (see below).
 
 - `show_desktop`: show the desktop by minimizing all windows, or restore
   them (`show`).
+
+### KWin effects
+
+Effects are loaded or unloaded for the current session only: the KWin
+configuration is not changed. `effect` is the id of the effect (for example
+`zoom` or `wobblywindows`) as listed by `kwin_effects_list`.
+
+- `kwin_effects_list` (read-only): return the ids of the available effects,
+  and which ones are loaded and currently active.
+- `kwin_effects_is_loaded` (read-only): return whether an effect is loaded
+  (`effect`).
+- `kwin_effects_is_supported` (read-only): return whether an effect is
+  supported by the current compositing backend (`effect`).
+- `kwin_effects_load` / `kwin_effects_unload`: load or unload an effect
+  (`effect`).
+- `kwin_effects_toggle`: load the effect if it is not loaded, unload it
+  otherwise (`effect`).
+
+### Plasma shell
+
+- `plasma_get_edit_mode` (read-only): return whether the Plasma shell is in
+  edit mode.
+- `plasma_get_immutable` (read-only): return whether the Plasma shell is
+  immutable (widgets locked).
+- `plasma_toggle_widget_explorer`: open or close the widget explorer.
+- `plasma_toggle_activity_manager`: open or close the activity manager.
+- `plasma_toggle_dashboard`: show or hide the dashboard (desktop widgets
+  shown above all windows).
+- `plasma_widget_list_available` (read-only): return the installed Plasma
+  widgets (applets) with their plugin id and name.
+
+### Wallpaper
+
+- `plasma_wallpaper_get` (read-only): return the wallpaper plugin and its
+  configuration for a screen, as a JSON object (optional `screen`, numbered
+  from 0; the first screen by default).
+- `plasma_wallpaper_set`: set the image used as wallpaper (`image`, an
+  absolute path or a URL such as `file:///…`, and optional `screen`).
 
 ### Plasma appearance
 
@@ -121,12 +159,14 @@ Debug output uses the `org.kde.kdeworkspacemcp` logging category.
 - Linux or FreeBSD
 - Qt >= 6.10 (Core, DBus, Widgets)
 - KDE Frameworks >= 6.30 (I18n, CoreAddons, Config, Crash, DBusAddons,
-  KCMUtils)
+  KCMUtils, Package)
 - KTextAddons >= 2.3.46 (TextAutoGenerateTextMcpProtocolCore and
   TextAutoGenerateTextMcpProtocolWidgets)
 - At runtime, the Plasma services used by the tools: KWin (virtual
-  desktops, show desktop), the activity manager (`kactivitymanagerd`), the
-  screen locker, Klipper (clipboard) and the `plasma-apply-colorscheme`,
+  desktops, show desktop, effects), the Plasma shell (`plasmashell`:
+  edit mode, widget explorer, dashboard, wallpaper), the activity manager
+  (`kactivitymanagerd`), the screen locker, Klipper (clipboard) and the
+  `plasma-apply-colorscheme`,
   `plasma-apply-desktoptheme` and `plasma-apply-cursortheme` commands
 
 ## Build
