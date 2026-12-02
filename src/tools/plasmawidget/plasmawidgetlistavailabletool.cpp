@@ -17,9 +17,9 @@ PlasmaWidgetListAvailableTool::~PlasmaWidgetListAvailableTool() = default;
 TextAutoGenerateTextMcpProtocolCore::McpProtocolTool PlasmaWidgetListAvailableTool::definition() const
 {
     TextAutoGenerateTextMcpProtocolCore::McpProtocolTool tool =
-        TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(i18n("List Available Plasma Widgets"),
+        TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(u"plasma_widget_list"_s,
+                                                                               i18n("List Available Plasma Widgets"),
                                                                                u"Return the installed Plasma widgets (applets) with their plugin id and name"_s,
-                                                                               u"Return the available widgets."_s,
                                                                                TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::ReadOnly);
     ToolUtils::addToolMeta(tool, ToolUtils::Plasma);
     return tool;

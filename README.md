@@ -91,7 +91,7 @@ configuration is not changed. `effect` is the id of the effect (for example
 - `plasma_toggle_activity_manager`: open or close the activity manager.
 - `plasma_toggle_dashboard`: show or hide the dashboard (desktop widgets
   shown above all windows).
-- `plasma_widget_list_available` (read-only): return the installed Plasma
+- `plasma_widget_list` (read-only): return the installed Plasma
   widgets (applets) with their plugin id and name.
 
 ### Wallpaper
