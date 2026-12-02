@@ -176,6 +176,7 @@ if(BUILD_TESTING)
 endif()
 
 add_subdirectory(src)
+add_subdirectory(kcm)
 
 ecm_qt_install_logging_categories(EXPORT KDEWORKSPACEMCP FILE kdeworkspacemcp.categories DESTINATION ${KDE_INSTALL_LOGGINGCATEGORIESDIR})
 

@@ -147,7 +147,6 @@ install(
 )
 
 add_subdirectory(data)
-add_subdirectory(kcm)
 
 if(BUILD_TESTING)
     add_subdirectory(autotests)
