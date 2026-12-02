@@ -56,13 +56,14 @@ int main(int argc, char **argv)
 #endif
         return 0;
     }
+    const bool replace = parser.isSet(KdeWorkspaceMcpCommandLineParser::optionParserFromEnum(KdeWorkspaceMcpCommandLineParser::OptionParser::Replace));
 
-    if (QDBusConnection::sessionBus().interface()->isServiceRegistered(u"org.kde.kdeworkspacemcp"_s)) {
+    if (!replace && QDBusConnection::sessionBus().interface()->isServiceRegistered(u"org.kde.kdeworkspacemcp"_s)) {
         fprintf(stderr, "%s\n", qPrintable(i18n("KDE Workspace MCP Server is already running.")));
         return 1;
     }
 
-    const KDBusService service(KDBusService::Unique);
+    const KDBusService service(KDBusService::Unique | (replace ? KDBusService::Replace : KDBusService::StartupOptions{}));
     QObject::connect(&service, &KDBusService::activateRequested, &app, [](const QStringList &arguments, const QString &workingDirectory) {
         qCInfo(KDE_WORKSPACE_MCP_LOG) << "Another instance tried to start, arguments:" << arguments << "working directory:" << workingDirectory;
     });

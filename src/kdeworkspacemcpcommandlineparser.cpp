@@ -31,6 +31,7 @@ void KdeWorkspaceMcpCommandLineParser::initializeCommandLine(QCommandLineParser 
     QCommandLineOption selfTestOption(optionParserFromEnum(OptionParser::SelfTest), QStringLiteral("internal, for automated testing"));
     selfTestOption.setFlags(QCommandLineOption::HiddenFromHelp);
     parser->addOption(selfTestOption);
+    parser->addOption(QCommandLineOption(QStringList() << optionParserFromEnum(OptionParser::Replace), i18nc("@info:shell", "Replace an existing instance.")));
 }
 
 QString KdeWorkspaceMcpCommandLineParser::optionParserFromEnum(OptionParser e)
@@ -42,6 +43,8 @@ QString KdeWorkspaceMcpCommandLineParser::optionParserFromEnum(OptionParser e)
         return u"url"_s;
     case OptionParser::SelfTest:
         return u"self-test"_s;
+    case OptionParser::Replace:
+        return u"replace"_s;
     }
     return {};
 }
