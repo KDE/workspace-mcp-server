@@ -115,6 +115,9 @@ configuration is not changed. `effect` is the id of the effect (for example
   from 0; the first screen by default).
 - `plasma_wallpaper_set`: set the image used as wallpaper (`image`, an
   absolute path or a URL such as `file:///…`, and optional `screen`).
+- `plasma_wallpaper_list` (read-only): return the installed wallpapers
+  (packages and images) with their name and path; the path can be passed
+  as `image` to `plasma_wallpaper_set`.
 
 ### Plasma appearance
 
@@ -135,6 +138,17 @@ configuration is not changed. `effect` is the id of the effect (for example
 - `plasma_clipboard_get_history` (read-only): return the clipboard history
   as a JSON array of strings, most recent first.
 - `plasma_clipboard_clear_history`: clear the whole clipboard history.
+
+### Power management
+
+- `power_management_get_battery_remaining_time` (read-only): return the
+  estimated time left before the battery is empty (no estimate on AC power
+  or without a battery).
+- `power_management_get_charge_thresholds` (read-only): return the battery
+  charge start and stop thresholds, in percent (0 and 100 mean no limit),
+  and whether battery conservation mode is enabled.
+- `power_management_get_lid_state` (read-only): return whether the
+  computer has a lid and whether it is closed.
 
 ## Confirmation
 
@@ -180,7 +194,8 @@ Debug output uses the `org.kde.kdeworkspacemcp` logging category.
   desktops, show desktop, effects), the Plasma shell (`plasmashell`:
   edit mode, widget explorer, dashboard, wallpaper), the activity manager
   (`kactivitymanagerd`), the screen locker, the notification server
-  (Do not disturb), Klipper (clipboard) and the
+  (Do not disturb), Klipper (clipboard), PowerDevil (power management)
+  and the
   `plasma-apply-colorscheme`,
   `plasma-apply-desktoptheme` and `plasma-apply-cursortheme` commands
 

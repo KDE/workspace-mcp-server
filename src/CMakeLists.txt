@@ -96,6 +96,8 @@ target_sources(
         tools/wallpaper/wallpapergettool.cpp
         tools/wallpaper/wallpapersettool.h
         tools/wallpaper/wallpapersettool.cpp
+        tools/wallpaper/wallpaperlisttool.h
+        tools/wallpaper/wallpaperlisttool.cpp
         tools/plasma/plasmashelldbus.h
         tools/plasma/plasmashelldbus.cpp
         tools/plasma/plasmashellgeteditmodetool.h
@@ -138,6 +140,14 @@ target_sources(
         tools/notifications/notificationsinhibittool.h
         tools/notifications/notificationsuninhibittool.cpp
         tools/notifications/notificationsuninhibittool.h
+        tools/powermanagement/powermanagementdbus.cpp
+        tools/powermanagement/powermanagementdbus.h
+        tools/powermanagement/powermanagementbatteryremainingtimetool.cpp
+        tools/powermanagement/powermanagementbatteryremainingtimetool.h
+        tools/powermanagement/powermanagementchargethresholdstool.cpp
+        tools/powermanagement/powermanagementchargethresholdstool.h
+        tools/powermanagement/powermanagementlidstatetool.cpp
+        tools/powermanagement/powermanagementlidstatetool.h
 )
 
 target_link_libraries(

@@ -39,6 +39,9 @@
 #include "tools/plasma/plasmashelltogglewidgetexplorertool.h"
 #include "tools/plasmawidget/plasmawidgetaddtool.h"
 #include "tools/plasmawidget/plasmawidgetlistavailabletool.h"
+#include "tools/powermanagement/powermanagementbatteryremainingtimetool.h"
+#include "tools/powermanagement/powermanagementchargethresholdstool.h"
+#include "tools/powermanagement/powermanagementlidstatetool.h"
 #include "tools/screensaver/locktool.h"
 #include "tools/screensaver/screensavergetactivetool.h"
 #include "tools/screensaver/screensaversetactivetool.h"
@@ -51,6 +54,7 @@
 #include "tools/virtualdesktop/switchvirtualdesktoptool.h"
 #include "tools/virtualdesktop/virtualdesktopcounttool.h"
 #include "tools/wallpaper/wallpapergettool.h"
+#include "tools/wallpaper/wallpaperlisttool.h"
 #include "tools/wallpaper/wallpapersettool.h"
 #include "tools/windowmanager/showdesktoptool.h"
 #include <KConfigGroup>
@@ -128,6 +132,10 @@ KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<NotificationsGetInhibitedTool>());
     addTool(std::make_unique<NotificationsInhibitTool>());
     addTool(std::make_unique<NotificationsUnInhibitTool>());
+    addTool(std::make_unique<WallpaperListTool>());
+    addTool(std::make_unique<PowerManagementBatteryRemainingTimeTool>());
+    addTool(std::make_unique<PowerManagementChargeThresholdsTool>());
+    addTool(std::make_unique<PowerManagementLidStateTool>());
 }
 
 KdeWorkspaceMcpProtocolManager::~KdeWorkspaceMcpProtocolManager() = default;

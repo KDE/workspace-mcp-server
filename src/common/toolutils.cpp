@@ -29,6 +29,8 @@ QString ToolUtils::groupTitleFromType(TitleType type)
         return i18n("KWin Effects");
     case Notifications:
         return i18n("Notifications");
+    case PowerManagement:
+        return i18n("Power Management");
     }
     Q_UNREACHABLE();
     return {};
@@ -51,6 +53,8 @@ QString ToolUtils::groupFromType(TitleType type)
         return u"kwin_effects"_s;
     case Notifications:
         return u"notifications"_s;
+    case PowerManagement:
+        return u"power_management"_s;
     }
     Q_UNREACHABLE();
     return {};
