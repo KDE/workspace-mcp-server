@@ -130,6 +130,14 @@ target_sources(
         tools/plasmawidget/plasmawidgetutils.h
         tools/plasmawidget/plasmawidgetaddtool.cpp
         tools/plasmawidget/plasmawidgetaddtool.h
+        tools/notifications/notificationsdbus.cpp
+        tools/notifications/notificationsdbus.h
+        tools/notifications/notificationsgetinhibitedtool.cpp
+        tools/notifications/notificationsgetinhibitedtool.h
+        tools/notifications/notificationsinhibittool.cpp
+        tools/notifications/notificationsinhibittool.h
+        tools/notifications/notificationsuninhibittool.cpp
+        tools/notifications/notificationsuninhibittool.h
 )
 
 target_link_libraries(

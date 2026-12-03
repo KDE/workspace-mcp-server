@@ -27,6 +27,8 @@ QString ToolUtils::groupTitleFromType(TitleType type)
         return i18n("Plasma");
     case KWinEffects:
         return i18n("KWin Effects");
+    case Notifications:
+        return i18n("Notifications");
     }
     Q_UNREACHABLE();
     return {};
@@ -47,6 +49,8 @@ QString ToolUtils::groupFromType(TitleType type)
         return u"plasma"_s;
     case KWinEffects:
         return u"kwin_effects"_s;
+    case Notifications:
+        return u"notifications"_s;
     }
     Q_UNREACHABLE();
     return {};

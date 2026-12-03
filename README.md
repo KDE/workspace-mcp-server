@@ -59,6 +59,16 @@ workspace; the others ask for confirmation (see below).
   screen (`active`; deactivation is not supported).
 - `screen_saver_lock_screen`: lock the screen of the current session.
 
+### Notifications ("Do not disturb")
+
+- `notifications_get_inhibited` (read-only): return whether notifications
+  are inhibited ("Do not disturb" mode).
+- `notifications_inhibit`: enable "Do not disturb" (optional `reason`) and
+  return a cookie. The inhibition lasts until it is released or until the
+  server exits.
+- `notifications_uninhibit`: release an inhibition (`cookie`, as returned
+  by `notifications_inhibit`).
+
 ### Window manager
 
 - `show_desktop`: show the desktop by minimizing all windows, or restore
@@ -169,7 +179,8 @@ Debug output uses the `org.kde.kdeworkspacemcp` logging category.
 - At runtime, the Plasma services used by the tools: KWin (virtual
   desktops, show desktop, effects), the Plasma shell (`plasmashell`:
   edit mode, widget explorer, dashboard, wallpaper), the activity manager
-  (`kactivitymanagerd`), the screen locker, Klipper (clipboard) and the
+  (`kactivitymanagerd`), the screen locker, the notification server
+  (Do not disturb), Klipper (clipboard) and the
   `plasma-apply-colorscheme`,
   `plasma-apply-desktoptheme` and `plasma-apply-cursortheme` commands
 

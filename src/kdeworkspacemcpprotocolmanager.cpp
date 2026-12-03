@@ -29,6 +29,9 @@
 #include "tools/kwineffects/kwineffectsloadtool.h"
 #include "tools/kwineffects/kwineffectstoggletool.h"
 #include "tools/kwineffects/kwineffectsunloadtool.h"
+#include "tools/notifications/notificationsgetinhibitedtool.h"
+#include "tools/notifications/notificationsinhibittool.h"
+#include "tools/notifications/notificationsuninhibittool.h"
 #include "tools/plasma/plasmashellgeteditmodetool.h"
 #include "tools/plasma/plasmashellimmutabletool.h"
 #include "tools/plasma/plasmashelltoggleactivitymanagertool.h"
@@ -122,6 +125,9 @@ KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<PlasmaWidgetListAvailableTool>());
     addTool(std::make_unique<PlasmaShellImmutableTool>());
     addTool(std::make_unique<PlasmaWidgetAddTool>());
+    addTool(std::make_unique<NotificationsGetInhibitedTool>());
+    addTool(std::make_unique<NotificationsInhibitTool>());
+    addTool(std::make_unique<NotificationsUnInhibitTool>());
 }
 
 KdeWorkspaceMcpProtocolManager::~KdeWorkspaceMcpProtocolManager() = default;

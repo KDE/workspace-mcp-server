@@ -23,6 +23,7 @@ enum TitleType : uint8_t {
     WindowManager,
     Plasma,
     KWinEffects,
+    Notifications,
 };
 
 void addToolMeta(TextAutoGenerateTextMcpProtocolCore::McpProtocolTool &tool, TitleType type);
