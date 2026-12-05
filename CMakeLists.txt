@@ -151,7 +151,7 @@ find_package(KF6TextAutoGenerateTextMcpProtocolCore ${KTEXTADDONS_MIN_VERSION} C
 find_package(KF6TextAutoGenerateTextMcpProtocolWidgets ${KTEXTADDONS_MIN_VERSION} CONFIG REQUIRED)
 
 ecm_set_disabled_deprecation_versions(QT 6.12.0
-    KF 6.32.0
+    KF 6.33.0
 )
 
 option(USE_UNITY_CMAKE_SUPPORT "Use UNITY cmake support (speedup compile time)" OFF)
