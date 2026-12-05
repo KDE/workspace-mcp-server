@@ -56,6 +56,13 @@ int main(int argc, char **argv)
 #endif
         return 0;
     }
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 51)
+    if (parser.isSet(KdeWorkspaceMcpCommandLineParser::optionParserFromEnum(KdeWorkspaceMcpCommandLineParser::OptionParser::ListToolsWithArguments))) {
+        const KdeWorkspaceMcpProtocolManager manager;
+        TextAutoGenerateTextMcpProtocolCore::McpProtocolServerUtils::printToolsWithArguments(manager.tools());
+        return 0;
+    }
+#endif
     const bool replace = parser.isSet(KdeWorkspaceMcpCommandLineParser::optionParserFromEnum(KdeWorkspaceMcpCommandLineParser::OptionParser::Replace));
 
     if (!replace && QDBusConnection::sessionBus().interface()->isServiceRegistered(u"org.kde.kdeworkspacemcp"_s)) {

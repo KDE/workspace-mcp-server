@@ -20,6 +20,7 @@ public:
         Url,
         SelfTest,
         Replace,
+        ListToolsWithArguments,
     };
 
     explicit KdeWorkspaceMcpCommandLineParser(QCommandLineParser *parser);
