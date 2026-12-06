@@ -5,7 +5,7 @@ cmake_minimum_required(VERSION 3.29)
 project(kde-workspace-mcp VERSION 0.3.0 LANGUAGES CXX)
 
 if(NOT CMAKE_SYSTEM_NAME MATCHES "Linux|FreeBSD")
-    message(FATAL_ERROR "kde-workspace-assist only supports Linux and FreeBSD for the moment.")
+    message(FATAL_ERROR "kde-workspace-mcp only supports Linux and FreeBSD for the moment.")
 endif()
 
 set(KF_MIN_VERSION "6.30.0")
