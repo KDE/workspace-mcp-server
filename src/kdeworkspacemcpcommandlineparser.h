@@ -20,7 +20,9 @@ public:
         Url,
         SelfTest,
         Replace,
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 51)
         ListToolsWithArguments,
+#endif
     };
 
     explicit KdeWorkspaceMcpCommandLineParser(QCommandLineParser *parser);

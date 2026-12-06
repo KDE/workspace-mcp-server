@@ -49,8 +49,10 @@ QString KdeWorkspaceMcpCommandLineParser::optionParserFromEnum(OptionParser e)
         return u"self-test"_s;
     case OptionParser::Replace:
         return u"replace"_s;
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 51)
     case OptionParser::ListToolsWithArguments:
         return u"list-tools-with-arguments"_s;
+#endif
     }
     return {};
 }
