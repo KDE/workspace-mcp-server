@@ -8,7 +8,7 @@ if(NOT CMAKE_SYSTEM_NAME MATCHES "Linux|FreeBSD")
     message(FATAL_ERROR "kde-workspace-mcp only supports Linux and FreeBSD for the moment.")
 endif()
 
-set(KF_MIN_VERSION "6.30.0")
+set(KF_MIN_VERSION "6.31.0")
 set(QT_REQUIRED_VERSION "6.10.0")
 set(KTEXTADDONS_MIN_VERSION "2.3.46")
 
