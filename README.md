@@ -149,6 +149,13 @@ configuration is not changed. `effect` is the id of the effect (for example
   and whether battery conservation mode is enabled.
 - `power_management_get_lid_state` (read-only): return whether the
   computer has a lid and whether it is closed.
+- `power_management_get_screen_brightness` (read-only): return the displays
+  which support brightness control with their id, label, whether they are
+  built-in and their brightness in percent.
+- `power_management_set_screen_brightness`: set the brightness in percent
+  (`brightness`, from 0 to 100; 0 is the lowest brightness that keeps the
+  display on) of a display (optional `display`, id or label as listed by
+  `power_management_get_screen_brightness`), or of all displays by default.
 
 ## Confirmation
 
@@ -194,7 +201,8 @@ Debug output uses the `org.kde.kdeworkspacemcp` logging category.
   desktops, show desktop, effects), the Plasma shell (`plasmashell`:
   edit mode, widget explorer, dashboard, wallpaper), the activity manager
   (`kactivitymanagerd`), the screen locker, the notification server
-  (Do not disturb), Klipper (clipboard), PowerDevil (power management)
+  (Do not disturb), Klipper (clipboard), PowerDevil (power management,
+  screen brightness)
   and the
   `plasma-apply-colorscheme`,
   `plasma-apply-desktoptheme` and `plasma-apply-cursortheme` commands

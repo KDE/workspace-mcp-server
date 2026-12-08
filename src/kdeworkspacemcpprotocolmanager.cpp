@@ -41,7 +41,9 @@
 #include "tools/plasmawidget/plasmawidgetlistavailabletool.h"
 #include "tools/powermanagement/powermanagementbatteryremainingtimetool.h"
 #include "tools/powermanagement/powermanagementchargethresholdstool.h"
+#include "tools/powermanagement/powermanagementgetscreenbrightnesstool.h"
 #include "tools/powermanagement/powermanagementlidstatetool.h"
+#include "tools/powermanagement/powermanagementsetscreenbrightnesstool.h"
 #include "tools/screensaver/locktool.h"
 #include "tools/screensaver/screensavergetactivetool.h"
 #include "tools/screensaver/screensaversetactivetool.h"
@@ -136,6 +138,8 @@ KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<PowerManagementBatteryRemainingTimeTool>());
     addTool(std::make_unique<PowerManagementChargeThresholdsTool>());
     addTool(std::make_unique<PowerManagementLidStateTool>());
+    addTool(std::make_unique<PowerManagementGetScreenBrightnessTool>());
+    addTool(std::make_unique<PowerManagementSetScreenBrightnessTool>());
 }
 
 KdeWorkspaceMcpProtocolManager::~KdeWorkspaceMcpProtocolManager() = default;

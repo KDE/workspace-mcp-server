@@ -148,6 +148,12 @@ target_sources(
         tools/powermanagement/powermanagementchargethresholdstool.h
         tools/powermanagement/powermanagementlidstatetool.cpp
         tools/powermanagement/powermanagementlidstatetool.h
+        tools/powermanagement/screenbrightnessdbus.cpp
+        tools/powermanagement/screenbrightnessdbus.h
+        tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp
+        tools/powermanagement/powermanagementgetscreenbrightnesstool.h
+        tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp
+        tools/powermanagement/powermanagementsetscreenbrightnesstool.h
 )
 
 target_link_libraries(
