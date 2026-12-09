@@ -5,13 +5,16 @@
 */
 #pragma once
 #include "textautogeneratetextmcpprotocolcore_version.h"
-#include <QList>
 #include <QString>
+#include <cstdint>
 class QCommandLineParser;
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION < QT_VERSION_CHECK(2, 3, 47)
+#include <QList>
 namespace TextAutoGenerateTextMcpProtocolCore
 {
 class McpProtocolTool;
 }
+#endif
 class KdeWorkspaceMcpCommandLineParser
 {
 public:

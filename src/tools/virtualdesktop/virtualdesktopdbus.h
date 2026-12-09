@@ -10,8 +10,6 @@
 #include <QString>
 #include <QVariantMap>
 
-class QDBusMessage;
-
 // Access to KWin virtual desktop manager (org.kde.KWin.VirtualDesktopManager)
 namespace VirtualDesktopDBus
 {

@@ -7,8 +7,8 @@
 #pragma once
 
 #include <QString>
+#include <cstdint>
 
-class QJsonObject;
 class QProcess;
 namespace TextAutoGenerateTextMcpProtocolCore
 {

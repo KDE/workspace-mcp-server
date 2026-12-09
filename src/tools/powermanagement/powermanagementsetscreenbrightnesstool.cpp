@@ -8,7 +8,6 @@
 #include "powermanagementdbus.h"
 #include "screenbrightnessdbus.h"
 #include <KLocalizedString>
-#include <QDBusPendingReply>
 #include <QJsonValue>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolArguments>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolCall>

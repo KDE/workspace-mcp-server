@@ -6,6 +6,7 @@
 #pragma once
 
 #include <QDBusPendingCall>
+#include <QString>
 
 namespace KlipperDBus
 {
