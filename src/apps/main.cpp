@@ -47,10 +47,12 @@ int main(int argc, char **argv)
 
 #if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 56)
     using TextAutoGenerateTextMcpProtocolCore::McpProtocolServerCommandLineParser;
-    const McpProtocolServerCommandLineParser commandLineParser(&parser,
-                                                               McpProtocolServerCommandLineParser::Option::Url
-                                                                   | McpProtocolServerCommandLineParser::Option::Replace
-                                                                   | McpProtocolServerCommandLineParser::Option::SelfTest);
+    McpProtocolServerCommandLineParser::Options options = McpProtocolServerCommandLineParser::Option::Url | McpProtocolServerCommandLineParser::Option::Replace
+        | McpProtocolServerCommandLineParser::Option::SelfTest;
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 58)
+    options |= McpProtocolServerCommandLineParser::Option::NoStateless;
+#endif
+    const McpProtocolServerCommandLineParser commandLineParser(&parser, options);
 #else
     KdeWorkspaceMcpCommandLineParser commandLineParser(&parser);
 #endif
@@ -66,6 +68,9 @@ int main(int argc, char **argv)
     const bool replace = commandLineParser.replace();
     const QString url = commandLineParser.url();
     const bool selfTest = commandLineParser.selfTest();
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 58)
+    const bool stateless = !commandLineParser.noStateless();
+#endif
 #else
     if (parser.isSet(KdeWorkspaceMcpCommandLineParser::optionParserFromEnum(KdeWorkspaceMcpCommandLineParser::OptionParser::ListTools))) {
         const KdeWorkspaceMcpProtocolManager manager;
@@ -107,6 +112,9 @@ int main(int argc, char **argv)
     });
 
     KdeWorkspaceMcpProtocolManager manager;
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 58)
+    manager.setStatelessProtocolEnabled(stateless);
+#endif
     if (!manager.start(url)) {
         return 0;
     }
