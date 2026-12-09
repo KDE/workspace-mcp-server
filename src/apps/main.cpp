@@ -17,7 +17,9 @@
 #include <QDBusConnectionInterface>
 #include <QTimer>
 #include <cstdio>
-#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 47)
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 56)
+#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerCommandLineParser>
+#elif TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 47)
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerUtils>
 #endif
 
@@ -43,10 +45,28 @@ int main(int argc, char **argv)
 
     QCommandLineParser parser;
 
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 56)
+    using TextAutoGenerateTextMcpProtocolCore::McpProtocolServerCommandLineParser;
+    const McpProtocolServerCommandLineParser commandLineParser(&parser,
+                                                               McpProtocolServerCommandLineParser::Option::Url
+                                                                   | McpProtocolServerCommandLineParser::Option::Replace
+                                                                   | McpProtocolServerCommandLineParser::Option::SelfTest);
+#else
     KdeWorkspaceMcpCommandLineParser commandLineParser(&parser);
+#endif
     aboutData.setupCommandLine(&parser);
     parser.process(app);
     aboutData.processCommandLine(&parser);
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 56)
+    if (commandLineParser.toolsOptionRequested()) {
+        const KdeWorkspaceMcpProtocolManager manager;
+        commandLineParser.printRequestedTools(manager.tools());
+        return 0;
+    }
+    const bool replace = commandLineParser.replace();
+    const QString url = commandLineParser.url();
+    const bool selfTest = commandLineParser.selfTest();
+#else
     if (parser.isSet(KdeWorkspaceMcpCommandLineParser::optionParserFromEnum(KdeWorkspaceMcpCommandLineParser::OptionParser::ListTools))) {
         const KdeWorkspaceMcpProtocolManager manager;
 #if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 47)
@@ -72,6 +92,9 @@ int main(int argc, char **argv)
     }
 #endif
     const bool replace = parser.isSet(KdeWorkspaceMcpCommandLineParser::optionParserFromEnum(KdeWorkspaceMcpCommandLineParser::OptionParser::Replace));
+    const QString url = parser.value(KdeWorkspaceMcpCommandLineParser::optionParserFromEnum(KdeWorkspaceMcpCommandLineParser::OptionParser::Url));
+    const bool selfTest = parser.isSet(KdeWorkspaceMcpCommandLineParser::optionParserFromEnum(KdeWorkspaceMcpCommandLineParser::OptionParser::SelfTest));
+#endif
 
     if (!replace && QDBusConnection::sessionBus().interface()->isServiceRegistered(u"org.kde.kdeworkspacemcp"_s)) {
         fprintf(stderr, "%s\n", qPrintable(i18n("KDE Workspace MCP Server is already running.")));
@@ -84,11 +107,11 @@ int main(int argc, char **argv)
     });
 
     KdeWorkspaceMcpProtocolManager manager;
-    if (!manager.start(parser.value(KdeWorkspaceMcpCommandLineParser::optionParserFromEnum(KdeWorkspaceMcpCommandLineParser::OptionParser::Url)))) {
+    if (!manager.start(url)) {
         return 0;
     }
     QDBusConnection::sessionBus().registerObject(u"/"_s, &manager, QDBusConnection::ExportScriptableSlots);
-    if (parser.isSet(KdeWorkspaceMcpCommandLineParser::optionParserFromEnum(KdeWorkspaceMcpCommandLineParser::OptionParser::SelfTest))) {
+    if (selfTest) {
         QTimer::singleShot(std::chrono::milliseconds(250), &app, &QCoreApplication::quit);
     }
 
