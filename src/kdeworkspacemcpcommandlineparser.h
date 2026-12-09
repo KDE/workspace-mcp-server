@@ -23,6 +23,9 @@ public:
 #if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 51)
         ListToolsWithArguments,
 #endif
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 55)
+        ToolInfo,
+#endif
     };
 
     explicit KdeWorkspaceMcpCommandLineParser(QCommandLineParser *parser);

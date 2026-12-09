@@ -31,6 +31,11 @@ void KdeWorkspaceMcpCommandLineParser::initializeCommandLine(QCommandLineParser 
     parser->addOption(QCommandLineOption(QStringList() << optionParserFromEnum(OptionParser::ListToolsWithArguments),
                                          i18nc("@info:shell", "List supported MCP tools with their arguments and exit.")));
 #endif
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 55)
+    parser->addOption(QCommandLineOption(QStringList() << optionParserFromEnum(OptionParser::ToolInfo),
+                                         i18nc("@info:shell", "Show the description and arguments of the given MCP tool and exit."),
+                                         u"tool"_s));
+#endif
 
     QCommandLineOption selfTestOption(optionParserFromEnum(OptionParser::SelfTest), QStringLiteral("internal, for automated testing"));
     selfTestOption.setFlags(QCommandLineOption::HiddenFromHelp);
@@ -52,6 +57,10 @@ QString KdeWorkspaceMcpCommandLineParser::optionParserFromEnum(OptionParser e)
 #if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 51)
     case OptionParser::ListToolsWithArguments:
         return u"list-tools-with-arguments"_s;
+#endif
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 55)
+    case OptionParser::ToolInfo:
+        return u"tool-info"_s;
 #endif
     }
     return {};
