@@ -110,7 +110,10 @@ int main(int argc, char **argv)
     if (!manager.start(url)) {
         return 0;
     }
-    QDBusConnection::sessionBus().registerObject(u"/"_s, &manager, QDBusConnection::ExportScriptableSlots);
+    if (!QDBusConnection::sessionBus().registerObject(u"/"_s, &manager, QDBusConnection::ExportScriptableSlots)) {
+        qCWarning(KDE_WORKSPACE_MCP_LOG) << "Impossible to register session bus";
+        return 1;
+    }
     if (selfTest) {
         QTimer::singleShot(std::chrono::milliseconds(250), &app, &QCoreApplication::quit);
     }
