@@ -13,10 +13,8 @@ target_sources(
 target_link_libraries(
     kcm_kdeworkspacemcpserver
     KF6::CoreAddons
-    KF6::ConfigCore
     KF6::KCMUtils
     KF6::I18n
-    KF6::TextAutoGenerateTextMcpProtocolCore
     KF6::TextAutoGenerateTextMcpProtocolWidgets
     Qt::Widgets
 )
