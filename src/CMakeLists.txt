@@ -156,6 +156,15 @@ target_sources(
         tools/powermanagement/powermanagementsetscreenbrightnesstool.h
 )
 
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        kdeworkspacemcp
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
+
 target_link_libraries(
     kdeworkspacemcp
     KF6::TextAutoGenerateTextMcpProtocolCore
