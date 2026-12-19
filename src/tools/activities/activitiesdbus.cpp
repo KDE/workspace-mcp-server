@@ -12,13 +12,13 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const QString service = u"org.kde.ActivityManager"_s;
-const QString path = u"/ActivityManager/Activities"_s;
-const QString interface = u"org.kde.ActivityManager.Activities"_s;
+const QString activityManagerService = u"org.kde.ActivityManager"_s;
+const QString activityManagerPath = u"/ActivityManager/Activities"_s;
+const QString activityManagerInterface = u"org.kde.ActivityManager.Activities"_s;
 
 [[nodiscard]] QDBusPendingCall callMethod(const QString &method, const QVariantList &arguments = {})
 {
-    QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, method);
+    QDBusMessage message = QDBusMessage::createMethodCall(activityManagerService, activityManagerPath, activityManagerInterface, method);
     message.setArguments(arguments);
     return QDBusConnection::sessionBus().asyncCall(message);
 }

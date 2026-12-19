@@ -10,45 +10,45 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const QString service = u"org.kde.plasmashell"_s;
-const QString path = u"/PlasmaShell"_s;
-const QString interface = u"org.kde.PlasmaShell"_s;
+const QString plasmaShellService = u"org.kde.plasmashell"_s;
+const QString plasmaShellPath = u"/PlasmaShell"_s;
+const QString plasmaShellInterface = u"org.kde.PlasmaShell"_s;
 }
 
 QDBusPendingCall PlasmaShellDBus::editMode()
 {
-    QDBusMessage message = QDBusMessage::createMethodCall(service, path, u"org.freedesktop.DBus.Properties"_s, u"Get"_s);
-    message.setArguments({interface, u"editMode"_s});
+    QDBusMessage message = QDBusMessage::createMethodCall(plasmaShellService, plasmaShellPath, u"org.freedesktop.DBus.Properties"_s, u"Get"_s);
+    message.setArguments({plasmaShellInterface, u"editMode"_s});
     return QDBusConnection::sessionBus().asyncCall(message);
 }
 
 QDBusPendingCall PlasmaShellDBus::toggleWidgetExplorer()
 {
-    const QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, u"toggleWidgetExplorer"_s);
+    const QDBusMessage message = QDBusMessage::createMethodCall(plasmaShellService, plasmaShellPath, plasmaShellInterface, u"toggleWidgetExplorer"_s);
     return QDBusConnection::sessionBus().asyncCall(message);
 }
 
 QDBusPendingCall PlasmaShellDBus::toggleActivityManager()
 {
-    const QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, u"toggleActivityManager"_s);
+    const QDBusMessage message = QDBusMessage::createMethodCall(plasmaShellService, plasmaShellPath, plasmaShellInterface, u"toggleActivityManager"_s);
     return QDBusConnection::sessionBus().asyncCall(message);
 }
 
 QDBusPendingCall PlasmaShellDBus::toggleDashboard()
 {
-    const QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, u"toggleDashboard"_s);
+    const QDBusMessage message = QDBusMessage::createMethodCall(plasmaShellService, plasmaShellPath, plasmaShellInterface, u"toggleDashboard"_s);
     return QDBusConnection::sessionBus().asyncCall(message);
 }
 
 QDBusPendingCall PlasmaShellDBus::immutable()
 {
-    const QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, u"immutable"_s);
+    const QDBusMessage message = QDBusMessage::createMethodCall(plasmaShellService, plasmaShellPath, plasmaShellInterface, u"immutable"_s);
     return QDBusConnection::sessionBus().asyncCall(message);
 }
 
 QDBusPendingCall PlasmaShellDBus::evaluateScript(const QString &script)
 {
-    QDBusMessage message = QDBusMessage::createMethodCall(service, path, interface, u"evaluateScript"_s);
+    QDBusMessage message = QDBusMessage::createMethodCall(plasmaShellService, plasmaShellPath, plasmaShellInterface, u"evaluateScript"_s);
     message.setArguments({script});
     return QDBusConnection::sessionBus().asyncCall(message);
 }

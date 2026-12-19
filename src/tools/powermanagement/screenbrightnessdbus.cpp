@@ -15,28 +15,28 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const QString service = u"org.kde.ScreenBrightness"_s;
-const QString path = u"/org/kde/ScreenBrightness"_s;
-const QString interface = u"org.kde.ScreenBrightness"_s;
-const QString displayInterface = u"org.kde.ScreenBrightness.Display"_s;
-const QString propertiesInterface = u"org.freedesktop.DBus.Properties"_s;
+const QString screenService = u"org.kde.ScreenBrightness"_s;
+const QString screenPath = u"/org/kde/ScreenBrightness"_s;
+const QString screenInterface = u"org.kde.ScreenBrightness"_s;
+const QString screenDisplayInterface = u"org.kde.ScreenBrightness.Display"_s;
+const QString screenPropertiesInterface = u"org.freedesktop.DBus.Properties"_s;
 
 QString displayPath(const QString &displayName)
 {
-    return path + u'/' + displayName;
+    return screenPath + u'/' + displayName;
 }
 
 QDBusPendingCall displayNames()
 {
-    QDBusMessage message = QDBusMessage::createMethodCall(service, path, propertiesInterface, u"Get"_s);
-    message.setArguments({interface, u"DisplaysDBusNames"_s});
+    QDBusMessage message = QDBusMessage::createMethodCall(screenService, screenPath, screenPropertiesInterface, u"Get"_s);
+    message.setArguments({screenInterface, u"DisplaysDBusNames"_s});
     return QDBusConnection::sessionBus().asyncCall(message);
 }
 
 QDBusPendingCall displayProperties(const QString &displayName)
 {
-    QDBusMessage message = QDBusMessage::createMethodCall(service, displayPath(displayName), propertiesInterface, u"GetAll"_s);
-    message.setArguments({displayInterface});
+    QDBusMessage message = QDBusMessage::createMethodCall(screenService, displayPath(displayName), screenPropertiesInterface, u"GetAll"_s);
+    message.setArguments({screenDisplayInterface});
     return QDBusConnection::sessionBus().asyncCall(message);
 }
 
@@ -93,7 +93,7 @@ void ScreenBrightnessDBus::fetchDisplays(QObject *context, const std::function<v
 
 QDBusPendingCall ScreenBrightnessDBus::setBrightness(const QString &displayName, int brightness)
 {
-    QDBusMessage message = QDBusMessage::createMethodCall(service, displayPath(displayName), displayInterface, u"SetBrightness"_s);
+    QDBusMessage message = QDBusMessage::createMethodCall(screenService, displayPath(displayName), screenDisplayInterface, u"SetBrightness"_s);
     // flags 0: show the brightness indicator (OSD)
     message.setArguments({brightness, 0u});
     return QDBusConnection::sessionBus().asyncCall(message);
