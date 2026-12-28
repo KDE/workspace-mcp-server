@@ -1,0 +1,1275 @@
+# Translation of kdeworkspacemcp.po to Catalan
+# Copyright (C) 2026 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+#
+# SPDX-FileCopyrightText: 2026 Josep M. Ferrer <txemaq@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: workspace-mcp-server\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
+"PO-Revision-Date: 2026-12-27 19:37+0100\n"
+"Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
+"Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 25.04.0\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Josep M. Ferrer"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "txemaq@gmail.com"
+
+#: apps/main.cpp:35 apps/main.cpp:37
+#, kde-format
+msgid "KDE Workspace MCP Server"
+msgstr "Servidor MCP de l'espai de treball de KDE"
+
+#: apps/main.cpp:39
+#, kde-format
+msgid "Copyright © 2026 Laurent Montel"
+msgstr "Copyright © 2026 Laurent Montel"
+
+#: apps/main.cpp:40
+#, kde-format
+msgctxt "@info:credit"
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: apps/main.cpp:40
+#, kde-format
+msgid "Maintainer"
+msgstr "Mantenidor"
+
+#: apps/main.cpp:105
+#, kde-format
+msgid "KDE Workspace MCP Server is already running."
+msgstr "El servidor MCP de l'espai de treball de KDE ja està executant-se."
+
+#: common/plasmaapplyprocess.cpp:18
+#, kde-format
+msgid "Unable to find the \"%1\" program"
+msgstr "No s'ha pogut trobar el programa «%1»"
+
+#: common/plasmaapplyprocess.cpp:31
+#, kde-format
+msgid "Unable to start \"%1\": %2"
+msgstr "No s'ha pogut iniciar «%1»: %2"
+
+#: common/plasmaapplyprocess.cpp:38
+#, kde-format
+msgid "\"%1\" failed: %2"
+msgstr "Ha fallat «%1»: %2"
+
+#: common/toolutils.cpp:19
+#, kde-format
+msgid "ScreenSaver"
+msgstr "Estalvi de pantalla"
+
+#: common/toolutils.cpp:21
+#, kde-format
+msgid "Virtual Desktop"
+msgstr "Escriptori virtual"
+
+#: common/toolutils.cpp:23
+#, kde-format
+msgid "Activities"
+msgstr "Activitats"
+
+#: common/toolutils.cpp:25
+#, kde-format
+msgid "Window Manager"
+msgstr "Gestor de finestres"
+
+#: common/toolutils.cpp:27
+#, kde-format
+msgid "Plasma"
+msgstr "Plasma"
+
+#: common/toolutils.cpp:29
+#, kde-format
+msgid "KWin Effects"
+msgstr "Efectes del KWin"
+
+#: common/toolutils.cpp:31
+#, kde-format
+msgid "Notifications"
+msgstr "Notificacions"
+
+#: common/toolutils.cpp:33
+#, kde-format
+msgid "Power Management"
+msgstr "Gestió d'energia"
+
+#: kdeworkspacemcpcommandlineparser.cpp:27
+#, kde-format
+msgctxt "@info:shell"
+msgid "Url where server listens."
+msgstr "URL on escolta el servidor."
+
+#: kdeworkspacemcpcommandlineparser.cpp:29
+#, kde-format
+msgctxt "@info:shell"
+msgid "List supported MCP tools and exit."
+msgstr "Llista les eines MCP admeses i surt."
+
+#: kdeworkspacemcpcommandlineparser.cpp:32
+#, kde-format
+msgctxt "@info:shell"
+msgid "List supported MCP tools with their arguments and exit."
+msgstr "Llista les eines MCP admeses amb els seus arguments i surt."
+
+#: kdeworkspacemcpcommandlineparser.cpp:36
+#, kde-format
+msgctxt "@info:shell"
+msgid "Show the description and arguments of the given MCP tool and exit."
+msgstr "Mostra la descripció i els arguments de l'eina MCP indicada i surt."
+
+#: kdeworkspacemcpcommandlineparser.cpp:43
+#, kde-format
+msgctxt "@info:shell"
+msgid "Replace an existing instance."
+msgstr "Substitueix una instància existent."
+
+#: kdeworkspacemcpcommandlineparser.cpp:77
+#, kde-format
+msgid "List of Tools:"
+msgstr "Llista d'eines:"
+
+#: kdeworkspacemcpprotocolmanager.cpp:86
+#, kde-format
+msgid "Manage the KDE workspace"
+msgstr "Gestiona l'espai de treball de KDE"
+
+#: tools/activities/activitiescreatetool.cpp:23
+#, kde-format
+msgid "Create Activity"
+msgstr "Crea una activitat"
+
+#: tools/activities/activitiescreatetool.cpp:40
+#: tools/activities/activitiessetnametool.cpp:70
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:87
+#, kde-format
+msgid "Argument name must be a non-empty string of at most %1 characters"
+msgstr ""
+"L'argument «nom» ha de ser una cadena no buida de com a màxim %1 caràcters"
+
+#: tools/activities/activitiescreatetool.cpp:50
+#, kde-format
+msgid "Unable to create activity: %1"
+msgstr "No s'ha pogut crear l'activitat: %1"
+
+#: tools/activities/activitiescreatetool.cpp:54
+#, kde-format
+msgid "Activity \"%1\" could not be created"
+msgstr "No s'ha pogut crear l'activitat «%1»"
+
+#: tools/activities/activitiescreatetool.cpp:57
+#, kde-format
+msgid "Activity \"%1\" created (id: %2)"
+msgstr "S'ha creat l'activitat «%1» (ID: %2)"
+
+#: tools/activities/activitiesdbus.cpp:58
+#, kde-format
+msgid "running"
+msgstr "està executant-se"
+
+#: tools/activities/activitiesdbus.cpp:60
+#, kde-format
+msgid "starting"
+msgstr "s'està iniciant"
+
+#: tools/activities/activitiesdbus.cpp:62
+#, kde-format
+msgid "stopped"
+msgstr "aturada"
+
+#: tools/activities/activitiesdbus.cpp:64
+#, kde-format
+msgid "stopping"
+msgstr "s'està aturant"
+
+#: tools/activities/activitiesdbus.cpp:66
+#, kde-format
+msgid "invalid"
+msgstr "no vàlida"
+
+#: tools/activities/activitiesdbus.cpp:83
+#, kde-format
+msgid "Several activities are named \"%1\": use the activity id"
+msgstr "Diverses activitats s'anomenen «%1»: useu l'identificador d'activitat"
+
+#: tools/activities/activitiesdbus.cpp:90
+#, kde-format
+msgid "No activity named \"%1\""
+msgstr "No hi ha cap activitat anomenada «%1»"
+
+#: tools/activities/activitieslisttool.cpp:24
+#: tools/activities/activitiesremovetool.cpp:64
+#: tools/activities/activitiessetdescriptiontool.cpp:85
+#: tools/activities/activitiessetnametool.cpp:79
+#: tools/activities/activitiesswitchtool.cpp:70
+#, kde-format
+msgid "Unable to list activities: %1"
+msgstr "No es poden llistar les activitats: %1"
+
+#: tools/activities/activitieslisttool.cpp:53
+#, kde-format
+msgid "List Activities"
+msgstr "Llista d'activitats"
+
+#: tools/activities/activitieslisttool.cpp:68
+#, kde-format
+msgid "Unable to query the current activity: %1"
+msgstr "No es pot consultar l'activitat actual: %1"
+
+#: tools/activities/activitiesnexttool.cpp:23
+#, kde-format
+msgid "Next Activity"
+msgstr "Activitat següent"
+
+#: tools/activities/activitiesnexttool.cpp:38
+#, kde-format
+msgid "Unable to switch to the next activity: %1"
+msgstr "No s'ha pogut canviar a l'activitat següent: %1"
+
+#: tools/activities/activitiesnexttool.cpp:42
+#, kde-format
+msgid "Unable to switch to the next activity"
+msgstr "No s'ha pogut canviar a l'activitat següent"
+
+#: tools/activities/activitiesnexttool.cpp:45
+#, kde-format
+msgid "Switched to the next activity"
+msgstr "S'ha canviat a l'activitat següent"
+
+#: tools/activities/activitiesprevioustool.cpp:23
+#, kde-format
+msgid "Previous Activity"
+msgstr "Activitat anterior"
+
+#: tools/activities/activitiesprevioustool.cpp:38
+#, kde-format
+msgid "Unable to switch to the previous activity: %1"
+msgstr "No s'ha pogut canviar a l'activitat anterior: %1"
+
+#: tools/activities/activitiesprevioustool.cpp:42
+#, kde-format
+msgid "Unable to switch to the previous activity"
+msgstr "No s'ha pogut canviar a l'activitat anterior"
+
+#: tools/activities/activitiesprevioustool.cpp:45
+#, kde-format
+msgid "Switched to the previous activity"
+msgstr "S'ha canviat a l'activitat anterior"
+
+#: tools/activities/activitiesremovetool.cpp:23
+#, kde-format
+msgid "Unable to remove activity: %1"
+msgstr "No s'ha pogut eliminar l'activitat: %1"
+
+#: tools/activities/activitiesremovetool.cpp:26
+#, kde-format
+msgid "Activity \"%1\" removed"
+msgstr "S'ha eliminat l'activitat «%1»"
+
+#: tools/activities/activitiesremovetool.cpp:38
+#, kde-format
+msgid "Remove Activity"
+msgstr "Elimina una activitat"
+
+#: tools/activities/activitiesremovetool.cpp:55
+#: tools/activities/activitiessetdescriptiontool.cpp:70
+#: tools/activities/activitiessetnametool.cpp:64
+#: tools/activities/activitiesswitchtool.cpp:61
+#, kde-format
+msgid "Argument activity must be a non-empty string"
+msgstr "L'argument «activitat» ha de ser una cadena no buida"
+
+#: tools/activities/activitiesremovetool.cpp:74
+#, kde-format
+msgid "Activity \"%1\" is the last one and cannot be removed"
+msgstr "L'activitat «%1» és l'última i no es pot eliminar"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:22
+#, kde-format
+msgid "Activity \"%1\" already has this description"
+msgstr "L'activitat «%1» ja té aquesta descripció"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:29
+#, kde-format
+msgid "Unable to set activity description: %1"
+msgstr "No es pot establir la descripció de l'activitat: %1"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:33
+#, kde-format
+msgid "Description of activity \"%1\" cleared"
+msgstr "S'ha netejat la descripció de l'activitat «%1»"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:35
+#, kde-format
+msgid "Description of activity \"%1\" set to \"%2\""
+msgstr "Descripció de l'activitat «%1» establerta a «%2»"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:48
+#, kde-format
+msgid "Set Activity Description"
+msgstr "Estableix una descripció de l'activitat"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:76
+#, kde-format
+msgid "Argument description must be a string of at most %1 characters"
+msgstr "L'argument «descripció» ha de ser una cadena d'almenys %1 caràcters"
+
+#: tools/activities/activitiessetnametool.cpp:20
+#, kde-format
+msgid "Activity is already named \"%1\""
+msgstr "L'activitat ja té el nom «%1»"
+
+#: tools/activities/activitiessetnametool.cpp:27
+#, kde-format
+msgid "Unable to rename activity: %1"
+msgstr "No es pot canviar el nom de l'activitat: %1"
+
+#: tools/activities/activitiessetnametool.cpp:30
+#, kde-format
+msgid "Activity \"%1\" renamed to \"%2\""
+msgstr "S'ha canviat el nom de l'activitat «%1» a «%2»"
+
+#: tools/activities/activitiessetnametool.cpp:42
+#, kde-format
+msgid "Set Activity Name"
+msgstr "Estableix un nom de l'activitat"
+
+#: tools/activities/activitiesswitchtool.cpp:25
+#, kde-format
+msgid "Unable to switch activity: %1"
+msgstr "No es pot canviar a l'activitat: %1"
+
+#: tools/activities/activitiesswitchtool.cpp:29
+#, kde-format
+msgid "Activity \"%1\" could not be made the current one"
+msgstr "No s'ha pogut fer l'activitat «%1» com a actual"
+
+#: tools/activities/activitiesswitchtool.cpp:32
+#, kde-format
+msgid "Switched to activity \"%1\""
+msgstr "S'ha canviat a l'activitat «%1»"
+
+#: tools/activities/activitiesswitchtool.cpp:44
+#, kde-format
+msgid "Switch Activity"
+msgstr "Canvi d'activitat"
+
+#: tools/colorscheme/colorschemegetthemestool.cpp:23
+#, kde-format
+msgid "List Color Schemes"
+msgstr "Llista els esquemes de color"
+
+#: tools/colorscheme/colorschemegetthemestool.cpp:34
+#, kde-format
+msgid "Unable to find the \"plasma-apply-colorscheme\" program"
+msgstr "No s'ha pogut trobar el programa «plasma-apply-colorscheme»"
+
+#: tools/colorscheme/colorschemegetthemestool.cpp:47
+#, kde-format
+msgid "Unable to start \"plasma-apply-colorscheme\": %1"
+msgstr "No s'ha pogut iniciar «plasma-apply-colorscheme»: %1"
+
+#: tools/colorscheme/colorschemegetthemestool.cpp:53
+#, kde-format
+msgid "Unable to list color schemes: %1"
+msgstr "No es poden llistar els esquemes de color: %1"
+
+#: tools/colorscheme/colorschemesetthemetool.cpp:21
+#, kde-format
+msgid "Set Color Scheme"
+msgstr "Estableix un esquema de color"
+
+#: tools/colorscheme/colorschemesetthemetool.cpp:38
+#: tools/cursortheme/cursorthemesetthemetool.cpp:38
+#: tools/desktoptheme/desktopthemesetthemetool.cpp:38
+#, kde-format
+msgid "Argument name must be a non-empty string"
+msgstr "L'argument «nom» ha de ser una cadena no buida"
+
+#: tools/cursortheme/cursorthemegetthemestool.cpp:23
+#, kde-format
+msgid "List Cursor Themes"
+msgstr "Llista els temes de cursor"
+
+#: tools/cursortheme/cursorthemegetthemestool.cpp:34
+#, kde-format
+msgid "Unable to find the \"plasma-apply-cursortheme\" program"
+msgstr "No s'ha pogut trobar el programa «plasma-apply-cursortheme»"
+
+#: tools/cursortheme/cursorthemegetthemestool.cpp:47
+#, kde-format
+msgid "Unable to start \"plasma-apply-cursortheme\": %1"
+msgstr "No s'ha pogut iniciar «plasma-apply-cursortheme»: %1"
+
+#: tools/cursortheme/cursorthemegetthemestool.cpp:53
+#, kde-format
+msgid "Unable to list cursor themes: %1"
+msgstr "No es poden llistar els temes de cursor: %1"
+
+#: tools/cursortheme/cursorthemesetthemetool.cpp:21
+#, kde-format
+msgid "Set Cursor Theme"
+msgstr "Estableix un tema de cursor"
+
+#: tools/desktoptheme/desktopthemegetthemestool.cpp:23
+#, kde-format
+msgid "List Desktop Themes"
+msgstr "Llista els temes d'escriptori"
+
+#: tools/desktoptheme/desktopthemegetthemestool.cpp:34
+#, kde-format
+msgid "Unable to find the \"plasma-apply-desktoptheme\" program"
+msgstr "No s'ha pogut trobar el programa «plasma-apply-desktoptheme»"
+
+#: tools/desktoptheme/desktopthemegetthemestool.cpp:47
+#, kde-format
+msgid "Unable to start \"plasma-apply-desktoptheme\": %1"
+msgstr "No s'ha pogut iniciar «plasma-apply-desktoptheme»: %1"
+
+#: tools/desktoptheme/desktopthemegetthemestool.cpp:53
+#, kde-format
+msgid "Unable to list desktop themes: %1"
+msgstr "No s'han pogut llistar els temes d'escriptori: %1"
+
+#: tools/desktoptheme/desktopthemesetthemetool.cpp:21
+#, kde-format
+msgid "Set Desktop Theme"
+msgstr "Estableix un tema d'escriptori"
+
+#: tools/klipper/klipperclearhistorytool.cpp:23
+#, kde-format
+msgid "Clear Clipboard History"
+msgstr "Neteja l'historial del porta-retalls"
+
+#: tools/klipper/klipperclearhistorytool.cpp:38
+#, kde-format
+msgid "Unable to call Klipper clearClipboardHistory: %1"
+msgstr "No s'ha pogut invocar el «clearClipboardHistory» del Klipper: %1"
+
+#: tools/klipper/klipperclearhistorytool.cpp:41
+#, kde-format
+msgid "Clipboard history cleared"
+msgstr "S'ha netejat l'historial del porta-retalls"
+
+#: tools/klipper/klippergetcontentstool.cpp:23
+#, kde-format
+msgid "Get Clipboard Contents"
+msgstr "Obté el contingut del porta-retalls"
+
+#: tools/klipper/klippergetcontentstool.cpp:38
+#, kde-format
+msgid "Unable to call Klipper getClipboardContents: %1"
+msgstr "No s'ha pogut invocar el «getClipboardContents» del Klipper: %1"
+
+#: tools/klipper/klippergethistorytool.cpp:25
+#, kde-format
+msgid "Get Clipboard History"
+msgstr "Obté l'historial del porta-retalls"
+
+#: tools/klipper/klippergethistorytool.cpp:40
+#, kde-format
+msgid "Unable to call Klipper getClipboardHistoryMenu: %1"
+msgstr "No s'ha pogut invocar el «getClipboardHistoryMenu» del Klipper: %1"
+
+#: tools/klipper/klippersetcontentstool.cpp:24
+#, kde-format
+msgid "Set Clipboard Contents"
+msgstr "Estableix el contingut del porta-retalls"
+
+#: tools/klipper/klippersetcontentstool.cpp:38
+#, kde-format
+msgid "Argument text must be a string"
+msgstr "L'argument «text» ha de ser una cadena"
+
+#: tools/klipper/klippersetcontentstool.cpp:47
+#, kde-format
+msgid "Unable to call Klipper setClipboardContents: %1"
+msgstr "No s'ha pogut invocar el «setClipboardContents» del Klipper: %1"
+
+#: tools/klipper/klippersetcontentstool.cpp:50
+#, kde-format
+msgid "Clipboard contents set"
+msgstr "Estableix el contingut del porta-retalls"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:24
+#, kde-format
+msgid "Is KWin Effect Loaded"
+msgstr "S'ha carregat l'efecte del KWin"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:40
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:40
+#: tools/kwineffects/kwineffectsloadtool.cpp:40
+#: tools/kwineffects/kwineffectstoggletool.cpp:40
+#: tools/kwineffects/kwineffectsunloadtool.cpp:40
+#, kde-format
+msgid "Argument effect must be a non-empty string of at most %1 characters"
+msgstr ""
+"L'argument «efecte» ha de ser una cadena no buida d'almenys %1 caràcters"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:50
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:50
+#, kde-format
+msgid "Unable to query KWin effect \"%1\": %2"
+msgstr "No s'ha pogut consultar l'efecte «%1» del KWin: %2"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" is loaded"
+msgstr "L'efecte «%1» del KWin està carregat"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" is not loaded"
+msgstr "No s'ha carregat l'efecte «%1» del KWin"
+
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:24
+#, kde-format
+msgid "Is KWin Effect Supported"
+msgstr "És compatible l'efecte del KWin"
+
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" is supported"
+msgstr "L'efecte «%1» del KWin és compatible"
+
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" is not supported"
+msgstr "L'efecte «%1» del KWin no és compatible"
+
+#: tools/kwineffects/kwineffectslisttool.cpp:24
+#, kde-format
+msgid "List KWin Effects"
+msgstr "Llista els efectes del KWin"
+
+#: tools/kwineffects/kwineffectslisttool.cpp:39
+#, kde-format
+msgid "Unable to list KWin effects: %1"
+msgstr "No s'han pogut llistar els efectes del KWin: %1"
+
+#: tools/kwineffects/kwineffectsloadtool.cpp:24
+#, kde-format
+msgid "Load KWin Effect"
+msgstr "Carrega un efecte al KWin"
+
+#: tools/kwineffects/kwineffectsloadtool.cpp:50
+#, kde-format
+msgid "Unable to load KWin effect \"%1\": %2"
+msgstr "No s'ha pogut carregar l'efecte «%1» al KWin: %2"
+
+#: tools/kwineffects/kwineffectsloadtool.cpp:54
+#, kde-format
+msgid ""
+"KWin effect \"%1\" could not be loaded (unknown, unsupported or already "
+"loaded)"
+msgstr ""
+"No s'ha pogut carregar l'efecte «%1» al KWin (desconegut, no compatible o ja "
+"carregat)"
+
+#: tools/kwineffects/kwineffectsloadtool.cpp:57
+#, kde-format
+msgid "KWin effect \"%1\" loaded"
+msgstr "S'ha carregat l'efecte «%1» al KWin"
+
+#: tools/kwineffects/kwineffectstoggletool.cpp:24
+#, kde-format
+msgid "Toggle KWin Effect"
+msgstr "Commuta un efecte del KWin"
+
+#: tools/kwineffects/kwineffectstoggletool.cpp:50
+#, kde-format
+msgid "Unable to toggle KWin effect \"%1\": %2"
+msgstr "No s'ha pogut commutar l'efecte «%1» del KWin: %2"
+
+#: tools/kwineffects/kwineffectstoggletool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" toggled"
+msgstr "Efecte «%1» del KWin commutat"
+
+#: tools/kwineffects/kwineffectsunloadtool.cpp:24
+#, kde-format
+msgid "Unload KWin Effect"
+msgstr "Descarrega un efecte del KWin"
+
+#: tools/kwineffects/kwineffectsunloadtool.cpp:50
+#, kde-format
+msgid "Unable to unload KWin effect \"%1\": %2"
+msgstr "No s'ha pogut descarregar l'efecte «%1» del KWin: %2"
+
+#: tools/kwineffects/kwineffectsunloadtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" unloaded"
+msgstr "S'ha descarregat l'efecte «%1» del KWin"
+
+#: tools/notifications/notificationsgetinhibitedtool.cpp:24
+#, kde-format
+msgid "Notifications Get Do Not Disturb"
+msgstr "Notificacions que no destorbin"
+
+#: tools/notifications/notificationsgetinhibitedtool.cpp:39
+#, kde-format
+msgid "Unable to query notifications Inhibited: %1"
+msgstr "No s'han pogut consultar les notificacions inhibides: %1"
+
+#: tools/notifications/notificationsgetinhibitedtool.cpp:42
+#, kde-format
+msgid "Do not disturb is enabled"
+msgstr "Està activat no destorbar"
+
+#: tools/notifications/notificationsgetinhibitedtool.cpp:42
+#, kde-format
+msgid "Do not disturb is disabled"
+msgstr "Està desactivat no destorbar"
+
+#: tools/notifications/notificationsinhibittool.cpp:28
+#, kde-format
+msgid "Notifications Enable Do Not Disturb"
+msgstr "Activa no destorbar de les notificacions"
+
+#: tools/notifications/notificationsinhibittool.cpp:47
+#, kde-format
+msgid "Argument reason must be a string of at most %1 characters"
+msgstr "L'argument «motiu» ha de ser una cadena d'almenys %1 caràcters"
+
+#: tools/notifications/notificationsinhibittool.cpp:57
+#, kde-format
+msgid "Unable to call notifications Inhibit: %1"
+msgstr "No s'ha pogut invocar «Inhibit» de les notificacions: %1"
+
+#: tools/notifications/notificationsinhibittool.cpp:60
+#, kde-format
+msgid "Do not disturb enabled, cookie: %1"
+msgstr "S'ha activat no destorbar, galeta: %1"
+
+#: tools/notifications/notificationsuninhibittool.cpp:24
+#, kde-format
+msgid "Notifications Release Do Not Disturb"
+msgstr "Allibera no destorbar de les notificacions"
+
+#: tools/notifications/notificationsuninhibittool.cpp:40
+#, kde-format
+msgid ""
+"Argument cookie must be a positive integer returned by notifications_inhibit"
+msgstr ""
+"L'argument «cookie» ha de ser un enter positiu retornat per "
+"notifications_inhibit"
+
+#: tools/notifications/notificationsuninhibittool.cpp:48
+#, kde-format
+msgid "Unable to call notifications UnInhibit: %1"
+msgstr "No s'ha pogut invocar «UnInhibit» de les notificacions: %1"
+
+#: tools/notifications/notificationsuninhibittool.cpp:51
+#, kde-format
+msgid "Do not disturb inhibition released"
+msgstr "S'ha alliberat la inhibició de no destorbar"
+
+#: tools/plasma/plasmashellgeteditmodetool.cpp:24
+#, kde-format
+msgid "Plasma Get Edit Mode"
+msgstr "Obté el mode d'edició del Plasma"
+
+#: tools/plasma/plasmashellgeteditmodetool.cpp:39
+#, kde-format
+msgid "Unable to query Plasma edit mode: %1"
+msgstr "No s'ha pogut consultar el mode d'edició del Plasma: %1"
+
+#: tools/plasma/plasmashellgeteditmodetool.cpp:42
+#, kde-format
+msgid "Edit mode is enabled"
+msgstr "El mode d'edició està activat"
+
+#: tools/plasma/plasmashellgeteditmodetool.cpp:42
+#, kde-format
+msgid "Edit mode is disabled"
+msgstr "El mode d'edició està desactivat"
+
+#: tools/plasma/plasmashellimmutabletool.cpp:23
+#, kde-format
+msgid "Plasma Get Immutable"
+msgstr "Fes immutable el Plasma"
+
+#: tools/plasma/plasmashellimmutabletool.cpp:38
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:88
+#, kde-format
+msgid "Unable to query Plasma immutable: %1"
+msgstr "No s'ha pogut consultar la immutabilitat del Plasma: %1"
+
+#: tools/plasma/plasmashellimmutabletool.cpp:41
+#, kde-format
+msgid "Plasma is immutable"
+msgstr "El Plasma és immutable"
+
+#: tools/plasma/plasmashellimmutabletool.cpp:41
+#, kde-format
+msgid "Plasma is not immutable"
+msgstr "El Plasma no és immutable"
+
+#: tools/plasma/plasmashelltoggleactivitymanagertool.cpp:23
+#, kde-format
+msgid "Plasma Toggle Activity Manager"
+msgstr "Commuta el gestor d'activitats del Plasma"
+
+#: tools/plasma/plasmashelltoggleactivitymanagertool.cpp:38
+#, kde-format
+msgid "Unable to toggle the Plasma activity manager: %1"
+msgstr "No s'ha pogut commutar el gestor d'activitats del Plasma: %1"
+
+#: tools/plasma/plasmashelltoggleactivitymanagertool.cpp:41
+#, kde-format
+msgid "Plasma activity manager toggled"
+msgstr "S'ha commutat el gestor d'activitats del Plasma"
+
+#: tools/plasma/plasmashelltoggledashboardtool.cpp:23
+#, kde-format
+msgid "Plasma Toggle Dashboard"
+msgstr "Commuta el tauler del Plasma"
+
+#: tools/plasma/plasmashelltoggledashboardtool.cpp:38
+#, kde-format
+msgid "Unable to toggle the Plasma dashboard: %1"
+msgstr "No s'ha pogut commutar el tauler del Plasma: %1"
+
+#: tools/plasma/plasmashelltoggledashboardtool.cpp:41
+#, kde-format
+msgid "Plasma dashboard toggled"
+msgstr "S'ha commutat el tauler del Plasma"
+
+#: tools/plasma/plasmashelltogglewidgetexplorertool.cpp:23
+#, kde-format
+msgid "Plasma Toggle Widget Explorer"
+msgstr "Commutació de l'explorador de ginys del Plasma"
+
+#: tools/plasma/plasmashelltogglewidgetexplorertool.cpp:38
+#, kde-format
+msgid "Unable to toggle the Plasma widget explorer: %1"
+msgstr "No s'ha pogut commutar l'explorador de ginys del Plasma: %1"
+
+#: tools/plasma/plasmashelltogglewidgetexplorertool.cpp:41
+#, kde-format
+msgid "Plasma widget explorer toggled"
+msgstr "S'ha commutat l'explorador de ginys del Plasma"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:46
+#, kde-format
+msgid "Add Plasma Desktop Widget"
+msgstr "Afegeix un giny a l'escriptori Plasma"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:68
+#, kde-format
+msgid "Argument plugin must be a non-empty string"
+msgstr "L'argument «plugin» ha de ser una cadena no buida"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:72
+#, kde-format
+msgid "Plasma widget %1 is not installed"
+msgstr "El giny %1 del Plasma no està instal·lat"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:78
+#: tools/wallpaper/wallpapergettool.cpp:43
+#: tools/wallpaper/wallpapersettool.cpp:58
+#, kde-format
+msgid "Argument screen must be an integer between 0 and %1"
+msgstr "L'argument «pantalla» ha de ser un enter entre 0 i %1"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:92
+#, kde-format
+msgid "Plasma is immutable (widgets are locked): unable to add widget %1"
+msgstr ""
+"El Plasma és immutable (els ginys estan bloquejats): no s'ha pogut afegir el "
+"giny %1"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:101
+#, kde-format
+msgid "Unable to add Plasma widget %1: %2"
+msgstr "No s'ha pogut afegir el giny %1 del Plasma: %2"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:104
+#, kde-format
+msgid "Plasma widget %1 added to the desktop of screen %2"
+msgstr "El giny %1 del Plasma s'ha afegit a l'escriptori de la pantalla %2"
+
+#: tools/plasmawidget/plasmawidgetlistavailabletool.cpp:21
+#, kde-format
+msgid "List Available Plasma Widgets"
+msgstr "Llista els ginys disponibles del Plasma"
+
+#: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:24
+#, kde-format
+msgid "Get Battery Remaining Time"
+msgstr "Obté el temps restant de la bateria"
+
+#: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:39
+#, kde-format
+msgid "Unable to call power management smoothedBatteryRemainingTime: %1"
+msgstr ""
+"No s'ha pogut invocar «smoothedBatteryRemainingTime» de la gestió d'energia: "
+"%1"
+
+#: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:45
+#, kde-format
+msgid ""
+"No battery remaining time estimate (running on AC power, battery charging or "
+"no battery)"
+msgstr ""
+"No hi ha estimació del temps restant de la bateria (connectat a la corrent "
+"AC, carregant la bateria o sense bateria)"
+
+#: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:48
+#, kde-format
+msgid "Battery remaining time: %1 (%2 seconds)"
+msgstr "Temps restant de la bateria: %1 (%2 segons)"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:22
+#, kde-format
+msgid "Get Battery Charge Thresholds"
+msgstr "Obté els llindars de càrrega de bateria"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:40
+#, kde-format
+msgid "Unable to query battery charge thresholds: %1"
+msgstr "No s'han pogut consultar els llindars de càrrega de la bateria: %1"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:46
+#, kde-format
+msgid "Charge start threshold: %1%"
+msgstr "Llindar d'inici de càrrega: %1%"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:47
+#, kde-format
+msgid "Charge stop threshold: %1%"
+msgstr "Llindar d'aturada de càrrega: %1%"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:48
+#, kde-format
+msgid "Battery conservation mode: enabled"
+msgstr "Mode de conservació de la bateria: activat"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:48
+#, kde-format
+msgid "Battery conservation mode: disabled"
+msgstr "Mode de conservació de la bateria: desactivat"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:21
+#, kde-format
+msgid "Get Screen Brightness"
+msgstr "Obté la lluminositat de la pantalla"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:32
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:103
+#, kde-format
+msgid "Unable to query screen brightness: %1"
+msgstr "No es pot consultar la lluminositat de la pantalla: %1"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:36
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:39
+#, kde-format
+msgid "No display supports brightness control"
+msgstr "Cap pantalla admet el control de lluminositat"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:42
+#, kde-format
+msgid "%1: %2 (built-in), brightness %3%"
+msgstr "%1: %2 (integrada), lluminositat %3%"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:43
+#, kde-format
+msgid "%1: %2 (external), brightness %3%"
+msgstr "%1: %2 (externa), lluminositat %3%"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:22
+#, kde-format
+msgid "Get Lid State"
+msgstr "Obté l'estat de la tapa"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:38
+#, kde-format
+msgid "Unable to query lid state: %1"
+msgstr "No s'ha pogut consultar l'estat de la tapa: %1"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:43
+#, kde-format
+msgid "No lid present"
+msgstr "No hi ha cap tapa"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:46
+#, kde-format
+msgid "Lid is closed"
+msgstr "La tapa està tancada"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:46
+#, kde-format
+msgid "Lid is open"
+msgstr "La tapa està oberta"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:34
+#, kde-format
+msgid "Display \"%1\" not found or does not support brightness control"
+msgstr ""
+"No s'ha trobat la pantalla «%1» o no admet el control de la lluminositat"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:54
+#, kde-format
+msgid "Unable to set screen brightness: %1"
+msgstr "No es pot establir la lluminositat de la pantalla: %1"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:58
+#, kde-format
+msgid "Brightness of %1 set to %2%"
+msgstr "La lluminositat de %1 s'ha establert a %2%"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:70
+#, kde-format
+msgid "Set Screen Brightness"
+msgstr "Estableix la lluminositat de la pantalla"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:90
+#, kde-format
+msgid "Argument brightness must be an integer between 0 and 100"
+msgstr "L'argument «lluminositat» ha de ser un enter entre 0 i 100"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:95
+#, kde-format
+msgid "Argument display must be a string"
+msgstr "L'argument «pantalla» ha de ser una cadena"
+
+#: tools/screensaver/locktool.cpp:22
+#, kde-format
+msgid "Lock Screen"
+msgstr "Bloqueig de la pantalla"
+
+#: tools/screensaver/locktool.cpp:36
+#, kde-format
+msgid "Unable to lock the screen: %1"
+msgstr "No s'ha pogut bloquejar la pantalla: %1"
+
+#: tools/screensaver/locktool.cpp:39
+#, kde-format
+msgid "Screen locked"
+msgstr "Pantalla bloquejada"
+
+#: tools/screensaver/screensavergetactivetool.cpp:23
+#, kde-format
+msgid "Screen Saver Get Active"
+msgstr "Fes actiu l'estalvi de pantalla"
+
+#: tools/screensaver/screensavergetactivetool.cpp:38
+#, kde-format
+msgid "Unable to query Screen Saver GetActive: %1"
+msgstr "No s'ha pogut consultar «GetActive» de l'estalvi de pantalla: %1"
+
+#: tools/screensaver/screensavergetactivetool.cpp:41
+#, kde-format
+msgid "Screen saver is active"
+msgstr "L'estalvi de pantalla està actiu"
+
+#: tools/screensaver/screensavergetactivetool.cpp:41
+#, kde-format
+msgid "Screen saver is inactive"
+msgstr "L'estalvi de pantalla està inactiu"
+
+#: tools/screensaver/screensaversetactivetool.cpp:24
+#, kde-format
+msgid "Screen Saver Set Active"
+msgstr "Estableix actiu l'estalvi de pantalla"
+
+#: tools/screensaver/screensaversetactivetool.cpp:41
+#, kde-format
+msgid "Argument active must be a boolean"
+msgstr "L'argument «actiu» ha de ser un booleà"
+
+#: tools/screensaver/screensaversetactivetool.cpp:50
+#, kde-format
+msgid "Unable to call Screen Saver SetActive: %1"
+msgstr "No s'ha pogut invocar «SetActive» de l'estalvi de pantalla: %1"
+
+#: tools/screensaver/screensaversetactivetool.cpp:53
+#, kde-format
+msgid "Screen saver activated"
+msgstr "S'ha activat l'estalvi de pantalla"
+
+#: tools/screensaver/screensaversetactivetool.cpp:53
+#, kde-format
+msgid "Screen saver state was not changed"
+msgstr "No s'ha canviat l'estat de l'estalvi de pantalla"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:25
+#, kde-format
+msgid ""
+"Unable to create a virtual desktop: the maximum of %1 virtual desktops is "
+"reached"
+msgstr ""
+"No s'ha pogut crear un escriptori virtual: s'ha arribat al màxim de %1 "
+"escriptoris virtuals"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:31
+#, kde-format
+msgid "Invalid position %1: it must be between 1 and %2"
+msgstr "Posició %1 no vàlida: ha d'estar entre 1 i %2"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:34
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:53
+#, kde-format
+msgid "Desktop %1"
+msgstr "Escriptori %1"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:40
+#, kde-format
+msgid "Unable to create virtual desktop: %1"
+msgstr "No s'ha pogut crear l'escriptori virtual: %1"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:43
+#, kde-format
+msgid "Virtual desktop \"%1\" created at position %2"
+msgstr "S'ha creat l'escriptori virtual «%1» a la posició %2"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:55
+#, kde-format
+msgid "Create Virtual Desktop"
+msgstr "Crea un escriptori virtual"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:80
+#, kde-format
+msgid "Argument name must be a string of at most %1 characters"
+msgstr "L'argument «nom» ha de ser una cadena d'almenys %1 caràcters"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:89
+#, kde-format
+msgid "Argument position must be an integer between 1 and %1"
+msgstr "L'argument «posició» ha de ser un enter entre 1 i %1"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:101
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:83
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:108
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:97
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:84
+#: tools/virtualdesktop/virtualdesktopcounttool.cpp:38
+#, kde-format
+msgid "Unable to query KWin virtual desktops: %1"
+msgstr "No s'han pogut consultar els escriptoris virtuals del KWin: %1"
+
+#: tools/virtualdesktop/nextvirtualdesktoptool.cpp:23
+#, kde-format
+msgid "Next Virtual Desktop"
+msgstr "Escriptori virtual següent"
+
+#: tools/virtualdesktop/nextvirtualdesktoptool.cpp:38
+#, kde-format
+msgid "Unable to switch to the next virtual desktop: %1"
+msgstr "No s'ha pogut canviar a l'escriptori virtual següent: %1"
+
+#: tools/virtualdesktop/nextvirtualdesktoptool.cpp:41
+#, kde-format
+msgid "Switched to the next virtual desktop"
+msgstr "S'ha canviat a l'escriptori virtual següent"
+
+#: tools/virtualdesktop/previousvirtualdesktoptool.cpp:23
+#, kde-format
+msgid "Previous Virtual Desktop"
+msgstr "Escriptori virtual anterior"
+
+#: tools/virtualdesktop/previousvirtualdesktoptool.cpp:38
+#, kde-format
+msgid "Unable to switch to the previous virtual desktop: %1"
+msgstr "No s'ha pogut canviar a l'escriptori virtual anterior: %1"
+
+#: tools/virtualdesktop/previousvirtualdesktoptool.cpp:41
+#, kde-format
+msgid "Switched to the previous virtual desktop"
+msgstr "S'ha canviat a l'escriptori virtual anterior"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:22
+#, kde-format
+msgid "Unable to remove the only virtual desktop"
+msgstr "No es pot eliminar l'únic escriptori virtual"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:28
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:27
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:24
+#, kde-format
+msgid "Invalid desktop %2: there is only %1 virtual desktop"
+msgid_plural "Invalid desktop %2: there are only %1 virtual desktops"
+msgstr[0] "L'escriptori %2 no és vàlid: només hi ha %1 escriptori virtual"
+msgstr[1] "L'escriptori %2 no és vàlid: només hi ha %1 escriptoris virtuals"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:40
+#, kde-format
+msgid "Unable to remove virtual desktop: %1"
+msgstr "No s'ha pogut eliminar l'escriptori virtual: %1"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:43
+#, kde-format
+msgid "Virtual desktop %1 (\"%2\") removed"
+msgstr "S'ha eliminat l'escriptori virtual %1 («%2»)"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:55
+#, kde-format
+msgid "Remove Virtual Desktop"
+msgstr "Elimina un escriptori virtual"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:72
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:79
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:73
+#, kde-format
+msgid "Argument desktop must be an integer between 1 and %1"
+msgstr "L'argument «escriptori» ha de ser un enter entre 1 i %1"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:46
+#, kde-format
+msgid "There is already %1 virtual desktop"
+msgid_plural "There are already %1 virtual desktops"
+msgstr[0] "Ja hi ha %1 escriptori virtual"
+msgstr[1] "Ja hi ha %1 escriptoris virtuals"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:66
+#, kde-format
+msgid "Number of virtual desktops set to %1"
+msgid_plural "Number of virtual desktops set to %1"
+msgstr[0] "Nombre d'escriptori virtual establert a %1"
+msgstr[1] "Nombre d'escriptoris virtuals establerts a %1"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:68
+#, kde-format
+msgid "Unable to change the number of virtual desktops: %1"
+msgstr "No s'ha pogut canviar el nombre d'escriptoris virtuals: %1"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:81
+#, kde-format
+msgid "Set Virtual Desktop Count"
+msgstr "Estableix el comptador d'escriptoris virtuals"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:97
+#, kde-format
+msgid "Argument count must be an integer between 1 and %1"
+msgstr "L'argument «comptador» ha de ser un enter entre 1 i %1"
+
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:35
+#, kde-format
+msgid "Virtual desktop %1 is already named \"%2\""
+msgstr "L'escriptori virtual %1 ja s'ha anomenat «%2»"
+
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:43
+#, kde-format
+msgid "Unable to rename virtual desktop: %1"
+msgstr "No s'ha pogut canviar el nom de l'escriptori virtual: %1"
+
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:46
+#, kde-format
+msgid "Virtual desktop %1 renamed to \"%2\""
+msgstr "L'escriptori virtual %1 s'ha canviat el nom a «%2»"
+
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:58
+#, kde-format
+msgid "Set Virtual Desktop Name"
+msgstr "Estableix un nom d'escriptori virtual"
+
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:33
+#, kde-format
+msgid "Virtual desktop %1 (%2) is already the current one"
+msgstr "L'escriptori virtual %1 (%2) ja és l'actual"
+
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:41
+#, kde-format
+msgid "Unable to switch virtual desktop: %1"
+msgstr "No s'ha pogut canviar l'escriptori virtual: %1"
+
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:44
+#, kde-format
+msgid "Switched to virtual desktop %1 (%2)"
+msgstr "S'ha canviat a l'escriptori virtual %1 (%2)"
+
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:56
+#, kde-format
+msgid "Switch Virtual Desktop"
+msgstr "Canvi d'escriptori virtual"
+
+#: tools/virtualdesktop/virtualdesktopcounttool.cpp:23
+#, kde-format
+msgid "Virtual Desktop Count"
+msgstr "Comptador d'escriptoris virtuals"
+
+#: tools/wallpaper/wallpapergettool.cpp:27
+#, kde-format
+msgid "Get Wallpaper"
+msgstr "Obté un fons de pantalla"
+
+#: tools/wallpaper/wallpapergettool.cpp:52
+#, kde-format
+msgid "Unable to call Plasma wallpaper: %1"
+msgstr "No s'ha pogut invocar el fons de pantalla del Plasma: %1"
+
+#: tools/wallpaper/wallpapergettool.cpp:57
+#, kde-format
+msgid "No wallpaper found for screen %1"
+msgstr "No s'ha trobat cap fons de pantalla de la pantalla %1"
+
+#: tools/wallpaper/wallpaperlisttool.cpp:70
+#, kde-format
+msgid "List Wallpapers"
+msgstr "Llista els fons de pantalla"
+
+#: tools/wallpaper/wallpapersettool.cpp:26
+#, kde-format
+msgid "Set Wallpaper"
+msgstr "Estableix un fons de pantalla"
+
+#: tools/wallpaper/wallpapersettool.cpp:47
+#, kde-format
+msgid "Argument image must be a non-empty string"
+msgstr "L'argument «imatge» ha de ser una cadena no buida"
+
+#: tools/wallpaper/wallpapersettool.cpp:52
+#, kde-format
+msgid "Argument image must be an absolute path or a URL"
+msgstr "L'argument «imatge» ha de ser un camí absolut o un URL"
+
+#: tools/wallpaper/wallpapersettool.cpp:69
+#, kde-format
+msgid "Unable to call Plasma setWallpaper: %1"
+msgstr "No s'ha pogut invocar «setWallpaper» del Plasma: %1"
+
+#: tools/wallpaper/wallpapersettool.cpp:72
+#, kde-format
+msgid "Wallpaper of screen %1 set to %2"
+msgstr "Fons de pantalla %1 establert a %2"
+
+#: tools/windowmanager/showdesktoptool.cpp:24
+#, kde-format
+msgid "Show Desktop"
+msgstr "Mostra l'escriptori"
+
+#: tools/windowmanager/showdesktoptool.cpp:40
+#, kde-format
+msgid "Argument show must be a boolean"
+msgstr "L'argument «mostra» ha de ser un booleà"
+
+#: tools/windowmanager/showdesktoptool.cpp:50
+#, kde-format
+msgid "Unable to call KWin showDesktop: %1"
+msgstr "No s'ha pogut invocar «showDesktop» del KWin: %1"
+
+#: tools/windowmanager/showdesktoptool.cpp:53
+#, kde-format
+msgid "Desktop shown"
+msgstr "S'ha mostrat l'escriptori"
+
+#: tools/windowmanager/showdesktoptool.cpp:53
+#, kde-format
+msgid "Windows restored"
+msgstr "S'han restaurat les finestres"
