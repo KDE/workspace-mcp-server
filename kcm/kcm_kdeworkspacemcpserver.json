@@ -1,10 +1,28 @@
 {
     "KPlugin": {
         "Description": "Configuration of KDE Workspace MCP Server",
+        "Description[ca]": "Configuració del servidor MCP de l'espai de treball de KDE",
+        "Description[es]": "Configuración del servidor MCP del espacio de trabajo de KDE",
+        "Description[lv]": "KDE darba vides MCP servera konfigurācija",
+        "Description[nl]": "Configuratie van KDE-werkruimte MCP-server",
+        "Description[pt_BR]": "Configuração do servidor MCP do espaço de trabalho KDE",
+        "Description[uk]": "Налаштувати сервер MCP робочого простору KDE",
         "Icon": "preferences-desktop",
-        "Name": "KDE Workspace MCP Server"
+        "Name": "KDE Workspace MCP Server",
+        "Name[ca]": "Servidor MCP de l'espai de treball de KDE",
+        "Name[es]": "Servidor MCP del espacio de trabajo de KDE",
+        "Name[lv]": "KDE darba vides MCP serveris",
+        "Name[nl]": "KDE-werkruimte MCP-server",
+        "Name[pt_BR]": "Servidor MCP do espaço de trabalho KDE",
+        "Name[uk]": "Сервер MCP робочого простору KDE"
     },
     "X-KDE-Keywords": "MCP,AI,LLM,Workspace",
+    "X-KDE-Keywords[ca]": "MCP,IA,LLM,Espai de treball",
+    "X-KDE-Keywords[es]": "MCP,AI,LLM,Espacio de trabajo",
+    "X-KDE-Keywords[lv]": "MCP,AI,LLM,Workspace,MI,mākslīgais intelekts,valodas modelis,darba vide",
+    "X-KDE-Keywords[nl]": "MCP,AI,LLM,Werkruimte",
+    "X-KDE-Keywords[pt_BR]": "MCP,II,LLM,Espaço de trabalho",
+    "X-KDE-Keywords[uk]": "MCP,AI,LLM,Workspace,ШІ,ВММ,Робочий простір",
     "X-KDE-System-Settings-Parent-Category": "security-privacy",
     "X-KDE-Weight": 700
 }
