@@ -20,7 +20,7 @@ ShowDesktopTool::~ShowDesktopTool() = default;
 TextAutoGenerateTextMcpProtocolCore::McpProtocolTool ShowDesktopTool::definition() const
 {
     TextAutoGenerateTextMcpProtocolCore::McpProtocolTool tool = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(
-        u"show_desktop"_s,
+        u"window_manager_show_desktop"_s,
         i18n("Show Desktop"),
         u"Show the desktop by minimizing all windows, or restore the windows"_s,
         TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::Modify,

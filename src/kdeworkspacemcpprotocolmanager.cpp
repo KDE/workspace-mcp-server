@@ -59,6 +59,10 @@
 #include "tools/wallpaper/wallpaperlisttool.h"
 #include "tools/wallpaper/wallpapersettool.h"
 #include "tools/windowmanager/showdesktoptool.h"
+#include "tools/windowmanager/windowactivatetool.h"
+#include "tools/windowmanager/windowclosetool.h"
+#include "tools/windowmanager/windowgetinfotool.h"
+#include "tools/windowmanager/windowlisttool.h"
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KSharedConfig>
@@ -71,7 +75,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-constexpr int toolsPageSize = 50;
+constexpr int toolsPageSize = 100;
 }
 
 KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
@@ -106,6 +110,10 @@ KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<ActivitiesSetDescriptionTool>());
     addTool(std::make_unique<ActivitiesRemoveTool>());
     addTool(std::make_unique<ShowDesktopTool>());
+    addTool(std::make_unique<WindowListTool>());
+    addTool(std::make_unique<WindowGetInfoTool>());
+    addTool(std::make_unique<WindowActivateTool>());
+    addTool(std::make_unique<WindowCloseTool>());
     addTool(std::make_unique<ColorSchemeGetThemesTool>());
     addTool(std::make_unique<ColorSchemeSetThemeTool>());
     addTool(std::make_unique<DesktopThemeGetThemesTool>());

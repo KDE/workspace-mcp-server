@@ -71,8 +71,17 @@ workspace; the others ask for confirmation (see below).
 
 ### Window manager
 
-- `show_desktop`: show the desktop by minimizing all windows, or restore
-  them (`show`).
+- `window_manager_show_desktop`: show the desktop by minimizing all windows,
+  or restore them (`show`).
+- `window_manager_list` (read-only): return the open windows with their id
+  and title.
+- `window_manager_get_info` (read-only): return the application, title,
+  geometry, virtual desktops and state of a window as a JSON object
+  (`window`, an id as listed by `window_manager_list`).
+- `window_manager_activate`: bring a window to the front (`window`).
+- `window_manager_close` (destructive): ask a window to close (`window` and
+  `title`, as listed by `window_manager_list`; the title is shown in the
+  confirmation and must match the window).
 
 ### KWin effects
 

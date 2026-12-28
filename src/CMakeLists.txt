@@ -68,6 +68,14 @@ target_sources(
         tools/windowmanager/windowmanagerdbus.cpp
         tools/windowmanager/showdesktoptool.h
         tools/windowmanager/showdesktoptool.cpp
+        tools/windowmanager/windowlisttool.h
+        tools/windowmanager/windowlisttool.cpp
+        tools/windowmanager/windowgetinfotool.h
+        tools/windowmanager/windowgetinfotool.cpp
+        tools/windowmanager/windowactivatetool.h
+        tools/windowmanager/windowactivatetool.cpp
+        tools/windowmanager/windowclosetool.h
+        tools/windowmanager/windowclosetool.cpp
         tools/colorscheme/colorschemegetthemestool.h
         tools/colorscheme/colorschemegetthemestool.cpp
         tools/colorscheme/colorschemesetthemetool.h
@@ -154,6 +162,21 @@ target_sources(
         tools/powermanagement/powermanagementgetscreenbrightnesstool.h
         tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp
         tools/powermanagement/powermanagementsetscreenbrightnesstool.h
+)
+
+# These files define the same constants in an anonymous namespace
+set_source_files_properties(
+    tools/klipper/klipperdbus.cpp
+    tools/kwineffects/kwineffectsdbus.cpp
+    tools/notifications/notificationsdbus.cpp
+    tools/powermanagement/powermanagementdbus.cpp
+    tools/screensaver/screensaverdbus.cpp
+    tools/virtualdesktop/virtualdesktopdbus.cpp
+    tools/wallpaper/wallpaperdbus.cpp
+    tools/windowmanager/windowmanagerdbus.cpp
+    PROPERTIES
+        SKIP_UNITY_BUILD_INCLUSION
+            ON
 )
 
 if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
