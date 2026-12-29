@@ -6,6 +6,7 @@
 
 #include "kdeworkspacemcpprotocolmanager.h"
 #include "config-kde-workspace-mcp.h"
+#include "kdeworkspacemcp_debug.h"
 #include "tools/activities/activitiescreatetool.h"
 #include "tools/activities/activitieslisttool.h"
 #include "tools/activities/activitiesnexttool.h"
@@ -158,6 +159,7 @@ bool KdeWorkspaceMcpProtocolManager::start(const QString &url)
     if (url.isEmpty()) {
         const KConfigGroup group(KSharedConfig::openConfig(u"kdeworkspacemcprc"_s), u"General"_s);
         if (!group.readEntry("Enabled", false)) {
+            qCWarning(KDE_WORKSPACE_MCP_LOG) << "kde workspace mcp is disabled. Reactivate it in systemsettings.";
             return false;
         }
         loadSettingsAndStart();
