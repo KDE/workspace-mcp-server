@@ -1,0 +1,1362 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-29 01:03+0000\n"
+"PO-Revision-Date: 2026-12-28 18:27+0100\n"
+"Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
+"Language-Team: \n"
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
+"%100==4 ? 3 : 0);\n"
+"X-Generator: Poedit 3.10\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Matjaž Jeran"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "matjaz.jeran@amis.net"
+
+#: apps/main.cpp:35 apps/main.cpp:37
+#, kde-format
+msgid "KDE Workspace MCP Server"
+msgstr "Strežnik MCP za delovno okolje KDE"
+
+#: apps/main.cpp:39
+#, kde-format
+msgid "Copyright © 2026 Laurent Montel"
+msgstr "Avtorske pravice © 2026 Laurent Montel"
+
+#: apps/main.cpp:40
+#, kde-format
+msgctxt "@info:credit"
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: apps/main.cpp:40
+#, kde-format
+msgid "Maintainer"
+msgstr "Vzdrževalec"
+
+#: apps/main.cpp:105
+#, kde-format
+msgid "KDE Workspace MCP Server is already running."
+msgstr "Strežnik MCP za delovno okolje KDE že deluje."
+
+#: common/plasmaapplyprocess.cpp:18
+#, kde-format
+msgid "Unable to find the \"%1\" program"
+msgstr "Programa »%1« ni mogoče najti"
+
+#: common/plasmaapplyprocess.cpp:31
+#, kde-format
+msgid "Unable to start \"%1\": %2"
+msgstr "Programa »%1« ni mogoče zagnati: %2"
+
+#: common/plasmaapplyprocess.cpp:38
+#, kde-format
+msgid "\"%1\" failed: %2"
+msgstr "»%1« ni uspel: %2"
+
+#: common/toolutils.cpp:19
+#, kde-format
+msgid "ScreenSaver"
+msgstr "Ohranjevalnik zaslona"
+
+#: common/toolutils.cpp:21
+#, kde-format
+msgid "Virtual Desktop"
+msgstr "Navidezno namizje"
+
+#: common/toolutils.cpp:23
+#, kde-format
+msgid "Activities"
+msgstr "Dejavnosti"
+
+#: common/toolutils.cpp:25
+#, kde-format
+msgid "Window Manager"
+msgstr "Upravljalnik oken"
+
+#: common/toolutils.cpp:27
+#, kde-format
+msgid "Plasma"
+msgstr "Plasma"
+
+#: common/toolutils.cpp:29
+#, kde-format
+msgid "KWin Effects"
+msgstr "Učinki KWin"
+
+#: common/toolutils.cpp:31
+#, kde-format
+msgid "Notifications"
+msgstr "Obvestila"
+
+#: common/toolutils.cpp:33
+#, kde-format
+msgid "Power Management"
+msgstr "Upravljanje porabe energije"
+
+#: kdeworkspacemcpcommandlineparser.cpp:27
+#, kde-format
+msgctxt "@info:shell"
+msgid "Url where server listens."
+msgstr "URL na katerem strežnik posluša."
+
+#: kdeworkspacemcpcommandlineparser.cpp:29
+#, kde-format
+msgctxt "@info:shell"
+msgid "List supported MCP tools and exit."
+msgstr "Izpiši podprta orodja MCP in končaj."
+
+#: kdeworkspacemcpcommandlineparser.cpp:32
+#, kde-format
+msgctxt "@info:shell"
+msgid "List supported MCP tools with their arguments and exit."
+msgstr "Izpiši podprta orodja MCP z njihovimi argumenti in končaj."
+
+#: kdeworkspacemcpcommandlineparser.cpp:36
+#, kde-format
+msgctxt "@info:shell"
+msgid "Show the description and arguments of the given MCP tool and exit."
+msgstr "Prikaži opis in argumente podanega orodja MCP ter končaj."
+
+#: kdeworkspacemcpcommandlineparser.cpp:43
+#, kde-format
+msgctxt "@info:shell"
+msgid "Replace an existing instance."
+msgstr "Zamenjaj obstoječi pojavek."
+
+#: kdeworkspacemcpcommandlineparser.cpp:77
+#, kde-format
+msgid "List of Tools:"
+msgstr "Seznam orodij:"
+
+#: kdeworkspacemcpprotocolmanager.cpp:90
+#, kde-format
+msgid "Manage the KDE workspace"
+msgstr "Upravljanje delovnega okolja KDE"
+
+#: tools/activities/activitiescreatetool.cpp:23
+#, kde-format
+msgid "Create Activity"
+msgstr "Ustvari dejavnost"
+
+#: tools/activities/activitiescreatetool.cpp:40
+#: tools/activities/activitiessetnametool.cpp:70
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:87
+#, kde-format
+msgid "Argument name must be a non-empty string of at most %1 characters"
+msgstr "Ime argumenta mora biti niz, ki ni prazen in vsebuje največ %1 znakov"
+
+#: tools/activities/activitiescreatetool.cpp:50
+#, kde-format
+msgid "Unable to create activity: %1"
+msgstr "Dejavnosti ni mogoče ustvariti: %1"
+
+#: tools/activities/activitiescreatetool.cpp:54
+#, kde-format
+msgid "Activity \"%1\" could not be created"
+msgstr "Dejavnosti \"%1\" ni bilo mogoče ustvariti"
+
+#: tools/activities/activitiescreatetool.cpp:57
+#, kde-format
+msgid "Activity \"%1\" created (id: %2)"
+msgstr "Dejavnost \"%1\" je ustvarjena (id: %2)"
+
+#: tools/activities/activitiesdbus.cpp:58
+#, kde-format
+msgid "running"
+msgstr "deluje"
+
+#: tools/activities/activitiesdbus.cpp:60
+#, kde-format
+msgid "starting"
+msgstr "se zaganja"
+
+#: tools/activities/activitiesdbus.cpp:62
+#, kde-format
+msgid "stopped"
+msgstr "ustavljeno"
+
+#: tools/activities/activitiesdbus.cpp:64
+#, kde-format
+msgid "stopping"
+msgstr "se ustavlja"
+
+#: tools/activities/activitiesdbus.cpp:66
+#, kde-format
+msgid "invalid"
+msgstr "neveljavno"
+
+#: tools/activities/activitiesdbus.cpp:83
+#, kde-format
+msgid "Several activities are named \"%1\": use the activity id"
+msgstr "Več dejavnosti ima ime »%1«: uporabite ID dejavnosti"
+
+#: tools/activities/activitiesdbus.cpp:90
+#, kde-format
+msgid "No activity named \"%1\""
+msgstr "Ni dejavnosti z imenom »%1«"
+
+#: tools/activities/activitieslisttool.cpp:24
+#: tools/activities/activitiesremovetool.cpp:64
+#: tools/activities/activitiessetdescriptiontool.cpp:85
+#: tools/activities/activitiessetnametool.cpp:79
+#: tools/activities/activitiesswitchtool.cpp:70
+#, kde-format
+msgid "Unable to list activities: %1"
+msgstr "Dejavnosti ni mogoče izpisati: %1"
+
+#: tools/activities/activitieslisttool.cpp:53
+#, kde-format
+msgid "List Activities"
+msgstr "Izpis dejavnosti"
+
+#: tools/activities/activitieslisttool.cpp:68
+#, kde-format
+msgid "Unable to query the current activity: %1"
+msgstr "Trenutne dejavnosti ni mogoče poizvedeti: %1"
+
+#: tools/activities/activitiesnexttool.cpp:23
+#, kde-format
+msgid "Next Activity"
+msgstr "Naslednja dejavnost"
+
+#: tools/activities/activitiesnexttool.cpp:38
+#, kde-format
+msgid "Unable to switch to the next activity: %1"
+msgstr "Preklop na naslednjo dejavnost ni mogoč: %1"
+
+#: tools/activities/activitiesnexttool.cpp:42
+#, kde-format
+msgid "Unable to switch to the next activity"
+msgstr "Preklop na naslednjo dejavnost ni mogoč"
+
+#: tools/activities/activitiesnexttool.cpp:45
+#, kde-format
+msgid "Switched to the next activity"
+msgstr "Preklopljeno na naslednjo dejavnost"
+
+#: tools/activities/activitiesprevioustool.cpp:23
+#, kde-format
+msgid "Previous Activity"
+msgstr "Prejšnja dejavnost"
+
+#: tools/activities/activitiesprevioustool.cpp:38
+#, kde-format
+msgid "Unable to switch to the previous activity: %1"
+msgstr "Preklop na prejšnjo dejavnost ni mogoč: %1"
+
+#: tools/activities/activitiesprevioustool.cpp:42
+#, kde-format
+msgid "Unable to switch to the previous activity"
+msgstr "Preklop na prejšnjo dejavnost ni mogoč"
+
+#: tools/activities/activitiesprevioustool.cpp:45
+#, kde-format
+msgid "Switched to the previous activity"
+msgstr "Preklopljeno na prejšnjo dejavnost"
+
+#: tools/activities/activitiesremovetool.cpp:23
+#, kde-format
+msgid "Unable to remove activity: %1"
+msgstr "Odstranjevanje dejavnosti ni mogoče: %1"
+
+#: tools/activities/activitiesremovetool.cpp:26
+#, kde-format
+msgid "Activity \"%1\" removed"
+msgstr "Dejavnost »%1« je bila odstranjena"
+
+#: tools/activities/activitiesremovetool.cpp:38
+#, kde-format
+msgid "Remove Activity"
+msgstr "Odstrani dejavnost"
+
+#: tools/activities/activitiesremovetool.cpp:55
+#: tools/activities/activitiessetdescriptiontool.cpp:70
+#: tools/activities/activitiessetnametool.cpp:64
+#: tools/activities/activitiesswitchtool.cpp:61
+#, kde-format
+msgid "Argument activity must be a non-empty string"
+msgstr "Argument »dejavnost« mora biti neprazen niz"
+
+#: tools/activities/activitiesremovetool.cpp:74
+#, kde-format
+msgid "Activity \"%1\" is the last one and cannot be removed"
+msgstr "Dejavnost »%1« je zadnja in je ni mogoče odstraniti"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:22
+#, kde-format
+msgid "Activity \"%1\" already has this description"
+msgstr "Dejavnost »%1« že ima ta opis"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:29
+#, kde-format
+msgid "Unable to set activity description: %1"
+msgstr "Nastavitev opisa dejavnosti ni mogoča: %1"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:33
+#, kde-format
+msgid "Description of activity \"%1\" cleared"
+msgstr "Opis dejavnosti \"%1\" je bil izbrisan"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:35
+#, kde-format
+msgid "Description of activity \"%1\" set to \"%2\""
+msgstr "Opis dejavnosti \"%1\" je nastavljen na \"%2\""
+
+#: tools/activities/activitiessetdescriptiontool.cpp:48
+#, kde-format
+msgid "Set Activity Description"
+msgstr "Nastavi opis dejavnosti"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:76
+#, kde-format
+msgid "Argument description must be a string of at most %1 characters"
+msgstr "Argument »opis« mora biti niz z največ %1 znaki"
+
+#: tools/activities/activitiessetnametool.cpp:20
+#, kde-format
+msgid "Activity is already named \"%1\""
+msgstr "Dejavnost je že poimenovana \"%1\""
+
+#: tools/activities/activitiessetnametool.cpp:27
+#, kde-format
+msgid "Unable to rename activity: %1"
+msgstr "Preimenovanje dejavnosti ni mogoče: %1"
+
+#: tools/activities/activitiessetnametool.cpp:30
+#, kde-format
+msgid "Activity \"%1\" renamed to \"%2\""
+msgstr "Dejavnost »%1« je bila preimenovana v »%2«"
+
+#: tools/activities/activitiessetnametool.cpp:42
+#, kde-format
+msgid "Set Activity Name"
+msgstr "Nastavi ime dejavnosti"
+
+#: tools/activities/activitiesswitchtool.cpp:25
+#, kde-format
+msgid "Unable to switch activity: %1"
+msgstr "Preklop dejavnosti ni mogoč: %1"
+
+#: tools/activities/activitiesswitchtool.cpp:29
+#, kde-format
+msgid "Activity \"%1\" could not be made the current one"
+msgstr "Dejavnosti \"%1\" ni bilo mogoče nastaviti kot trenutno"
+
+#: tools/activities/activitiesswitchtool.cpp:32
+#, kde-format
+msgid "Switched to activity \"%1\""
+msgstr "Preklopljeno na dejavnost \"%1\""
+
+#: tools/activities/activitiesswitchtool.cpp:44
+#, kde-format
+msgid "Switch Activity"
+msgstr "Preklopi dejavnost"
+
+#: tools/colorscheme/colorschemegetthemestool.cpp:23
+#, kde-format
+msgid "List Color Schemes"
+msgstr "Seznam barvnih shem"
+
+#: tools/colorscheme/colorschemegetthemestool.cpp:34
+#, kde-format
+msgid "Unable to find the \"plasma-apply-colorscheme\" program"
+msgstr "Programa »plasma-apply-colorscheme« ni mogoče najti"
+
+#: tools/colorscheme/colorschemegetthemestool.cpp:47
+#, kde-format
+msgid "Unable to start \"plasma-apply-colorscheme\": %1"
+msgstr "Zagona programa »plasma-apply-colorscheme« ni mogoč: %1"
+
+#: tools/colorscheme/colorschemegetthemestool.cpp:53
+#, kde-format
+msgid "Unable to list color schemes: %1"
+msgstr "Izpis seznama barvnih shem ni mogoč: %1"
+
+#: tools/colorscheme/colorschemesetthemetool.cpp:21
+#, kde-format
+msgid "Set Color Scheme"
+msgstr "Nastavi barvno shemo"
+
+#: tools/colorscheme/colorschemesetthemetool.cpp:38
+#: tools/cursortheme/cursorthemesetthemetool.cpp:38
+#: tools/desktoptheme/desktopthemesetthemetool.cpp:38
+#, kde-format
+msgid "Argument name must be a non-empty string"
+msgstr "Argument »ime« mora biti neprazen niz"
+
+#: tools/cursortheme/cursorthemegetthemestool.cpp:23
+#, kde-format
+msgid "List Cursor Themes"
+msgstr "Seznam tem kazalcev"
+
+#: tools/cursortheme/cursorthemegetthemestool.cpp:34
+#, kde-format
+msgid "Unable to find the \"plasma-apply-cursortheme\" program"
+msgstr "Programa »plasma-apply-cursortheme« ni mogoče najti"
+
+#: tools/cursortheme/cursorthemegetthemestool.cpp:47
+#, kde-format
+msgid "Unable to start \"plasma-apply-cursortheme\": %1"
+msgstr "Zagona programa »plasma-apply-cursortheme« ni mogoč: %1"
+
+#: tools/cursortheme/cursorthemegetthemestool.cpp:53
+#, kde-format
+msgid "Unable to list cursor themes: %1"
+msgstr "Izpis seznama tem kazalcev ni mogoč: %1"
+
+#: tools/cursortheme/cursorthemesetthemetool.cpp:21
+#, kde-format
+msgid "Set Cursor Theme"
+msgstr "Nastavi temo kazalcev"
+
+#: tools/desktoptheme/desktopthemegetthemestool.cpp:23
+#, kde-format
+msgid "List Desktop Themes"
+msgstr "Seznam tem namizja"
+
+#: tools/desktoptheme/desktopthemegetthemestool.cpp:34
+#, kde-format
+msgid "Unable to find the \"plasma-apply-desktoptheme\" program"
+msgstr "Programa »plasma-apply-desktoptheme« ni mogoče najti"
+
+#: tools/desktoptheme/desktopthemegetthemestool.cpp:47
+#, kde-format
+msgid "Unable to start \"plasma-apply-desktoptheme\": %1"
+msgstr "Zagona programa »plasma-apply-desktoptheme« ni mogoč: %1"
+
+#: tools/desktoptheme/desktopthemegetthemestool.cpp:53
+#, kde-format
+msgid "Unable to list desktop themes: %1"
+msgstr "Izpis seznama tem namizja ni mogoč: %1"
+
+#: tools/desktoptheme/desktopthemesetthemetool.cpp:21
+#, kde-format
+msgid "Set Desktop Theme"
+msgstr "Nastavi temo namizja"
+
+#: tools/klipper/klipperclearhistorytool.cpp:23
+#, kde-format
+msgid "Clear Clipboard History"
+msgstr "Počisti zgodovino odložišča"
+
+#: tools/klipper/klipperclearhistorytool.cpp:38
+#, kde-format
+msgid "Unable to call Klipper clearClipboardHistory: %1"
+msgstr "Klica funkcije Klipper »clearClipboardHistory« ni mogoč: %1"
+
+#: tools/klipper/klipperclearhistorytool.cpp:41
+#, kde-format
+msgid "Clipboard history cleared"
+msgstr "Zgodovina odložišča je bila počiščena"
+
+#: tools/klipper/klippergetcontentstool.cpp:23
+#, kde-format
+msgid "Get Clipboard Contents"
+msgstr "Pridobi vsebino odložišča"
+
+#: tools/klipper/klippergetcontentstool.cpp:38
+#, kde-format
+msgid "Unable to call Klipper getClipboardContents: %1"
+msgstr "Klica funkcije Klipper »getClipboardContents« ni mogoč: %1"
+
+#: tools/klipper/klippergethistorytool.cpp:25
+#, kde-format
+msgid "Get Clipboard History"
+msgstr "Pridobi zgodovino odložišča"
+
+#: tools/klipper/klippergethistorytool.cpp:40
+#, kde-format
+msgid "Unable to call Klipper getClipboardHistoryMenu: %1"
+msgstr "Klica funkcije Klipper »getClipboardHistoryMenu« ni mogoč: %1"
+
+#: tools/klipper/klippersetcontentstool.cpp:24
+#, kde-format
+msgid "Set Clipboard Contents"
+msgstr "Nastavi vsebino odložišča"
+
+#: tools/klipper/klippersetcontentstool.cpp:38
+#, kde-format
+msgid "Argument text must be a string"
+msgstr "Besedilo argumenta mora biti niz"
+
+#: tools/klipper/klippersetcontentstool.cpp:47
+#, kde-format
+msgid "Unable to call Klipper setClipboardContents: %1"
+msgstr "Ni mogoče poklicati Klipper setClipboardContents: %1"
+
+#: tools/klipper/klippersetcontentstool.cpp:50
+#, kde-format
+msgid "Clipboard contents set"
+msgstr "Vsebina odložišča je nastavljena"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:24
+#, kde-format
+msgid "Is KWin Effect Loaded"
+msgstr "Ali je učinek KWin naložen"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:40
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:40
+#: tools/kwineffects/kwineffectsloadtool.cpp:40
+#: tools/kwineffects/kwineffectstoggletool.cpp:40
+#: tools/kwineffects/kwineffectsunloadtool.cpp:40
+#, kde-format
+msgid "Argument effect must be a non-empty string of at most %1 characters"
+msgstr "Argument učinek mora biti neprazen niz z največ %1 znaki"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:50
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:50
+#, kde-format
+msgid "Unable to query KWin effect \"%1\": %2"
+msgstr "Ni mogoče poizvedovati učinka KWin \"%1\": %2"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" is loaded"
+msgstr "Učinek KWin \"%1\" je naložen"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" is not loaded"
+msgstr "Učinek KWin \"%1\" ni naložen"
+
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:24
+#, kde-format
+msgid "Is KWin Effect Supported"
+msgstr "Ali je učinek KWin podprt"
+
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" is supported"
+msgstr "Učinek KWin \"%1\" je podprt"
+
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" is not supported"
+msgstr "Učinek KWin \"%1\" ni podprt"
+
+#: tools/kwineffects/kwineffectslisttool.cpp:24
+#, kde-format
+msgid "List KWin Effects"
+msgstr "Seznam učinkov KWin"
+
+#: tools/kwineffects/kwineffectslisttool.cpp:39
+#, kde-format
+msgid "Unable to list KWin effects: %1"
+msgstr "Ni mogoče naložiti učinka KWin: %1"
+
+#: tools/kwineffects/kwineffectsloadtool.cpp:24
+#, kde-format
+msgid "Load KWin Effect"
+msgstr "Naloži učinek KWin"
+
+#: tools/kwineffects/kwineffectsloadtool.cpp:50
+#, kde-format
+msgid "Unable to load KWin effect \"%1\": %2"
+msgstr "Učinka KWin \"%1\" ni mogoče naložiti: %2"
+
+#: tools/kwineffects/kwineffectsloadtool.cpp:54
+#, kde-format
+msgid ""
+"KWin effect \"%1\" could not be loaded (unknown, unsupported or already "
+"loaded)"
+msgstr ""
+"Učinka KWin \"%1\" ni bilo mogoče naložiti (neznan, nepodprt ali že naložen)"
+
+#: tools/kwineffects/kwineffectsloadtool.cpp:57
+#, kde-format
+msgid "KWin effect \"%1\" loaded"
+msgstr "Učinek KWin \"%1\" je naložen"
+
+#: tools/kwineffects/kwineffectstoggletool.cpp:24
+#, kde-format
+msgid "Toggle KWin Effect"
+msgstr "Preklopi učinek KWin"
+
+#: tools/kwineffects/kwineffectstoggletool.cpp:50
+#, kde-format
+msgid "Unable to toggle KWin effect \"%1\": %2"
+msgstr "Učinka KWin \"%1\" ni mogoče preklopiti: %2"
+
+#: tools/kwineffects/kwineffectstoggletool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" toggled"
+msgstr "Učinek KWin \"%1\" je preklopljen"
+
+#: tools/kwineffects/kwineffectsunloadtool.cpp:24
+#, kde-format
+msgid "Unload KWin Effect"
+msgstr "Odstrani učinek KWin"
+
+#: tools/kwineffects/kwineffectsunloadtool.cpp:50
+#, kde-format
+msgid "Unable to unload KWin effect \"%1\": %2"
+msgstr "Učinka KWin \"%1\" ni mogoče odstraniti: %2"
+
+#: tools/kwineffects/kwineffectsunloadtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" unloaded"
+msgstr "Učinek KWin \"%1\" razloženo"
+
+#: tools/notifications/notificationsgetinhibitedtool.cpp:24
+#, kde-format
+msgid "Notifications Get Do Not Disturb"
+msgstr "Obvestila Pridobi Ne moti"
+
+#: tools/notifications/notificationsgetinhibitedtool.cpp:39
+#, kde-format
+msgid "Unable to query notifications Inhibited: %1"
+msgstr "Ni mogoče poizvedovati po obvestilih Preprečeno: %1"
+
+#: tools/notifications/notificationsgetinhibitedtool.cpp:42
+#, kde-format
+msgid "Do not disturb is enabled"
+msgstr "Način Ne moti je omogočen"
+
+#: tools/notifications/notificationsgetinhibitedtool.cpp:42
+#, kde-format
+msgid "Do not disturb is disabled"
+msgstr "Način Ne moti je onemogočen"
+
+#: tools/notifications/notificationsinhibittool.cpp:28
+#, kde-format
+msgid "Notifications Enable Do Not Disturb"
+msgstr "Obvestila Omogoči Ne moti"
+
+#: tools/notifications/notificationsinhibittool.cpp:47
+#, kde-format
+msgid "Argument reason must be a string of at most %1 characters"
+msgstr "Argument razlog mora biti niz z največ %1 znaki"
+
+#: tools/notifications/notificationsinhibittool.cpp:57
+#, kde-format
+msgid "Unable to call notifications Inhibit: %1"
+msgstr "Ni mogoče klicati obvestil Preprečeno: %1"
+
+#: tools/notifications/notificationsinhibittool.cpp:60
+#, kde-format
+msgid "Do not disturb enabled, cookie: %1"
+msgstr "Način Ne moti omogočen, piškotek: %1"
+
+#: tools/notifications/notificationsuninhibittool.cpp:24
+#, kde-format
+msgid "Notifications Release Do Not Disturb"
+msgstr "Obvestila Sprosti Ne moti"
+
+#: tools/notifications/notificationsuninhibittool.cpp:40
+#, kde-format
+msgid ""
+"Argument cookie must be a positive integer returned by notifications_inhibit"
+msgstr ""
+"Argument piškotek mora biti pozitivno celo število, ki ga vrne "
+"notifications_inhibit"
+
+#: tools/notifications/notificationsuninhibittool.cpp:48
+#, kde-format
+msgid "Unable to call notifications UnInhibit: %1"
+msgstr "Ni mogoče klicati obvestil Preprečeno: %1"
+
+#: tools/notifications/notificationsuninhibittool.cpp:51
+#, kde-format
+msgid "Do not disturb inhibition released"
+msgstr "Zapora Ne moti sproščena"
+
+#: tools/plasma/plasmashellgeteditmodetool.cpp:24
+#, kde-format
+msgid "Plasma Get Edit Mode"
+msgstr "Plazma Pridobi Način urejanja"
+
+#: tools/plasma/plasmashellgeteditmodetool.cpp:39
+#, kde-format
+msgid "Unable to query Plasma edit mode: %1"
+msgstr "Ni mogoče poizvedovati po načinu urejanja Plazme: %1"
+
+#: tools/plasma/plasmashellgeteditmodetool.cpp:42
+#, kde-format
+msgid "Edit mode is enabled"
+msgstr "Način urejanja je omogočen"
+
+#: tools/plasma/plasmashellgeteditmodetool.cpp:42
+#, kde-format
+msgid "Edit mode is disabled"
+msgstr "Način urejanja je onemogočen"
+
+#: tools/plasma/plasmashellimmutabletool.cpp:23
+#, kde-format
+msgid "Plasma Get Immutable"
+msgstr "Plazma Pridobi Nespremenljivo"
+
+#: tools/plasma/plasmashellimmutabletool.cpp:38
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:88
+#, kde-format
+msgid "Unable to query Plasma immutable: %1"
+msgstr "Ni mogoče poizvedovati po nespremenljivem Plazmi: %1"
+
+#: tools/plasma/plasmashellimmutabletool.cpp:41
+#, kde-format
+msgid "Plasma is immutable"
+msgstr "Plazma je nespremenljiva"
+
+#: tools/plasma/plasmashellimmutabletool.cpp:41
+#, kde-format
+msgid "Plasma is not immutable"
+msgstr "Plazma ni nespremenljiva"
+
+#: tools/plasma/plasmashelltoggleactivitymanagertool.cpp:23
+#, kde-format
+msgid "Plasma Toggle Activity Manager"
+msgstr "Upravljalnik dejavnosti Plazme Preklopi"
+
+#: tools/plasma/plasmashelltoggleactivitymanagertool.cpp:38
+#, kde-format
+msgid "Unable to toggle the Plasma activity manager: %1"
+msgstr "Upravljalnik dejavnosti Plazme ni mogoče preklopiti: %1"
+
+#: tools/plasma/plasmashelltoggleactivitymanagertool.cpp:41
+#, kde-format
+msgid "Plasma activity manager toggled"
+msgstr "Upravljalnik dejavnosti Plazme preklopljen"
+
+#: tools/plasma/plasmashelltoggledashboardtool.cpp:23
+#, kde-format
+msgid "Plasma Toggle Dashboard"
+msgstr "Nadzorna plošča Preklopi Plazme"
+
+#: tools/plasma/plasmashelltoggledashboardtool.cpp:38
+#, kde-format
+msgid "Unable to toggle the Plasma dashboard: %1"
+msgstr "Ni mogoče preklopiti nadzorne plošče Plazme: %1"
+
+#: tools/plasma/plasmashelltoggledashboardtool.cpp:41
+#, kde-format
+msgid "Plasma dashboard toggled"
+msgstr "Nadzorna plošča Plazme preklopljena"
+
+#: tools/plasma/plasmashelltogglewidgetexplorertool.cpp:23
+#, kde-format
+msgid "Plasma Toggle Widget Explorer"
+msgstr "Preklop raziskovalnika gradnikov Plasma"
+
+#: tools/plasma/plasmashelltogglewidgetexplorertool.cpp:38
+#, kde-format
+msgid "Unable to toggle the Plasma widget explorer: %1"
+msgstr "Raziskovalnika gradnikov Plasma ni mogoče preklopiti: %1"
+
+#: tools/plasma/plasmashelltogglewidgetexplorertool.cpp:41
+#, kde-format
+msgid "Plasma widget explorer toggled"
+msgstr "Raziskovalnik gradnikov Plasma je bil preklopljen"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:46
+#, kde-format
+msgid "Add Plasma Desktop Widget"
+msgstr "Dodaj gradnik namizja Plasma"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:68
+#, kde-format
+msgid "Argument plugin must be a non-empty string"
+msgstr "Argument vtičnika mora biti niz, ki ni prazen"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:72
+#, kde-format
+msgid "Plasma widget %1 is not installed"
+msgstr "Gradnik Plasma %1 ni nameščen"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:78
+#: tools/wallpaper/wallpapergettool.cpp:43
+#: tools/wallpaper/wallpapersettool.cpp:58
+#, kde-format
+msgid "Argument screen must be an integer between 0 and %1"
+msgstr "Argument zaslona mora biti celo število med 0 in %1"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:92
+#, kde-format
+msgid "Plasma is immutable (widgets are locked): unable to add widget %1"
+msgstr ""
+"Plasma je nespremenljiva (gradniki so zaklenjeni): gradnika %1 ni mogoče "
+"dodati"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:101
+#, kde-format
+msgid "Unable to add Plasma widget %1: %2"
+msgstr "Gradnika Plasma %1 ni mogoče dodati: %2"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:104
+#, kde-format
+msgid "Plasma widget %1 added to the desktop of screen %2"
+msgstr "Gradnik Plasma %1 je bil dodan na namizje zaslona %2"
+
+#: tools/plasmawidget/plasmawidgetlistavailabletool.cpp:21
+#, kde-format
+msgid "List Available Plasma Widgets"
+msgstr "Seznam razpoložljivih gradnikov Plasma"
+
+#: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:24
+#, kde-format
+msgid "Get Battery Remaining Time"
+msgstr "Pridobi preostali čas delovanja baterije"
+
+#: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:39
+#, kde-format
+msgid "Unable to call power management smoothedBatteryRemainingTime: %1"
+msgstr ""
+"Klica funkcije za upravljanje porabe energije »smoothedBatteryRemainingTime« "
+"ni mogoče izvesti: %1"
+
+#: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:45
+#, kde-format
+msgid ""
+"No battery remaining time estimate (running on AC power, battery charging or "
+"no battery)"
+msgstr ""
+"Ocena preostalega časa delovanja baterije ni na voljo (naprava je "
+"priključena na električno omrežje, baterija se polni ali pa baterije ni)"
+
+#: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:48
+#, kde-format
+msgid "Battery remaining time: %1 (%2 seconds)"
+msgstr "Preostali čas delovanja baterije: %1 (%2 sekund)"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:22
+#, kde-format
+msgid "Get Battery Charge Thresholds"
+msgstr "Pridobi pragove polnjenja baterije"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:40
+#, kde-format
+msgid "Unable to query battery charge thresholds: %1"
+msgstr "Pragov polnjenja baterije ni mogoče pridobiti: %1"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:46
+#, kde-format
+msgid "Charge start threshold: %1%"
+msgstr "Prag za začetek polnjenja: %1%"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:47
+#, kde-format
+msgid "Charge stop threshold: %1%"
+msgstr "Prag za zaustavitev polnjenja: %1%"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:48
+#, kde-format
+msgid "Battery conservation mode: enabled"
+msgstr "Način za ohranjanje baterije: omogočen"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:48
+#, kde-format
+msgid "Battery conservation mode: disabled"
+msgstr "Način za ohranjanje baterije: onemogočen"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:21
+#, kde-format
+msgid "Get Screen Brightness"
+msgstr "Pridobi svetlost zaslona"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:32
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:103
+#, kde-format
+msgid "Unable to query screen brightness: %1"
+msgstr "Svetlosti zaslona ni mogoče pridobiti: %1"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:36
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:39
+#, kde-format
+msgid "No display supports brightness control"
+msgstr "Noben zaslon ne podpira nadzora svetlosti"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:42
+#, kde-format
+msgid "%1: %2 (built-in), brightness %3%"
+msgstr "%1: %2 (vgrajen), svetlost %3%"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:43
+#, kde-format
+msgid "%1: %2 (external), brightness %3%"
+msgstr "%1: %2 (zunanji), svetlost %3%"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:22
+#, kde-format
+msgid "Get Lid State"
+msgstr "Pridobi stanje pokrova"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:38
+#, kde-format
+msgid "Unable to query lid state: %1"
+msgstr "Stanja pokrova ni mogoče pridobiti: %1"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:43
+#, kde-format
+msgid "No lid present"
+msgstr "Naprava nima pokrova"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:46
+#, kde-format
+msgid "Lid is closed"
+msgstr "Pokrov je zaprt"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:46
+#, kde-format
+msgid "Lid is open"
+msgstr "Pokrov je odprt"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:34
+#, kde-format
+msgid "Display \"%1\" not found or does not support brightness control"
+msgstr "Zaslon \"%1\" ni bil najden ali pa ne podpira nadzora svetlosti"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:54
+#, kde-format
+msgid "Unable to set screen brightness: %1"
+msgstr "Svetlosti zaslona ni mogoče nastaviti: %1"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:58
+#, kde-format
+msgid "Brightness of %1 set to %2%"
+msgstr "Svetlost naprave %1 je nastavljena na %2%"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:70
+#, kde-format
+msgid "Set Screen Brightness"
+msgstr "Nastavi svetlost zaslona"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:90
+#, kde-format
+msgid "Argument brightness must be an integer between 0 and 100"
+msgstr "Argument svetlosti mora biti celo število med 0 in 100"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:95
+#, kde-format
+msgid "Argument display must be a string"
+msgstr "Argument zaslona mora biti niz"
+
+#: tools/screensaver/locktool.cpp:22
+#, kde-format
+msgid "Lock Screen"
+msgstr "Zakleni zaslon"
+
+#: tools/screensaver/locktool.cpp:36
+#, kde-format
+msgid "Unable to lock the screen: %1"
+msgstr "Zaslona ni mogoče zakleniti: %1"
+
+#: tools/screensaver/locktool.cpp:39
+#, kde-format
+msgid "Screen locked"
+msgstr "Zaslon je zaklenjen"
+
+#: tools/screensaver/screensavergetactivetool.cpp:23
+#, kde-format
+msgid "Screen Saver Get Active"
+msgstr "Preveri, ali je ohranjevalnik zaslona aktiven"
+
+#: tools/screensaver/screensavergetactivetool.cpp:38
+#, kde-format
+msgid "Unable to query Screen Saver GetActive: %1"
+msgstr "Stanja ohranjevalnika zaslona (aktivnost) ni mogoče pridobiti: %1"
+
+#: tools/screensaver/screensavergetactivetool.cpp:41
+#, kde-format
+msgid "Screen saver is active"
+msgstr "Ohranjevalnik zaslona je aktiven"
+
+#: tools/screensaver/screensavergetactivetool.cpp:41
+#, kde-format
+msgid "Screen saver is inactive"
+msgstr "Ohranjevalnik zaslona ni aktiven"
+
+#: tools/screensaver/screensaversetactivetool.cpp:24
+#, kde-format
+msgid "Screen Saver Set Active"
+msgstr "Nastavitev stanja ohranjevalnika zaslona"
+
+#: tools/screensaver/screensaversetactivetool.cpp:41
+#, kde-format
+msgid "Argument active must be a boolean"
+msgstr "Argument »active« mora biti logična vrednost (boolean)"
+
+#: tools/screensaver/screensaversetactivetool.cpp:50
+#, kde-format
+msgid "Unable to call Screen Saver SetActive: %1"
+msgstr "Klic funkcije za nastavitev stanja ohranjevalnika zaslona ni uspel: %1"
+
+#: tools/screensaver/screensaversetactivetool.cpp:53
+#, kde-format
+msgid "Screen saver activated"
+msgstr "Ohranjevalnik zaslona je aktiviran"
+
+#: tools/screensaver/screensaversetactivetool.cpp:53
+#, kde-format
+msgid "Screen saver state was not changed"
+msgstr "Stanje ohranjevalnika zaslona se ni spremenilo"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:25
+#, kde-format
+msgid ""
+"Unable to create a virtual desktop: the maximum of %1 virtual desktops is "
+"reached"
+msgstr ""
+"Ustvarjanje navideznega namizja ni mogoče: doseženo je največje število "
+"navideznih namizij (%1)"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:31
+#, kde-format
+msgid "Invalid position %1: it must be between 1 and %2"
+msgstr "Neveljaven položaj %1: vrednost mora biti med 1 in %2"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:34
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:53
+#, kde-format
+msgid "Desktop %1"
+msgstr "Namizje %1"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:40
+#, kde-format
+msgid "Unable to create virtual desktop: %1"
+msgstr "Ustvarjanje navideznega namizja ni mogoče: %1"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:43
+#, kde-format
+msgid "Virtual desktop \"%1\" created at position %2"
+msgstr "Navidezno namizje \"%1\" je ustvarjeno na položaju %2"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:55
+#, kde-format
+msgid "Create Virtual Desktop"
+msgstr "Ustvari navidezno namizje"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:80
+#, kde-format
+msgid "Argument name must be a string of at most %1 characters"
+msgstr "Argument »name« mora biti niz z največ %1 znaki"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:89
+#, kde-format
+msgid "Argument position must be an integer between 1 and %1"
+msgstr "Argument »position« mora biti celo število med 1 in %1"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:101
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:83
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:108
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:97
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:84
+#: tools/virtualdesktop/virtualdesktopcounttool.cpp:38
+#: tools/windowmanager/windowgetinfotool.cpp:64
+#, kde-format
+msgid "Unable to query KWin virtual desktops: %1"
+msgstr "Poizvedba o navideznih namizjih KWin ni uspela: %1"
+
+#: tools/virtualdesktop/nextvirtualdesktoptool.cpp:23
+#, kde-format
+msgid "Next Virtual Desktop"
+msgstr "Naslednje navidezno namizje"
+
+#: tools/virtualdesktop/nextvirtualdesktoptool.cpp:38
+#, kde-format
+msgid "Unable to switch to the next virtual desktop: %1"
+msgstr "Preklop na naslednje navidezno namizje ni mogoč: %1"
+
+#: tools/virtualdesktop/nextvirtualdesktoptool.cpp:41
+#, kde-format
+msgid "Switched to the next virtual desktop"
+msgstr "Preklopljeno na naslednje navidezno namizje"
+
+#: tools/virtualdesktop/previousvirtualdesktoptool.cpp:23
+#, kde-format
+msgid "Previous Virtual Desktop"
+msgstr "Prejšnje navidezno namizje"
+
+#: tools/virtualdesktop/previousvirtualdesktoptool.cpp:38
+#, kde-format
+msgid "Unable to switch to the previous virtual desktop: %1"
+msgstr "Preklop na prejšnje navidezno namizje ni mogoč: %1"
+
+#: tools/virtualdesktop/previousvirtualdesktoptool.cpp:41
+#, kde-format
+msgid "Switched to the previous virtual desktop"
+msgstr "Preklopljeno na prejšnje navidezno namizje"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:22
+#, kde-format
+msgid "Unable to remove the only virtual desktop"
+msgstr "Edinega navideznega namizja ni mogoče odstraniti"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:28
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:27
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:24
+#, kde-format
+msgid "Invalid desktop %2: there is only %1 virtual desktop"
+msgid_plural "Invalid desktop %2: there are only %1 virtual desktops"
+msgstr[0] "Neveljavno namizje %2: na voljo je le %1 navidezno namizje"
+msgstr[1] "Neveljavno namizje %2: na voljo je sta %1 navidezni namizji"
+msgstr[2] "Neveljavno namizje %2: na voljo so le %1 navidezna namizja"
+msgstr[3] "Neveljavno namizje %2: na voljo je le %1 navideznih namizij"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:40
+#, kde-format
+msgid "Unable to remove virtual desktop: %1"
+msgstr "Odstranjevanje navideznega namizja ni mogoče: %1"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:43
+#, kde-format
+msgid "Virtual desktop %1 (\"%2\") removed"
+msgstr "Navidezno namizje %1 (\"%2\") je odstranjeno"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:55
+#, kde-format
+msgid "Remove Virtual Desktop"
+msgstr "Odstrani navidezno namizje"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:72
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:79
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:73
+#, kde-format
+msgid "Argument desktop must be an integer between 1 and %1"
+msgstr "Argument »desktop« mora biti celo število med 1 in %1"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:46
+#, kde-format
+msgid "There is already %1 virtual desktop"
+msgid_plural "There are already %1 virtual desktops"
+msgstr[0] "Že obstaja %1 navidezno namizje"
+msgstr[1] "Že obstajata %1 navidezni namizji"
+msgstr[2] "Že obstajajo %1 navidezna namizja"
+msgstr[3] "Že obstaja %1 navideznih namizij"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:66
+#, kde-format
+msgid "Number of virtual desktops set to %1"
+msgid_plural "Number of virtual desktops set to %1"
+msgstr[0] "Število navideznih namizij je nastavljeno na %1"
+msgstr[1] "Število navideznih namizij je nastavljeno na %1"
+msgstr[2] "Število navideznih namizij je nastavljeno na %1"
+msgstr[3] "Število navideznih namizij je nastavljeno na %1"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:68
+#, kde-format
+msgid "Unable to change the number of virtual desktops: %1"
+msgstr "Spreminjanje števila navideznih namizij ni mogoče: %1"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:81
+#, kde-format
+msgid "Set Virtual Desktop Count"
+msgstr "Nastavi število navideznih namizij"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:97
+#, kde-format
+msgid "Argument count must be an integer between 1 and %1"
+msgstr "Argument »count« mora biti celo število med 1 in %1"
+
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:35
+#, kde-format
+msgid "Virtual desktop %1 is already named \"%2\""
+msgstr "Navidezno namizje %1 že nosi ime \"%2\""
+
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:43
+#, kde-format
+msgid "Unable to rename virtual desktop: %1"
+msgstr "Preimenovanje navideznega namizja ni mogoče: %1"
+
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:46
+#, kde-format
+msgid "Virtual desktop %1 renamed to \"%2\""
+msgstr "Navidezno namizje %1 je preimenovano v \"%2\""
+
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:58
+#, kde-format
+msgid "Set Virtual Desktop Name"
+msgstr "Nastavi ime navideznega namizja"
+
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:33
+#, kde-format
+msgid "Virtual desktop %1 (%2) is already the current one"
+msgstr "Navidezno namizje %1 (%2) je že trenutno aktivno"
+
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:41
+#, kde-format
+msgid "Unable to switch virtual desktop: %1"
+msgstr "Preklop na navidezno namizje ni mogoč: %1"
+
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:44
+#, kde-format
+msgid "Switched to virtual desktop %1 (%2)"
+msgstr "Preklopljeno na navidezno namizje %1 (%2)"
+
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:56
+#, kde-format
+msgid "Switch Virtual Desktop"
+msgstr "Preklopi na navidezno namizje"
+
+#: tools/virtualdesktop/virtualdesktopcounttool.cpp:23
+#, kde-format
+msgid "Virtual Desktop Count"
+msgstr "Število navideznih namizij"
+
+#: tools/wallpaper/wallpapergettool.cpp:27
+#, kde-format
+msgid "Get Wallpaper"
+msgstr "Pridobi ozadje"
+
+#: tools/wallpaper/wallpapergettool.cpp:52
+#, kde-format
+msgid "Unable to call Plasma wallpaper: %1"
+msgstr "Klic funkcije za ozadje Plasma ni uspel: %1"
+
+#: tools/wallpaper/wallpapergettool.cpp:57
+#, kde-format
+msgid "No wallpaper found for screen %1"
+msgstr "Za zaslon %1 ni bilo mogoče najti ozadja"
+
+#: tools/wallpaper/wallpaperlisttool.cpp:70
+#, kde-format
+msgid "List Wallpapers"
+msgstr "Seznam ozadij"
+
+#: tools/wallpaper/wallpapersettool.cpp:26
+#, kde-format
+msgid "Set Wallpaper"
+msgstr "Nastavi ozadje"
+
+#: tools/wallpaper/wallpapersettool.cpp:47
+#, kde-format
+msgid "Argument image must be a non-empty string"
+msgstr "Argument »image« mora biti neprazen niz"
+
+#: tools/wallpaper/wallpapersettool.cpp:52
+#, kde-format
+msgid "Argument image must be an absolute path or a URL"
+msgstr "Argument »image« mora biti absolutna pot ali URL"
+
+#: tools/wallpaper/wallpapersettool.cpp:69
+#, kde-format
+msgid "Unable to call Plasma setWallpaper: %1"
+msgstr "Klic »setWallpaper« v Plasmi ni uspel: %1"
+
+#: tools/wallpaper/wallpapersettool.cpp:72
+#, kde-format
+msgid "Wallpaper of screen %1 set to %2"
+msgstr "Ozadje zaslona %1 je nastavljeno na %2"
+
+#: tools/windowmanager/showdesktoptool.cpp:24
+#, kde-format
+msgid "Show Desktop"
+msgstr "Prikaži namizje"
+
+#: tools/windowmanager/showdesktoptool.cpp:40
+#, kde-format
+msgid "Argument show must be a boolean"
+msgstr "Argument »show« mora biti logična vrednost (boolean)"
+
+#: tools/windowmanager/showdesktoptool.cpp:50
+#, kde-format
+msgid "Unable to call KWin showDesktop: %1"
+msgstr "Klic »showDesktop« v KWin ni uspel: %1"
+
+#: tools/windowmanager/showdesktoptool.cpp:53
+#, kde-format
+msgid "Desktop shown"
+msgstr "Namizje je prikazano"
+
+#: tools/windowmanager/showdesktoptool.cpp:53
+#, kde-format
+msgid "Windows restored"
+msgstr "Okna so obnovljena"
+
+#: tools/windowmanager/windowactivatetool.cpp:23
+#, kde-format
+msgid "Activate Window"
+msgstr ""
+
+#: tools/windowmanager/windowactivatetool.cpp:38
+#: tools/windowmanager/windowclosetool.cpp:42
+#: tools/windowmanager/windowgetinfotool.cpp:42
+#, fuzzy, kde-format
+#| msgid "Argument show must be a boolean"
+msgid "Argument window must be a window id"
+msgstr "Argument »show« mora biti logična vrednost (boolean)"
+
+#: tools/windowmanager/windowactivatetool.cpp:46
+#: tools/windowmanager/windowclosetool.cpp:55
+#: tools/windowmanager/windowlisttool.cpp:37
+#, fuzzy, kde-format
+#| msgid "Unable to list KWin effects: %1"
+msgid "Unable to list windows: %1"
+msgstr "Ni mogoče naložiti učinka KWin: %1"
+
+#: tools/windowmanager/windowactivatetool.cpp:52
+#: tools/windowmanager/windowclosetool.cpp:61
+#: tools/windowmanager/windowgetinfotool.cpp:56
+#, kde-format
+msgid "No window found with id %1"
+msgstr ""
+
+#: tools/windowmanager/windowactivatetool.cpp:59
+#, fuzzy, kde-format
+#| msgid "Unable to start \"%1\": %2"
+msgid "Unable to activate window \"%1\": %2"
+msgstr "Programa »%1« ni mogoče zagnati: %2"
+
+#: tools/windowmanager/windowactivatetool.cpp:62
+#, kde-format
+msgid "Window \"%1\" activated"
+msgstr ""
+
+#: tools/windowmanager/windowclosetool.cpp:23
+#, kde-format
+msgid "Close Window"
+msgstr ""
+
+#: tools/windowmanager/windowclosetool.cpp:47
+#, fuzzy, kde-format
+#| msgid "Argument image must be a non-empty string"
+msgid "Argument title must be a non-empty string"
+msgstr "Argument »image« mora biti neprazen niz"
+
+#: tools/windowmanager/windowclosetool.cpp:66
+#, kde-format
+msgid "Title does not match: the window is now named \"%1\""
+msgstr ""
+
+#: tools/windowmanager/windowclosetool.cpp:73
+#, fuzzy, kde-format
+#| msgid "Unable to start \"%1\": %2"
+msgid "Unable to close window \"%1\": %2"
+msgstr "Programa »%1« ni mogoče zagnati: %2"
+
+#: tools/windowmanager/windowclosetool.cpp:76
+#, kde-format
+msgid "Window \"%1\" asked to close"
+msgstr ""
+
+#: tools/windowmanager/windowgetinfotool.cpp:27
+#, kde-format
+msgid "Get Window Information"
+msgstr ""
+
+#: tools/windowmanager/windowgetinfotool.cpp:51
+#, fuzzy, kde-format
+#| msgid "Unable to set activity description: %1"
+msgid "Unable to get window information: %1"
+msgstr "Nastavitev opisa dejavnosti ni mogoča: %1"
+
+#: tools/windowmanager/windowlisttool.cpp:23
+#, fuzzy, kde-format
+#| msgid "List KWin Effects"
+msgid "List Windows"
+msgstr "Seznam učinkov KWin"
+
+#~ msgid "Invalid desktop %2: there are only %1 virtual desktops"
+#~ msgstr "Neveljavno namizje %2: na voljo je le %1 navideznih namizij"
+
+#~ msgid "There are already %1 virtual desktops"
+#~ msgstr "Že obstaja %1 navideznih namizij"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: workspace-mcp-server\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 01:07+0000\n"
+"POT-Creation-Date: 2026-12-29 01:03+0000\n"
 "PO-Revision-Date: 2026-12-27 13:43+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -147,7 +147,7 @@ msgstr "Vervang een bestaand exemplaar."
 msgid "List of Tools:"
 msgstr "Lijst met hulpmiddelen:"
 
-#: kdeworkspacemcpprotocolmanager.cpp:86
+#: kdeworkspacemcpprotocolmanager.cpp:90
 #, kde-format
 msgid "Manage the KDE workspace"
 msgstr ""
@@ -1047,6 +1047,7 @@ msgstr ""
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:97
 #: tools/virtualdesktop/switchvirtualdesktoptool.cpp:84
 #: tools/virtualdesktop/virtualdesktopcounttool.cpp:38
+#: tools/windowmanager/windowgetinfotool.cpp:64
 #, kde-format
 msgid "Unable to query KWin virtual desktops: %1"
 msgstr ""
@@ -1259,4 +1260,85 @@ msgstr ""
 #: tools/windowmanager/showdesktoptool.cpp:53
 #, kde-format
 msgid "Windows restored"
+msgstr ""
+
+#: tools/windowmanager/windowactivatetool.cpp:23
+#, kde-format
+msgid "Activate Window"
+msgstr ""
+
+#: tools/windowmanager/windowactivatetool.cpp:38
+#: tools/windowmanager/windowclosetool.cpp:42
+#: tools/windowmanager/windowgetinfotool.cpp:42
+#, fuzzy, kde-format
+#| msgid "Argument display must be a string"
+msgid "Argument window must be a window id"
+msgstr "Argument scherm moet een tekenreeks zijn"
+
+#: tools/windowmanager/windowactivatetool.cpp:46
+#: tools/windowmanager/windowclosetool.cpp:55
+#: tools/windowmanager/windowlisttool.cpp:37
+#, fuzzy, kde-format
+#| msgid "Unable to start \"%1\": %2"
+msgid "Unable to list windows: %1"
+msgstr "Kan \"%1\" niet starte: %2"
+
+#: tools/windowmanager/windowactivatetool.cpp:52
+#: tools/windowmanager/windowclosetool.cpp:61
+#: tools/windowmanager/windowgetinfotool.cpp:56
+#, kde-format
+msgid "No window found with id %1"
+msgstr ""
+
+#: tools/windowmanager/windowactivatetool.cpp:59
+#, fuzzy, kde-format
+#| msgid "Unable to start \"%1\": %2"
+msgid "Unable to activate window \"%1\": %2"
+msgstr "Kan \"%1\" niet starte: %2"
+
+#: tools/windowmanager/windowactivatetool.cpp:62
+#, kde-format
+msgid "Window \"%1\" activated"
+msgstr ""
+
+#: tools/windowmanager/windowclosetool.cpp:23
+#, kde-format
+msgid "Close Window"
+msgstr ""
+
+#: tools/windowmanager/windowclosetool.cpp:47
+#, fuzzy, kde-format
+#| msgid "Argument name must be a non-empty string"
+msgid "Argument title must be a non-empty string"
+msgstr "Argument moet een niet-lege tekenreeks zijn"
+
+#: tools/windowmanager/windowclosetool.cpp:66
+#, kde-format
+msgid "Title does not match: the window is now named \"%1\""
+msgstr ""
+
+#: tools/windowmanager/windowclosetool.cpp:73
+#, fuzzy, kde-format
+#| msgid "Unable to start \"%1\": %2"
+msgid "Unable to close window \"%1\": %2"
+msgstr "Kan \"%1\" niet starte: %2"
+
+#: tools/windowmanager/windowclosetool.cpp:76
+#, kde-format
+msgid "Window \"%1\" asked to close"
+msgstr ""
+
+#: tools/windowmanager/windowgetinfotool.cpp:27
+#, kde-format
+msgid "Get Window Information"
+msgstr ""
+
+#: tools/windowmanager/windowgetinfotool.cpp:51
+#, kde-format
+msgid "Unable to get window information: %1"
+msgstr ""
+
+#: tools/windowmanager/windowlisttool.cpp:23
+#, kde-format
+msgid "List Windows"
 msgstr ""
