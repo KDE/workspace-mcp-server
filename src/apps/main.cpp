@@ -4,6 +4,7 @@
    SPDX-License-Identifier: GPL-2.0-or-later
 */
 
+#include "config-kde-workspace-mcp.h"
 #include "kdeworkspacemcp_debug.h"
 #include "kdeworkspacemcpcommandlineparser.h"
 #include "kdeworkspacemcpprotocolmanager.h"

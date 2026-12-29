@@ -2,7 +2,9 @@
 # SPDX-License-Identifier: BSD-3-Clause
 cmake_minimum_required(VERSION 3.29)
 
-project(kde-workspace-mcp VERSION 0.4.0 LANGUAGES CXX)
+set(KDE_WORKSPACE_MCP_VERSION "0.4.0")
+
+project(kde-workspace-mcp VERSION ${KDE_WORKSPACE_MCP_VERSION} LANGUAGES CXX)
 
 if(NOT CMAKE_SYSTEM_NAME MATCHES "Linux|FreeBSD")
     message(FATAL_ERROR "kde-workspace-mcp only supports Linux and FreeBSD for the moment.")
@@ -174,6 +176,8 @@ endif()
 if(BUILD_TESTING)
     find_package(Qt6 ${QT_REQUIRED_VERSION} REQUIRED NO_MODULE COMPONENTS Test)
 endif()
+
+configure_file(config-kde-workspace-mcp.h.in ${CMAKE_CURRENT_BINARY_DIR}/src/config-kde-workspace-mcp.h)
 
 add_subdirectory(src)
 add_subdirectory(kcm)

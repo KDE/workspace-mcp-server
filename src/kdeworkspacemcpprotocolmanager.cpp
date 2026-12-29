@@ -5,6 +5,7 @@
 */
 
 #include "kdeworkspacemcpprotocolmanager.h"
+#include "config-kde-workspace-mcp.h"
 #include "tools/activities/activitiescreatetool.h"
 #include "tools/activities/activitieslisttool.h"
 #include "tools/activities/activitiesnexttool.h"
@@ -85,7 +86,7 @@ KdeWorkspaceMcpProtocolManager::KdeWorkspaceMcpProtocolManager(QObject *parent)
 {
     TextAutoGenerateTextMcpProtocolCore::McpProtocolImplementation serverInfo;
     serverInfo.setName(u"kde_workspace_mcp_protocol"_s);
-    serverInfo.setVersion(u"1.0"_s);
+    serverInfo.setVersion(QLatin1String(KDE_WORKSPACE_MCP_VERSION));
     setServerInfo(serverInfo);
     setInstructions(i18n("Manage the KDE workspace"));
     setToolsPageSize(toolsPageSize);

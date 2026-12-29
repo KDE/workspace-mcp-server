@@ -3,7 +3,6 @@
 add_definitions(-DTRANSLATION_DOMAIN=\"kdeworkspacemcp\")
 
 add_executable(kdeworkspacemcp)
-target_compile_definitions(kdeworkspacemcp PRIVATE KDE_WORKSPACE_MCP_VERSION="${PROJECT_VERSION}")
 ecm_qt_declare_logging_category(kdeworkspacemcp HEADER kdeworkspacemcp_debug.h IDENTIFIER KDE_WORKSPACE_MCP_LOG
     CATEGORY_NAME org.kde.kdeworkspacemcp DESCRIPTION "kde workspace mcp" EXPORT KDEWORKSPACEMCP
 )
