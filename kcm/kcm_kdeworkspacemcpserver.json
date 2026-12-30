@@ -9,6 +9,7 @@
         "Description[nl]": "Configuratie van KDE-werkruimte MCP-server",
         "Description[pt_BR]": "Configuração do servidor MCP do espaço de trabalho KDE",
         "Description[sl]": "Konfiguracija strežnika MCP za delovno okolje KDE",
+        "Description[tr]": "KDE Çalışma Alanı MCP Sunucusu yapılandırması",
         "Description[uk]": "Налаштувати сервер MCP робочого простору KDE",
         "Icon": "preferences-desktop",
         "Name": "KDE Workspace MCP Server",
@@ -20,6 +21,7 @@
         "Name[nl]": "KDE-werkruimte MCP-server",
         "Name[pt_BR]": "Servidor MCP do espaço de trabalho KDE",
         "Name[sl]": "KDE Workspace MCP Server",
+        "Name[tr]": "KDE Çalışma Alanı MCP Sunucusu",
         "Name[uk]": "Сервер MCP робочого простору KDE"
     },
     "X-KDE-Keywords": "MCP,AI,LLM,Workspace",
@@ -31,6 +33,7 @@
     "X-KDE-Keywords[nl]": "MCP,AI,LLM,Werkruimte",
     "X-KDE-Keywords[pt_BR]": "MCP,II,LLM,Espaço de trabalho",
     "X-KDE-Keywords[sl]": "MCP,umetna inteligenca,LLM,delovni prostor",
+    "X-KDE-Keywords[tr]": "MCP,AI,LLM,Workspace,yapay zekâ,YZ,BDM,çalışma alanı",
     "X-KDE-Keywords[uk]": "MCP,AI,LLM,Workspace,ШІ,ВММ,Робочий простір",
     "X-KDE-System-Settings-Parent-Category": "security-privacy",
     "X-KDE-Weight": 700
