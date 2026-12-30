@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeworkspacemcp\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 01:03+0000\n"
+"POT-Creation-Date: 2026-12-30 01:16+0000\n"
 "PO-Revision-Date: 2026-12-27 19:45+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -29,28 +29,28 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "ecuadra@eloihr.net"
 
-#: apps/main.cpp:35 apps/main.cpp:37
+#: apps/main.cpp:36 apps/main.cpp:38
 #, kde-format
 msgid "KDE Workspace MCP Server"
 msgstr "Servidor MCP del espacio de trabajo de KDE"
 
-#: apps/main.cpp:39
+#: apps/main.cpp:40
 #, kde-format
 msgid "Copyright © 2026 Laurent Montel"
 msgstr "Copyright © 2026 Laurent Montel"
 
-#: apps/main.cpp:40
+#: apps/main.cpp:41
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Laurent Montel"
 
-#: apps/main.cpp:40
+#: apps/main.cpp:41
 #, kde-format
 msgid "Maintainer"
 msgstr "Responsable"
 
-#: apps/main.cpp:105
+#: apps/main.cpp:106
 #, kde-format
 msgid "KDE Workspace MCP Server is already running."
 msgstr "El servidor MCP del espacio de trabajo de KDE ya está ejecutándose."
@@ -147,7 +147,7 @@ msgstr "Sustituir una instancia existente."
 msgid "List of Tools:"
 msgstr "Lista de herramientas:"
 
-#: kdeworkspacemcpprotocolmanager.cpp:90
+#: kdeworkspacemcpprotocolmanager.cpp:92
 #, kde-format
 msgid "Manage the KDE workspace"
 msgstr "Gestión del espacio de trabajo de KDE"

@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: workspace-mcp-server\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 01:03+0000\n"
-"PO-Revision-Date: 2026-12-27 19:37+0100\n"
+"POT-Creation-Date: 2026-12-30 01:16+0000\n"
+"PO-Revision-Date: 2026-12-29 10:30+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -29,28 +29,28 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "txemaq@gmail.com"
 
-#: apps/main.cpp:35 apps/main.cpp:37
+#: apps/main.cpp:36 apps/main.cpp:38
 #, kde-format
 msgid "KDE Workspace MCP Server"
 msgstr "Servidor MCP de l'espai de treball de KDE"
 
-#: apps/main.cpp:39
+#: apps/main.cpp:40
 #, kde-format
 msgid "Copyright © 2026 Laurent Montel"
 msgstr "Copyright © 2026 Laurent Montel"
 
-#: apps/main.cpp:40
+#: apps/main.cpp:41
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Laurent Montel"
 
-#: apps/main.cpp:40
+#: apps/main.cpp:41
 #, kde-format
 msgid "Maintainer"
 msgstr "Mantenidor"
 
-#: apps/main.cpp:105
+#: apps/main.cpp:106
 #, kde-format
 msgid "KDE Workspace MCP Server is already running."
 msgstr "El servidor MCP de l'espai de treball de KDE ja està executant-se."
@@ -145,7 +145,7 @@ msgstr "Substitueix una instància existent."
 msgid "List of Tools:"
 msgstr "Llista d'eines:"
 
-#: kdeworkspacemcpprotocolmanager.cpp:90
+#: kdeworkspacemcpprotocolmanager.cpp:92
 #, kde-format
 msgid "Manage the KDE workspace"
 msgstr "Gestiona l'espai de treball de KDE"
@@ -1278,82 +1278,75 @@ msgstr "S'han restaurat les finestres"
 #: tools/windowmanager/windowactivatetool.cpp:23
 #, kde-format
 msgid "Activate Window"
-msgstr ""
+msgstr "Activa una finestra"
 
 #: tools/windowmanager/windowactivatetool.cpp:38
 #: tools/windowmanager/windowclosetool.cpp:42
 #: tools/windowmanager/windowgetinfotool.cpp:42
-#, fuzzy, kde-format
-#| msgid "Argument show must be a boolean"
+#, kde-format
 msgid "Argument window must be a window id"
-msgstr "L'argument «mostra» ha de ser un booleà"
+msgstr "L'argument «finestra» ha de ser un ID de finestra"
 
 #: tools/windowmanager/windowactivatetool.cpp:46
 #: tools/windowmanager/windowclosetool.cpp:55
 #: tools/windowmanager/windowlisttool.cpp:37
-#, fuzzy, kde-format
-#| msgid "Unable to list KWin effects: %1"
+#, kde-format
 msgid "Unable to list windows: %1"
-msgstr "No s'han pogut llistar els efectes del KWin: %1"
+msgstr "No s'han pogut llistar les finestres: %1"
 
 #: tools/windowmanager/windowactivatetool.cpp:52
 #: tools/windowmanager/windowclosetool.cpp:61
 #: tools/windowmanager/windowgetinfotool.cpp:56
 #, kde-format
 msgid "No window found with id %1"
-msgstr ""
+msgstr "No s'ha trobat cap finestra amb ID %1"
 
 #: tools/windowmanager/windowactivatetool.cpp:59
-#, fuzzy, kde-format
-#| msgid "Unable to start \"%1\": %2"
+#, kde-format
 msgid "Unable to activate window \"%1\": %2"
-msgstr "No s'ha pogut iniciar «%1»: %2"
+msgstr "No s'ha pogut activar la finestra «%1»: %2"
 
 #: tools/windowmanager/windowactivatetool.cpp:62
 #, kde-format
 msgid "Window \"%1\" activated"
-msgstr ""
+msgstr "S'ha activat la finestra «%1»"
 
 #: tools/windowmanager/windowclosetool.cpp:23
 #, kde-format
 msgid "Close Window"
-msgstr ""
+msgstr "Tanca la finestra"
 
 #: tools/windowmanager/windowclosetool.cpp:47
-#, fuzzy, kde-format
-#| msgid "Argument image must be a non-empty string"
+#, kde-format
 msgid "Argument title must be a non-empty string"
-msgstr "L'argument «imatge» ha de ser una cadena no buida"
+msgstr "L'argument «títol» ha de ser una cadena no buida"
 
 #: tools/windowmanager/windowclosetool.cpp:66
 #, kde-format
 msgid "Title does not match: the window is now named \"%1\""
-msgstr ""
+msgstr "El títol no coincideix: la finestra ara s'anomena «%1»"
 
 #: tools/windowmanager/windowclosetool.cpp:73
-#, fuzzy, kde-format
-#| msgid "Unable to start \"%1\": %2"
+#, kde-format
 msgid "Unable to close window \"%1\": %2"
-msgstr "No s'ha pogut iniciar «%1»: %2"
+msgstr "No s'ha pogut tancar la finestra «%1»: %2"
 
 #: tools/windowmanager/windowclosetool.cpp:76
 #, kde-format
 msgid "Window \"%1\" asked to close"
-msgstr ""
+msgstr "S'ha demanat tancar la finestra «%1»"
 
 #: tools/windowmanager/windowgetinfotool.cpp:27
 #, kde-format
 msgid "Get Window Information"
-msgstr ""
+msgstr "Obtén informació d'una finestra"
 
 #: tools/windowmanager/windowgetinfotool.cpp:51
-#, fuzzy, kde-format
-#| msgid "Unable to set activity description: %1"
+#, kde-format
 msgid "Unable to get window information: %1"
-msgstr "No es pot establir la descripció de l'activitat: %1"
+msgstr "No s'ha pogut obtenir informació de la finestra: %1"
 
 #: tools/windowmanager/windowlisttool.cpp:23
-#, fuzzy, kde-format
-#| msgid "List KWin Effects"
+#, kde-format
 msgid "List Windows"
-msgstr "Llista els efectes del KWin"
+msgstr "Llista les finestres"

@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: workspace-mcp-server\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 01:03+0000\n"
-"PO-Revision-Date: 2026-12-27 13:43+0100\n"
+"POT-Creation-Date: 2026-12-30 01:16+0000\n"
+"PO-Revision-Date: 2026-12-29 15:03+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -27,36 +27,36 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "freekdekruijf@kde.nl"
 
-#: apps/main.cpp:35 apps/main.cpp:37
+#: apps/main.cpp:36 apps/main.cpp:38
 #, kde-format
 msgid "KDE Workspace MCP Server"
-msgstr ""
+msgstr "KDE-werkruimte MCP-server"
 
-#: apps/main.cpp:39
+#: apps/main.cpp:40
 #, kde-format
 msgid "Copyright © 2026 Laurent Montel"
 msgstr "Copyright © 2026 Laurent Montel"
 
-#: apps/main.cpp:40
+#: apps/main.cpp:41
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Laurent Montel"
 
-#: apps/main.cpp:40
+#: apps/main.cpp:41
 #, kde-format
 msgid "Maintainer"
 msgstr "Onderhouder"
 
-#: apps/main.cpp:105
+#: apps/main.cpp:106
 #, kde-format
 msgid "KDE Workspace MCP Server is already running."
-msgstr ""
+msgstr "KDE-werkruimte MCP-server is al actief."
 
 #: common/plasmaapplyprocess.cpp:18
 #, kde-format
 msgid "Unable to find the \"%1\" program"
-msgstr ""
+msgstr "Kan het programma \"%1\" niet vinden"
 
 #: common/plasmaapplyprocess.cpp:31
 #, kde-format
@@ -71,7 +71,7 @@ msgstr "\"%1\" is mislukt: %2"
 #: common/toolutils.cpp:19
 #, kde-format
 msgid "ScreenSaver"
-msgstr ""
+msgstr "Schermbeveiliging"
 
 #: common/toolutils.cpp:21
 #, kde-format
@@ -96,7 +96,7 @@ msgstr "Plasma"
 #: common/toolutils.cpp:29
 #, kde-format
 msgid "KWin Effects"
-msgstr ""
+msgstr "KWin-effecten"
 
 #: common/toolutils.cpp:31
 #, kde-format
@@ -147,10 +147,10 @@ msgstr "Vervang een bestaand exemplaar."
 msgid "List of Tools:"
 msgstr "Lijst met hulpmiddelen:"
 
-#: kdeworkspacemcpprotocolmanager.cpp:90
+#: kdeworkspacemcpprotocolmanager.cpp:92
 #, kde-format
 msgid "Manage the KDE workspace"
-msgstr ""
+msgstr "De KDE-werkruimte beheren"
 
 #: tools/activities/activitiescreatetool.cpp:23
 #, kde-format
@@ -163,16 +163,17 @@ msgstr "Activiteit aanmaken"
 #, kde-format
 msgid "Argument name must be a non-empty string of at most %1 characters"
 msgstr ""
+"Argument name moet een niet-lege tekenreeks zijn van hoogstens %1 tekens"
 
 #: tools/activities/activitiescreatetool.cpp:50
 #, kde-format
 msgid "Unable to create activity: %1"
-msgstr ""
+msgstr "Kan activiteit niet aanmaken: %1"
 
 #: tools/activities/activitiescreatetool.cpp:54
 #, kde-format
 msgid "Activity \"%1\" could not be created"
-msgstr ""
+msgstr "Activiteit \"%1\" kon niet aangemaakt worden"
 
 #: tools/activities/activitiescreatetool.cpp:57
 #, kde-format
@@ -1270,18 +1271,16 @@ msgstr ""
 #: tools/windowmanager/windowactivatetool.cpp:38
 #: tools/windowmanager/windowclosetool.cpp:42
 #: tools/windowmanager/windowgetinfotool.cpp:42
-#, fuzzy, kde-format
-#| msgid "Argument display must be a string"
+#, kde-format
 msgid "Argument window must be a window id"
-msgstr "Argument scherm moet een tekenreeks zijn"
+msgstr "Argument venster moet een Venster-id zijn"
 
 #: tools/windowmanager/windowactivatetool.cpp:46
 #: tools/windowmanager/windowclosetool.cpp:55
 #: tools/windowmanager/windowlisttool.cpp:37
-#, fuzzy, kde-format
-#| msgid "Unable to start \"%1\": %2"
+#, kde-format
 msgid "Unable to list windows: %1"
-msgstr "Kan \"%1\" niet starte: %2"
+msgstr "Kan geen lijst maken van vensters: %1"
 
 #: tools/windowmanager/windowactivatetool.cpp:52
 #: tools/windowmanager/windowclosetool.cpp:61
@@ -1291,10 +1290,9 @@ msgid "No window found with id %1"
 msgstr ""
 
 #: tools/windowmanager/windowactivatetool.cpp:59
-#, fuzzy, kde-format
-#| msgid "Unable to start \"%1\": %2"
+#, kde-format
 msgid "Unable to activate window \"%1\": %2"
-msgstr "Kan \"%1\" niet starte: %2"
+msgstr "Kan venster \"%1\" niet activeren: %2"
 
 #: tools/windowmanager/windowactivatetool.cpp:62
 #, kde-format
@@ -1307,10 +1305,9 @@ msgid "Close Window"
 msgstr ""
 
 #: tools/windowmanager/windowclosetool.cpp:47
-#, fuzzy, kde-format
-#| msgid "Argument name must be a non-empty string"
+#, kde-format
 msgid "Argument title must be a non-empty string"
-msgstr "Argument moet een niet-lege tekenreeks zijn"
+msgstr "Argument titel moet een niet-lege tekenreeks zijn"
 
 #: tools/windowmanager/windowclosetool.cpp:66
 #, kde-format
@@ -1318,10 +1315,9 @@ msgid "Title does not match: the window is now named \"%1\""
 msgstr ""
 
 #: tools/windowmanager/windowclosetool.cpp:73
-#, fuzzy, kde-format
-#| msgid "Unable to start \"%1\": %2"
+#, kde-format
 msgid "Unable to close window \"%1\": %2"
-msgstr "Kan \"%1\" niet starte: %2"
+msgstr "Venster \"%1\" kan niet gesloten worden: %2"
 
 #: tools/windowmanager/windowclosetool.cpp:76
 #, kde-format

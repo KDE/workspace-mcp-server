@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: workspace-mcp-server\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 01:03+0000\n"
-"PO-Revision-Date: 2026-12-27 21:55+0200\n"
+"POT-Creation-Date: 2026-12-30 01:16+0000\n"
+"PO-Revision-Date: 2026-12-29 22:24+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -28,28 +28,28 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "yurchor@ukr.net"
 
-#: apps/main.cpp:35 apps/main.cpp:37
+#: apps/main.cpp:36 apps/main.cpp:38
 #, kde-format
 msgid "KDE Workspace MCP Server"
 msgstr "Сервер MCP робочого простору KDE"
 
-#: apps/main.cpp:39
+#: apps/main.cpp:40
 #, kde-format
 msgid "Copyright © 2026 Laurent Montel"
 msgstr "© Laurent Montel <montel@kde.org>, 2026"
 
-#: apps/main.cpp:40
+#: apps/main.cpp:41
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Laurent Montel"
 
-#: apps/main.cpp:40
+#: apps/main.cpp:41
 #, kde-format
 msgid "Maintainer"
 msgstr "Супровідник"
 
-#: apps/main.cpp:105
+#: apps/main.cpp:106
 #, kde-format
 msgid "KDE Workspace MCP Server is already running."
 msgstr "Сервер MCP робочого простору KDE вже запущено."
@@ -147,7 +147,7 @@ msgstr "Замінити поточний екземпляр."
 msgid "List of Tools:"
 msgstr "Список інструментів:"
 
-#: kdeworkspacemcpprotocolmanager.cpp:90
+#: kdeworkspacemcpprotocolmanager.cpp:92
 #, kde-format
 msgid "Manage the KDE workspace"
 msgstr "Керування робочим простором KDE"
@@ -489,32 +489,32 @@ msgstr "Отримати журнал буфера обміну даними"
 #: tools/klipper/klippergethistorytool.cpp:40
 #, kde-format
 msgid "Unable to call Klipper getClipboardHistoryMenu: %1"
-msgstr ""
+msgstr "Не вдалося викликати Klipper getClipboardHistoryMenu: %1"
 
 #: tools/klipper/klippersetcontentstool.cpp:24
 #, kde-format
 msgid "Set Clipboard Contents"
-msgstr ""
+msgstr "Встановити вміст буфера обміну даними"
 
 #: tools/klipper/klippersetcontentstool.cpp:38
 #, kde-format
 msgid "Argument text must be a string"
-msgstr ""
+msgstr "Аргумент тексту має бути рядком"
 
 #: tools/klipper/klippersetcontentstool.cpp:47
 #, kde-format
 msgid "Unable to call Klipper setClipboardContents: %1"
-msgstr ""
+msgstr "Не вдалося викликати Klipper setClipboardContents: %1"
 
 #: tools/klipper/klippersetcontentstool.cpp:50
 #, kde-format
 msgid "Clipboard contents set"
-msgstr ""
+msgstr "Встановлено вміст буфера обміну даними"
 
 #: tools/kwineffects/kwineffectsisloadedtool.cpp:24
 #, kde-format
 msgid "Is KWin Effect Loaded"
-msgstr ""
+msgstr "Чи завантажено ефект KWin"
 
 #: tools/kwineffects/kwineffectsisloadedtool.cpp:40
 #: tools/kwineffects/kwineffectsissupportedtool.cpp:40
@@ -524,57 +524,59 @@ msgstr ""
 #, kde-format
 msgid "Argument effect must be a non-empty string of at most %1 characters"
 msgstr ""
+"Аргументом ефекту має бути непорожній рядок, довжина якого не перевищує %1 "
+"символів"
 
 #: tools/kwineffects/kwineffectsisloadedtool.cpp:50
 #: tools/kwineffects/kwineffectsissupportedtool.cpp:50
 #, kde-format
 msgid "Unable to query KWin effect \"%1\": %2"
-msgstr ""
+msgstr "Не вдалося опитати ефект KWin «%1»: %2"
 
 #: tools/kwineffects/kwineffectsisloadedtool.cpp:53
 #, kde-format
 msgid "KWin effect \"%1\" is loaded"
-msgstr ""
+msgstr "Завантажено ефект KWin «%1»"
 
 #: tools/kwineffects/kwineffectsisloadedtool.cpp:53
 #, kde-format
 msgid "KWin effect \"%1\" is not loaded"
-msgstr ""
+msgstr "Не завантажено ефект KWin «%1»"
 
 #: tools/kwineffects/kwineffectsissupportedtool.cpp:24
 #, kde-format
 msgid "Is KWin Effect Supported"
-msgstr ""
+msgstr "Чи передбачено підтримку ефекту KWin"
 
 #: tools/kwineffects/kwineffectsissupportedtool.cpp:53
 #, kde-format
 msgid "KWin effect \"%1\" is supported"
-msgstr ""
+msgstr "Підтримку ефекту KWin «%1» передбачено"
 
 #: tools/kwineffects/kwineffectsissupportedtool.cpp:53
 #, kde-format
 msgid "KWin effect \"%1\" is not supported"
-msgstr ""
+msgstr "Підтримки ефекту KWin «%1» не передбачено"
 
 #: tools/kwineffects/kwineffectslisttool.cpp:24
 #, kde-format
 msgid "List KWin Effects"
-msgstr ""
+msgstr "Вивести список ефектів KWin"
 
 #: tools/kwineffects/kwineffectslisttool.cpp:39
 #, kde-format
 msgid "Unable to list KWin effects: %1"
-msgstr ""
+msgstr "Не вдалося побудувати список ефектів KWin: %1"
 
 #: tools/kwineffects/kwineffectsloadtool.cpp:24
 #, kde-format
 msgid "Load KWin Effect"
-msgstr ""
+msgstr "Завантажити ефект KWin"
 
 #: tools/kwineffects/kwineffectsloadtool.cpp:50
 #, kde-format
 msgid "Unable to load KWin effect \"%1\": %2"
-msgstr ""
+msgstr "Не вдалося завантажити ефект KWin «%1»: %2"
 
 #: tools/kwineffects/kwineffectsloadtool.cpp:54
 #, kde-format
@@ -582,240 +584,246 @@ msgid ""
 "KWin effect \"%1\" could not be loaded (unknown, unsupported or already "
 "loaded)"
 msgstr ""
+"Не вдалося завантажити ефект KWin «%1» (невідомий, непідтримуваний або вже "
+"завантажено)"
 
 #: tools/kwineffects/kwineffectsloadtool.cpp:57
 #, kde-format
 msgid "KWin effect \"%1\" loaded"
-msgstr ""
+msgstr "Ефект KWin «%1» завантажено"
 
 #: tools/kwineffects/kwineffectstoggletool.cpp:24
 #, kde-format
 msgid "Toggle KWin Effect"
-msgstr ""
+msgstr "Увімкнути або вимкнути ефект KWin"
 
 #: tools/kwineffects/kwineffectstoggletool.cpp:50
 #, kde-format
 msgid "Unable to toggle KWin effect \"%1\": %2"
-msgstr ""
+msgstr "Не вдалося увімкнути або вимкнути ефект KWin «%1»: %2"
 
 #: tools/kwineffects/kwineffectstoggletool.cpp:53
 #, kde-format
 msgid "KWin effect \"%1\" toggled"
-msgstr ""
+msgstr "Увімкнено або вимкнено ефект KWin «%1»"
 
 #: tools/kwineffects/kwineffectsunloadtool.cpp:24
 #, kde-format
 msgid "Unload KWin Effect"
-msgstr ""
+msgstr "Вивантажити ефект KWin"
 
 #: tools/kwineffects/kwineffectsunloadtool.cpp:50
 #, kde-format
 msgid "Unable to unload KWin effect \"%1\": %2"
-msgstr ""
+msgstr "Не вдалося вивантажити ефект KWin «%1»: %2"
 
 #: tools/kwineffects/kwineffectsunloadtool.cpp:53
 #, kde-format
 msgid "KWin effect \"%1\" unloaded"
-msgstr ""
+msgstr "Ефект KWin «%1» вивантажено"
 
 #: tools/notifications/notificationsgetinhibitedtool.cpp:24
 #, kde-format
 msgid "Notifications Get Do Not Disturb"
-msgstr ""
+msgstr "Отримання сповіщень «Не турбувати»"
 
 #: tools/notifications/notificationsgetinhibitedtool.cpp:39
 #, kde-format
 msgid "Unable to query notifications Inhibited: %1"
-msgstr ""
+msgstr "Не вдалося опитати заборону сповіщень: %1"
 
 #: tools/notifications/notificationsgetinhibitedtool.cpp:42
 #, kde-format
 msgid "Do not disturb is enabled"
-msgstr ""
+msgstr "«Не турбувати» увімкнено"
 
 #: tools/notifications/notificationsgetinhibitedtool.cpp:42
 #, kde-format
 msgid "Do not disturb is disabled"
-msgstr ""
+msgstr "«Не турбувати» вимкнено"
 
 #: tools/notifications/notificationsinhibittool.cpp:28
 #, kde-format
 msgid "Notifications Enable Do Not Disturb"
-msgstr ""
+msgstr "Увімкнути сповіщення «Не турбувати»"
 
 #: tools/notifications/notificationsinhibittool.cpp:47
 #, kde-format
 msgid "Argument reason must be a string of at most %1 characters"
 msgstr ""
+"Аргумент причини має бути рядком, у якому має бути не більше %1 символів"
 
 #: tools/notifications/notificationsinhibittool.cpp:57
 #, kde-format
 msgid "Unable to call notifications Inhibit: %1"
-msgstr ""
+msgstr "Не вдалося опитати заборону сповіщень: %1"
 
 #: tools/notifications/notificationsinhibittool.cpp:60
 #, kde-format
 msgid "Do not disturb enabled, cookie: %1"
-msgstr ""
+msgstr "«Не турбувати» увімкнено, кука: %1"
 
 #: tools/notifications/notificationsuninhibittool.cpp:24
 #, kde-format
 msgid "Notifications Release Do Not Disturb"
-msgstr ""
+msgstr "Усування сповіщень «Не турбувати»"
 
 #: tools/notifications/notificationsuninhibittool.cpp:40
 #, kde-format
 msgid ""
 "Argument cookie must be a positive integer returned by notifications_inhibit"
 msgstr ""
+"Аргумент куки має бути додатним цілим числом, яке повертає "
+"notifications_inhibit"
 
 #: tools/notifications/notificationsuninhibittool.cpp:48
 #, kde-format
 msgid "Unable to call notifications UnInhibit: %1"
-msgstr ""
+msgstr "Не вдалося опитати стан вмикання сповіщень: %1"
 
 #: tools/notifications/notificationsuninhibittool.cpp:51
 #, kde-format
 msgid "Do not disturb inhibition released"
-msgstr ""
+msgstr "Заборону «Не турбувати» знято"
 
 #: tools/plasma/plasmashellgeteditmodetool.cpp:24
 #, kde-format
 msgid "Plasma Get Edit Mode"
-msgstr ""
+msgstr "Отримання режиму редагування Плазми"
 
 #: tools/plasma/plasmashellgeteditmodetool.cpp:39
 #, kde-format
 msgid "Unable to query Plasma edit mode: %1"
-msgstr ""
+msgstr "Не вдалося опитати режим редагування Плазми: %1"
 
 #: tools/plasma/plasmashellgeteditmodetool.cpp:42
 #, kde-format
 msgid "Edit mode is enabled"
-msgstr ""
+msgstr "Режим редагування увімкнено"
 
 #: tools/plasma/plasmashellgeteditmodetool.cpp:42
 #, kde-format
 msgid "Edit mode is disabled"
-msgstr ""
+msgstr "Режим редагування вимкнено"
 
 #: tools/plasma/plasmashellimmutabletool.cpp:23
 #, kde-format
 msgid "Plasma Get Immutable"
-msgstr ""
+msgstr "Отримання незмінності Плазми"
 
 #: tools/plasma/plasmashellimmutabletool.cpp:38
 #: tools/plasmawidget/plasmawidgetaddtool.cpp:88
 #, kde-format
 msgid "Unable to query Plasma immutable: %1"
-msgstr ""
+msgstr "Не вдалося опитати стан незмінності Плазми: %1"
 
 #: tools/plasma/plasmashellimmutabletool.cpp:41
 #, kde-format
 msgid "Plasma is immutable"
-msgstr ""
+msgstr "Плазма незмінна"
 
 #: tools/plasma/plasmashellimmutabletool.cpp:41
 #, kde-format
 msgid "Plasma is not immutable"
-msgstr ""
+msgstr "Плазма не є незмінною"
 
 #: tools/plasma/plasmashelltoggleactivitymanagertool.cpp:23
 #, kde-format
 msgid "Plasma Toggle Activity Manager"
-msgstr ""
+msgstr "Перемикання керування просторами дій Плазми"
 
 #: tools/plasma/plasmashelltoggleactivitymanagertool.cpp:38
 #, kde-format
 msgid "Unable to toggle the Plasma activity manager: %1"
-msgstr ""
+msgstr "Не вдалося увімкнути або вимкнути керування просторами дій Плазми: %1"
 
 #: tools/plasma/plasmashelltoggleactivitymanagertool.cpp:41
 #, kde-format
 msgid "Plasma activity manager toggled"
-msgstr ""
+msgstr "Увімкнено або вимкнено керування просторами дій Плазми"
 
 #: tools/plasma/plasmashelltoggledashboardtool.cpp:23
 #, kde-format
 msgid "Plasma Toggle Dashboard"
-msgstr ""
+msgstr "Перемикання панелі приладів Плазми"
 
 #: tools/plasma/plasmashelltoggledashboardtool.cpp:38
 #, kde-format
 msgid "Unable to toggle the Plasma dashboard: %1"
-msgstr ""
+msgstr "Не вдалося перемкнути панель приладів Плазми: %1"
 
 #: tools/plasma/plasmashelltoggledashboardtool.cpp:41
 #, kde-format
 msgid "Plasma dashboard toggled"
-msgstr ""
+msgstr "Панель приладів Плазми перемкнуто"
 
 #: tools/plasma/plasmashelltogglewidgetexplorertool.cpp:23
 #, kde-format
 msgid "Plasma Toggle Widget Explorer"
-msgstr ""
+msgstr "Перемикання навігатора віджетами Плазми"
 
 #: tools/plasma/plasmashelltogglewidgetexplorertool.cpp:38
 #, kde-format
 msgid "Unable to toggle the Plasma widget explorer: %1"
-msgstr ""
+msgstr "Не вдалося перемкнути навігатор віджетами Плазми: %1"
 
 #: tools/plasma/plasmashelltogglewidgetexplorertool.cpp:41
 #, kde-format
 msgid "Plasma widget explorer toggled"
-msgstr ""
+msgstr "Навігатор віджетами Плазми перемкнуто"
 
 #: tools/plasmawidget/plasmawidgetaddtool.cpp:46
 #, kde-format
 msgid "Add Plasma Desktop Widget"
-msgstr ""
+msgstr "Додати віджет стільниці Плазми"
 
 #: tools/plasmawidget/plasmawidgetaddtool.cpp:68
 #, kde-format
 msgid "Argument plugin must be a non-empty string"
-msgstr ""
+msgstr "Аргумент додатка має бути непорожнім рядком"
 
 #: tools/plasmawidget/plasmawidgetaddtool.cpp:72
 #, kde-format
 msgid "Plasma widget %1 is not installed"
-msgstr ""
+msgstr "Віджет Плазми %1 не встановлено"
 
 #: tools/plasmawidget/plasmawidgetaddtool.cpp:78
 #: tools/wallpaper/wallpapergettool.cpp:43
 #: tools/wallpaper/wallpapersettool.cpp:58
 #, kde-format
 msgid "Argument screen must be an integer between 0 and %1"
-msgstr ""
+msgstr "Аргумент екрана має бути цілим числом від 0 до %1"
 
 #: tools/plasmawidget/plasmawidgetaddtool.cpp:92
 #, kde-format
 msgid "Plasma is immutable (widgets are locked): unable to add widget %1"
-msgstr ""
+msgstr "Плазма незмінна (віджети заблоковано): не вдалося додати віджет %1"
 
 #: tools/plasmawidget/plasmawidgetaddtool.cpp:101
 #, kde-format
 msgid "Unable to add Plasma widget %1: %2"
-msgstr ""
+msgstr "Не вдалося додати віджет Плазми %1: %2"
 
 #: tools/plasmawidget/plasmawidgetaddtool.cpp:104
 #, kde-format
 msgid "Plasma widget %1 added to the desktop of screen %2"
-msgstr ""
+msgstr "Віджет Плазми %1 додано на стільницю екрана %2"
 
 #: tools/plasmawidget/plasmawidgetlistavailabletool.cpp:21
 #, kde-format
 msgid "List Available Plasma Widgets"
-msgstr ""
+msgstr "Вивести список доступних віджетів Плазми"
 
 #: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:24
 #, kde-format
 msgid "Get Battery Remaining Time"
-msgstr ""
+msgstr "Отримати залишковий час заряду акумулятора"
 
 #: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:39
 #, kde-format
 msgid "Unable to call power management smoothedBatteryRemainingTime: %1"
 msgstr ""
+"Не вдалося викликати smoothedBatteryRemainingTime керування живленням: %1"
 
 #: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:45
 #, kde-format
@@ -823,83 +831,85 @@ msgid ""
 "No battery remaining time estimate (running on AC power, battery charging or "
 "no battery)"
 msgstr ""
+"Немає оцінки залишкового часу акумулятора (працюємо від мережевого джерела "
+"живлення, акумулятор заряджається або акумулятора немає)"
 
 #: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:48
 #, kde-format
 msgid "Battery remaining time: %1 (%2 seconds)"
-msgstr ""
+msgstr "Залишковий час акумулятора: %1 (%2 секунд)"
 
 #: tools/powermanagement/powermanagementchargethresholdstool.cpp:22
 #, kde-format
 msgid "Get Battery Charge Thresholds"
-msgstr ""
+msgstr "Отримати порогові значення заряду акумулятора"
 
 #: tools/powermanagement/powermanagementchargethresholdstool.cpp:40
 #, kde-format
 msgid "Unable to query battery charge thresholds: %1"
-msgstr ""
+msgstr "Не вдалося опитати порогові значення заряду акумулятора: %1"
 
 #: tools/powermanagement/powermanagementchargethresholdstool.cpp:46
 #, kde-format
 msgid "Charge start threshold: %1%"
-msgstr ""
+msgstr "Порогове значення початку заряджання: %1%"
 
 #: tools/powermanagement/powermanagementchargethresholdstool.cpp:47
 #, kde-format
 msgid "Charge stop threshold: %1%"
-msgstr ""
+msgstr "Порогове значення завершення заряджання: %1%"
 
 #: tools/powermanagement/powermanagementchargethresholdstool.cpp:48
 #, kde-format
 msgid "Battery conservation mode: enabled"
-msgstr ""
+msgstr "Режим консервації акумулятора: увімкнено"
 
 #: tools/powermanagement/powermanagementchargethresholdstool.cpp:48
 #, kde-format
 msgid "Battery conservation mode: disabled"
-msgstr ""
+msgstr "Режим консервації акумулятора: вимкнено"
 
 #: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:21
 #, kde-format
 msgid "Get Screen Brightness"
-msgstr ""
+msgstr "Отримати яскравість екрана"
 
 #: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:32
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:103
 #, kde-format
 msgid "Unable to query screen brightness: %1"
-msgstr ""
+msgstr "Не вдалося опитати яскравість екрана: %1"
 
 #: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:36
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:39
 #, kde-format
 msgid "No display supports brightness control"
-msgstr ""
+msgstr "Підтримки керування яскравістю не передбачено для жодного з дисплеїв"
 
 #: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:42
 #, kde-format
 msgid "%1: %2 (built-in), brightness %3%"
-msgstr ""
+msgstr "%1: %2 (вбудований), яскравість %3%"
 
 #: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:43
 #, kde-format
 msgid "%1: %2 (external), brightness %3%"
-msgstr ""
+msgstr "%1: %2 (зовнішній), яскравість %3%"
 
 #: tools/powermanagement/powermanagementlidstatetool.cpp:22
 #, kde-format
 msgid "Get Lid State"
-msgstr ""
+msgstr "Отримати стан кришки"
 
 #: tools/powermanagement/powermanagementlidstatetool.cpp:38
 #, kde-format
 msgid "Unable to query lid state: %1"
-msgstr ""
+msgstr "Не вдалося опитати стан кришки: %1"
 
 #: tools/powermanagement/powermanagementlidstatetool.cpp:43
 #, kde-format
 msgid "No lid present"
-msgstr ""
+msgstr "Кришки немає"
 
 #: tools/powermanagement/powermanagementlidstatetool.cpp:46
 #, kde-format
@@ -909,22 +919,24 @@ msgstr "Кришку закрито"
 #: tools/powermanagement/powermanagementlidstatetool.cpp:46
 #, kde-format
 msgid "Lid is open"
-msgstr ""
+msgstr "Кришку відкрито"
 
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:34
 #, kde-format
 msgid "Display \"%1\" not found or does not support brightness control"
 msgstr ""
+"Не знайдено дисплея «%1» або для цього дисплея не передбачено підтримки "
+"керування яскравістю"
 
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:54
 #, kde-format
 msgid "Unable to set screen brightness: %1"
-msgstr ""
+msgstr "Не вдалося встановити яскравість екрана: %1"
 
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:58
 #, kde-format
 msgid "Brightness of %1 set to %2%"
-msgstr ""
+msgstr "Яскравість %1 встановлено у значення %2%"
 
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:70
 #, kde-format
@@ -934,12 +946,12 @@ msgstr "Встановити яскравість екрана"
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:90
 #, kde-format
 msgid "Argument brightness must be an integer between 0 and 100"
-msgstr ""
+msgstr "Аргумент яскравості має бути цілим числом від 0 до 100"
 
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:95
 #, kde-format
 msgid "Argument display must be a string"
-msgstr ""
+msgstr "Аргумент дисплея має бути рядком"
 
 #: tools/screensaver/locktool.cpp:22
 #, kde-format
@@ -949,7 +961,7 @@ msgstr "Заблокувати екран"
 #: tools/screensaver/locktool.cpp:36
 #, kde-format
 msgid "Unable to lock the screen: %1"
-msgstr ""
+msgstr "Не вдалося заблокувати екран: %1"
 
 #: tools/screensaver/locktool.cpp:39
 #, kde-format
@@ -959,47 +971,47 @@ msgstr "Екран заблоковано"
 #: tools/screensaver/screensavergetactivetool.cpp:23
 #, kde-format
 msgid "Screen Saver Get Active"
-msgstr ""
+msgstr "Отримати стан активності зберігача екрана"
 
 #: tools/screensaver/screensavergetactivetool.cpp:38
 #, kde-format
 msgid "Unable to query Screen Saver GetActive: %1"
-msgstr ""
+msgstr "Не вдалося опитати GetActive зберігача екрана: %1"
 
 #: tools/screensaver/screensavergetactivetool.cpp:41
 #, kde-format
 msgid "Screen saver is active"
-msgstr ""
+msgstr "Зберігач екрана є активним"
 
 #: tools/screensaver/screensavergetactivetool.cpp:41
 #, kde-format
 msgid "Screen saver is inactive"
-msgstr ""
+msgstr "Зберігач екрана не є активним"
 
 #: tools/screensaver/screensaversetactivetool.cpp:24
 #, kde-format
 msgid "Screen Saver Set Active"
-msgstr ""
+msgstr "Встановлення стану активності зберігача екрана"
 
 #: tools/screensaver/screensaversetactivetool.cpp:41
 #, kde-format
 msgid "Argument active must be a boolean"
-msgstr ""
+msgstr "Аргумент активності має бути булевим значенням"
 
 #: tools/screensaver/screensaversetactivetool.cpp:50
 #, kde-format
 msgid "Unable to call Screen Saver SetActive: %1"
-msgstr ""
+msgstr "Не вдалося викликати SetActive зберігача екрана: %1"
 
 #: tools/screensaver/screensaversetactivetool.cpp:53
 #, kde-format
 msgid "Screen saver activated"
-msgstr ""
+msgstr "Зберігач екрана активовано"
 
 #: tools/screensaver/screensaversetactivetool.cpp:53
 #, kde-format
 msgid "Screen saver state was not changed"
-msgstr ""
+msgstr "Стан зберігача екрана не змінено"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:25
 #, kde-format
@@ -1007,11 +1019,13 @@ msgid ""
 "Unable to create a virtual desktop: the maximum of %1 virtual desktops is "
 "reached"
 msgstr ""
+"Не вдалося створити віртуальну стільницю: досягнуто максимальної кількості "
+"%1 віртуальних стільниць"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:31
 #, kde-format
 msgid "Invalid position %1: it must be between 1 and %2"
-msgstr ""
+msgstr "Некоректна позиція %1: позицією має бути значення від 1 до %2"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:34
 #: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:53
@@ -1022,27 +1036,27 @@ msgstr "Стільниця %1"
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:40
 #, kde-format
 msgid "Unable to create virtual desktop: %1"
-msgstr ""
+msgstr "Не вдалося створити віртуальну стільницю: %1"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:43
 #, kde-format
 msgid "Virtual desktop \"%1\" created at position %2"
-msgstr ""
+msgstr "Віртуальну стільницю «%1» створено у позиції %2"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:55
 #, kde-format
 msgid "Create Virtual Desktop"
-msgstr ""
+msgstr "Створити віртуальну стільницю"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:80
 #, kde-format
 msgid "Argument name must be a string of at most %1 characters"
-msgstr ""
+msgstr "Аргументом має бути рядок, довжина якого не перевищує %1 символів"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:89
 #, kde-format
 msgid "Argument position must be an integer between 1 and %1"
-msgstr ""
+msgstr "Аргумент позиції має бути цілим числом від 1 до %1"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:101
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:83
@@ -1053,42 +1067,42 @@ msgstr ""
 #: tools/windowmanager/windowgetinfotool.cpp:64
 #, kde-format
 msgid "Unable to query KWin virtual desktops: %1"
-msgstr ""
+msgstr "Не вдалося опитати віртуальні стільниці KWin: %1"
 
 #: tools/virtualdesktop/nextvirtualdesktoptool.cpp:23
 #, kde-format
 msgid "Next Virtual Desktop"
-msgstr ""
+msgstr "Наступна віртуальна стільниця"
 
 #: tools/virtualdesktop/nextvirtualdesktoptool.cpp:38
 #, kde-format
 msgid "Unable to switch to the next virtual desktop: %1"
-msgstr ""
+msgstr "Не вдалося перемкнутися на наступну віртуальну стільницю: %1"
 
 #: tools/virtualdesktop/nextvirtualdesktoptool.cpp:41
 #, kde-format
 msgid "Switched to the next virtual desktop"
-msgstr ""
+msgstr "Здійснено перемикання на наступну віртуальну стільницю"
 
 #: tools/virtualdesktop/previousvirtualdesktoptool.cpp:23
 #, kde-format
 msgid "Previous Virtual Desktop"
-msgstr ""
+msgstr "Попередня віртуальна стільниця"
 
 #: tools/virtualdesktop/previousvirtualdesktoptool.cpp:38
 #, kde-format
 msgid "Unable to switch to the previous virtual desktop: %1"
-msgstr ""
+msgstr "Не вдалося перемкнутися на попередню віртуальну стільницю: %1"
 
 #: tools/virtualdesktop/previousvirtualdesktoptool.cpp:41
 #, kde-format
 msgid "Switched to the previous virtual desktop"
-msgstr ""
+msgstr "Здійснено перемикання на попередню віртуальну стільницю"
 
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:22
 #, kde-format
 msgid "Unable to remove the only virtual desktop"
-msgstr ""
+msgstr "Не можна вилучати єдину віртуальну стільницю"
 
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:28
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:27
@@ -1096,20 +1110,20 @@ msgstr ""
 #, kde-format
 msgid "Invalid desktop %2: there is only %1 virtual desktop"
 msgid_plural "Invalid desktop %2: there are only %1 virtual desktops"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Некоректна стільниця %2: є лише %1 віртуальна стільниця"
+msgstr[1] "Некоректна стільниця %2: є лише %1 віртуальні стільниці"
+msgstr[2] "Некоректна стільниця %2: є лише %1 віртуальних стільниць"
+msgstr[3] "Некоректна стільниця %2: є лише %1 віртуальна стільниця"
 
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:40
 #, kde-format
 msgid "Unable to remove virtual desktop: %1"
-msgstr ""
+msgstr "Не вдалося вилучити віртуальну стільницю: %1"
 
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:43
 #, kde-format
 msgid "Virtual desktop %1 (\"%2\") removed"
-msgstr ""
+msgstr "Віртуальну стільницю %1 («%2») вилучено"
 
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:55
 #, kde-format
@@ -1121,105 +1135,105 @@ msgstr "Вилучити віртуальну стільницю"
 #: tools/virtualdesktop/switchvirtualdesktoptool.cpp:73
 #, kde-format
 msgid "Argument desktop must be an integer between 1 and %1"
-msgstr ""
+msgstr "Аргумент стільниці має бути цілим числом від 1 до %1"
 
 #: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:46
 #, kde-format
 msgid "There is already %1 virtual desktop"
 msgid_plural "There are already %1 virtual desktops"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Вже є %1 віртуальна стільниця"
+msgstr[1] "Вже є %1 віртуальні стільниці"
+msgstr[2] "Вже є %1 віртуальних стільниць"
+msgstr[3] "Вже є %1 віртуальна стільниця"
 
 #: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:66
 #, kde-format
 msgid "Number of virtual desktops set to %1"
 msgid_plural "Number of virtual desktops set to %1"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Кількість віртуальних стільниць встановлено у значення %1"
+msgstr[1] "Кількість віртуальних стільниць встановлено у значення %1"
+msgstr[2] "Кількість віртуальних стільниць встановлено у значення %1"
+msgstr[3] "Кількість віртуальних стільниць встановлено у значення %1"
 
 #: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:68
 #, kde-format
 msgid "Unable to change the number of virtual desktops: %1"
-msgstr ""
+msgstr "Не вдалося змінити кількість віртуальних стільниць: %1"
 
 #: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:81
 #, kde-format
 msgid "Set Virtual Desktop Count"
-msgstr ""
+msgstr "Встановити кількість віртуальних стільниць"
 
 #: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:97
 #, kde-format
 msgid "Argument count must be an integer between 1 and %1"
-msgstr ""
+msgstr "Аргумент кількості має бути цілим числом від 1 до %1"
 
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:35
 #, kde-format
 msgid "Virtual desktop %1 is already named \"%2\""
-msgstr ""
+msgstr "Віртуальну стільницю %1 вже названо «%2»"
 
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:43
 #, kde-format
 msgid "Unable to rename virtual desktop: %1"
-msgstr ""
+msgstr "Не вдалося перейменувати віртуальну стільницю: %1"
 
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:46
 #, kde-format
 msgid "Virtual desktop %1 renamed to \"%2\""
-msgstr ""
+msgstr "Віртуальну стільницю %1 перейменовано на «%2»"
 
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:58
 #, kde-format
 msgid "Set Virtual Desktop Name"
-msgstr ""
+msgstr "Встановити назву віртуальної стільниці"
 
 #: tools/virtualdesktop/switchvirtualdesktoptool.cpp:33
 #, kde-format
 msgid "Virtual desktop %1 (%2) is already the current one"
-msgstr ""
+msgstr "Віртуальна стільниця %1 (%2) вже є поточною"
 
 #: tools/virtualdesktop/switchvirtualdesktoptool.cpp:41
 #, kde-format
 msgid "Unable to switch virtual desktop: %1"
-msgstr ""
+msgstr "Не вдалося перемкнути віртуальну стільницю: %1"
 
 #: tools/virtualdesktop/switchvirtualdesktoptool.cpp:44
 #, kde-format
 msgid "Switched to virtual desktop %1 (%2)"
-msgstr ""
+msgstr "Здійснено перемикання на віртуальну стільницю %1 (%2)"
 
 #: tools/virtualdesktop/switchvirtualdesktoptool.cpp:56
 #, kde-format
 msgid "Switch Virtual Desktop"
-msgstr ""
+msgstr "Перемкнути віртуальну стільницю"
 
 #: tools/virtualdesktop/virtualdesktopcounttool.cpp:23
 #, kde-format
 msgid "Virtual Desktop Count"
-msgstr ""
+msgstr "Кількість віртуальних стільниць"
 
 #: tools/wallpaper/wallpapergettool.cpp:27
 #, kde-format
 msgid "Get Wallpaper"
-msgstr ""
+msgstr "Отримати фонове зображення"
 
 #: tools/wallpaper/wallpapergettool.cpp:52
 #, kde-format
 msgid "Unable to call Plasma wallpaper: %1"
-msgstr ""
+msgstr "Не вдалося викликати фонове зображення Плазми: %1"
 
 #: tools/wallpaper/wallpapergettool.cpp:57
 #, kde-format
 msgid "No wallpaper found for screen %1"
-msgstr ""
+msgstr "Не знайдено фонового зображення для екрана %1"
 
 #: tools/wallpaper/wallpaperlisttool.cpp:70
 #, kde-format
 msgid "List Wallpapers"
-msgstr ""
+msgstr "Вивести список фонових зображень"
 
 #: tools/wallpaper/wallpapersettool.cpp:26
 #, kde-format
@@ -1229,17 +1243,17 @@ msgstr "Встановлення фонового зображення"
 #: tools/wallpaper/wallpapersettool.cpp:47
 #, kde-format
 msgid "Argument image must be a non-empty string"
-msgstr ""
+msgstr "Аргумент зображення має бути непорожнім рядком"
 
 #: tools/wallpaper/wallpapersettool.cpp:52
 #, kde-format
 msgid "Argument image must be an absolute path or a URL"
-msgstr ""
+msgstr "Аргумент зображення має бути абсолютним шляхом або адресою"
 
 #: tools/wallpaper/wallpapersettool.cpp:69
 #, kde-format
 msgid "Unable to call Plasma setWallpaper: %1"
-msgstr ""
+msgstr "Не вдалося викликати setWallpaper Плазми: %1"
 
 #: tools/wallpaper/wallpapersettool.cpp:72
 #, kde-format
@@ -1254,101 +1268,95 @@ msgstr "Показати стільницю"
 #: tools/windowmanager/showdesktoptool.cpp:40
 #, kde-format
 msgid "Argument show must be a boolean"
-msgstr ""
+msgstr "Аргумент показу має бути булевим значенням"
 
 #: tools/windowmanager/showdesktoptool.cpp:50
 #, kde-format
 msgid "Unable to call KWin showDesktop: %1"
-msgstr ""
+msgstr "Не вдалося викликати showDesktop KWin: %1"
 
 #: tools/windowmanager/showdesktoptool.cpp:53
 #, kde-format
 msgid "Desktop shown"
-msgstr ""
+msgstr "Стільницю показано"
 
 #: tools/windowmanager/showdesktoptool.cpp:53
 #, kde-format
 msgid "Windows restored"
-msgstr ""
+msgstr "Вікна відновлено"
 
 #: tools/windowmanager/windowactivatetool.cpp:23
 #, kde-format
 msgid "Activate Window"
-msgstr ""
+msgstr "Задіяти вікно"
 
 #: tools/windowmanager/windowactivatetool.cpp:38
 #: tools/windowmanager/windowclosetool.cpp:42
 #: tools/windowmanager/windowgetinfotool.cpp:42
-#, fuzzy, kde-format
-#| msgid "Argument name must be a non-empty string"
+#, kde-format
 msgid "Argument window must be a window id"
-msgstr "Аргумент назви має бути непорожнім рядком"
+msgstr "Аргумент вікна має бути ідентифікатором вікна"
 
 #: tools/windowmanager/windowactivatetool.cpp:46
 #: tools/windowmanager/windowclosetool.cpp:55
 #: tools/windowmanager/windowlisttool.cpp:37
-#, fuzzy, kde-format
-#| msgid "Unable to list activities: %1"
+#, kde-format
 msgid "Unable to list windows: %1"
-msgstr "Не вдалося побудувати список просторів дій: %1"
+msgstr "Не вдалося побудувати список вікон: %1"
 
 #: tools/windowmanager/windowactivatetool.cpp:52
 #: tools/windowmanager/windowclosetool.cpp:61
 #: tools/windowmanager/windowgetinfotool.cpp:56
 #, kde-format
 msgid "No window found with id %1"
-msgstr ""
+msgstr "Не знайдено вікна з ідентифікатором %1"
 
 #: tools/windowmanager/windowactivatetool.cpp:59
-#, fuzzy, kde-format
-#| msgid "Unable to start \"%1\": %2"
+#, kde-format
 msgid "Unable to activate window \"%1\": %2"
-msgstr "Не вдалося запустити «%1»: %2"
+msgstr "Не вдалося задіяти вікно «%1»: %2"
 
 #: tools/windowmanager/windowactivatetool.cpp:62
 #, kde-format
 msgid "Window \"%1\" activated"
-msgstr ""
+msgstr "Вікно «%1» задіяно"
 
 #: tools/windowmanager/windowclosetool.cpp:23
 #, kde-format
 msgid "Close Window"
-msgstr ""
+msgstr "Закрити вікно"
 
 #: tools/windowmanager/windowclosetool.cpp:47
-#, fuzzy, kde-format
-#| msgid "Argument activity must be a non-empty string"
+#, kde-format
 msgid "Argument title must be a non-empty string"
-msgstr "Аргумент простору дій має бути непорожнім рядком"
+msgstr "Аргумент заголовка має бути непорожнім рядком"
 
 #: tools/windowmanager/windowclosetool.cpp:66
 #, kde-format
 msgid "Title does not match: the window is now named \"%1\""
-msgstr ""
+msgstr "Заголовок не збігається: тепер назвою вікна є «%1»"
 
 #: tools/windowmanager/windowclosetool.cpp:73
-#, fuzzy, kde-format
-#| msgid "Unable to start \"%1\": %2"
+#, kde-format
 msgid "Unable to close window \"%1\": %2"
-msgstr "Не вдалося запустити «%1»: %2"
+msgstr "Не вдалося закрити вікно «%1»: %2"
 
 #: tools/windowmanager/windowclosetool.cpp:76
 #, kde-format
 msgid "Window \"%1\" asked to close"
-msgstr ""
+msgstr "Надіслано запит на закриття вікна «%1»"
 
 #: tools/windowmanager/windowgetinfotool.cpp:27
 #, kde-format
 msgid "Get Window Information"
-msgstr ""
+msgstr "Отримати відомості щодо вікна"
 
 #: tools/windowmanager/windowgetinfotool.cpp:51
-#, fuzzy, kde-format
-#| msgid "Unable to set activity description: %1"
+#, kde-format
 msgid "Unable to get window information: %1"
-msgstr "Не вдалося встановити опис простору дій: %1"
+msgstr "Не вдалося отримати відомості щодо вікна: %1"
 
 #: tools/windowmanager/windowlisttool.cpp:23
 #, kde-format
 msgid "List Windows"
-msgstr ""
+msgstr "Вивести список вікон"

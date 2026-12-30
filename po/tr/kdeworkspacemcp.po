@@ -1,0 +1,1344 @@
+# This file is distributed under the same license as the workspace-mcp-server package.
+#
+# SPDX-FileCopyrightText: 2026 Emir SARI <emir_sari@icloud.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: workspace-mcp-server\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-30 01:16+0000\n"
+"PO-Revision-Date: 2026-12-29 15:14+0300\n"
+"Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
+"Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Lokalize 26.12.0\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Emir SARI"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "emir_sari@icloud.com"
+
+#: apps/main.cpp:36 apps/main.cpp:38
+#, kde-format
+msgid "KDE Workspace MCP Server"
+msgstr "KDE Çalışma Alanı MCP Sunucusu"
+
+#: apps/main.cpp:40
+#, kde-format
+msgid "Copyright © 2026 Laurent Montel"
+msgstr "© 2026 Laurent Montel"
+
+#: apps/main.cpp:41
+#, kde-format
+msgctxt "@info:credit"
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: apps/main.cpp:41
+#, kde-format
+msgid "Maintainer"
+msgstr "Bakımcı"
+
+#: apps/main.cpp:106
+#, kde-format
+msgid "KDE Workspace MCP Server is already running."
+msgstr "KDE Çalışma Alanı MCP Sunucusu hâlihazırda çalışıyor."
+
+#: common/plasmaapplyprocess.cpp:18
+#, kde-format
+msgid "Unable to find the \"%1\" program"
+msgstr "“%1” programı bulunamadı"
+
+#: common/plasmaapplyprocess.cpp:31
+#, kde-format
+msgid "Unable to start \"%1\": %2"
+msgstr "“%1” başlatılamadı: %2"
+
+#: common/plasmaapplyprocess.cpp:38
+#, kde-format
+msgid "\"%1\" failed: %2"
+msgstr "“%1” başarısız oldu: %2"
+
+#: common/toolutils.cpp:19
+#, kde-format
+msgid "ScreenSaver"
+msgstr "Ekran Koruyucusu"
+
+#: common/toolutils.cpp:21
+#, kde-format
+msgid "Virtual Desktop"
+msgstr "Sanal Masaüstü"
+
+#: common/toolutils.cpp:23
+#, kde-format
+msgid "Activities"
+msgstr "Etkinlikler"
+
+#: common/toolutils.cpp:25
+#, kde-format
+msgid "Window Manager"
+msgstr "Pencere Yöneticisi"
+
+#: common/toolutils.cpp:27
+#, kde-format
+msgid "Plasma"
+msgstr "Plasma"
+
+#: common/toolutils.cpp:29
+#, kde-format
+msgid "KWin Effects"
+msgstr "KWin Efektleri"
+
+#: common/toolutils.cpp:31
+#, kde-format
+msgid "Notifications"
+msgstr "Bildirimler"
+
+#: common/toolutils.cpp:33
+#, kde-format
+msgid "Power Management"
+msgstr "Güç Yönetimi"
+
+#: kdeworkspacemcpcommandlineparser.cpp:27
+#, kde-format
+msgctxt "@info:shell"
+msgid "Url where server listens."
+msgstr "Sunucunun dinlediği URL."
+
+#: kdeworkspacemcpcommandlineparser.cpp:29
+#, kde-format
+msgctxt "@info:shell"
+msgid "List supported MCP tools and exit."
+msgstr "Desteklenen MCP araçlarını listele ve çık."
+
+#: kdeworkspacemcpcommandlineparser.cpp:32
+#, kde-format
+msgctxt "@info:shell"
+msgid "List supported MCP tools with their arguments and exit."
+msgstr "Desteklenen MCP araçlarını argümanlarıyla listele ve çık."
+
+#: kdeworkspacemcpcommandlineparser.cpp:36
+#, kde-format
+msgctxt "@info:shell"
+msgid "Show the description and arguments of the given MCP tool and exit."
+msgstr "Verilen MCP aracının açıklamasını ve argümanlarını göster ve çık."
+
+#: kdeworkspacemcpcommandlineparser.cpp:43
+#, kde-format
+msgctxt "@info:shell"
+msgid "Replace an existing instance."
+msgstr "Var olan bir örneği başkasıyla değiştir."
+
+#: kdeworkspacemcpcommandlineparser.cpp:77
+#, kde-format
+msgid "List of Tools:"
+msgstr "Araçlar listesi:"
+
+#: kdeworkspacemcpprotocolmanager.cpp:92
+#, kde-format
+msgid "Manage the KDE workspace"
+msgstr "KDE çalışma alanını yönet"
+
+#: tools/activities/activitiescreatetool.cpp:23
+#, kde-format
+msgid "Create Activity"
+msgstr "Etkinlik Oluştur"
+
+#: tools/activities/activitiescreatetool.cpp:40
+#: tools/activities/activitiessetnametool.cpp:70
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:87
+#, kde-format
+msgid "Argument name must be a non-empty string of at most %1 characters"
+msgstr "name argümanı, en çok %1 karakterlik, boş olmayan bir dizge olmalıdır"
+
+#: tools/activities/activitiescreatetool.cpp:50
+#, kde-format
+msgid "Unable to create activity: %1"
+msgstr "Etkinlik oluşturulamadı: %1"
+
+#: tools/activities/activitiescreatetool.cpp:54
+#, kde-format
+msgid "Activity \"%1\" could not be created"
+msgstr "“%1” etkinliği oluşturulamadı"
+
+#: tools/activities/activitiescreatetool.cpp:57
+#, kde-format
+msgid "Activity \"%1\" created (id: %2)"
+msgstr "“%1” etkinliği oluşturuldu (kimlik: %2)"
+
+#: tools/activities/activitiesdbus.cpp:58
+#, kde-format
+msgid "running"
+msgstr "çalışıyor"
+
+#: tools/activities/activitiesdbus.cpp:60
+#, kde-format
+msgid "starting"
+msgstr "başlatılıyor"
+
+#: tools/activities/activitiesdbus.cpp:62
+#, kde-format
+msgid "stopped"
+msgstr "durduruldu"
+
+#: tools/activities/activitiesdbus.cpp:64
+#, kde-format
+msgid "stopping"
+msgstr "durduruluyor"
+
+#: tools/activities/activitiesdbus.cpp:66
+#, kde-format
+msgid "invalid"
+msgstr "geçersiz"
+
+#: tools/activities/activitiesdbus.cpp:83
+#, kde-format
+msgid "Several activities are named \"%1\": use the activity id"
+msgstr "“%1” adında birden çok etkinlik var: Etkinlik kimliğini kullanın"
+
+#: tools/activities/activitiesdbus.cpp:90
+#, kde-format
+msgid "No activity named \"%1\""
+msgstr "“%1” adında bir etkinlik yok"
+
+#: tools/activities/activitieslisttool.cpp:24
+#: tools/activities/activitiesremovetool.cpp:64
+#: tools/activities/activitiessetdescriptiontool.cpp:85
+#: tools/activities/activitiessetnametool.cpp:79
+#: tools/activities/activitiesswitchtool.cpp:70
+#, kde-format
+msgid "Unable to list activities: %1"
+msgstr "Etkinlikler listelenemedi: %1"
+
+#: tools/activities/activitieslisttool.cpp:53
+#, kde-format
+msgid "List Activities"
+msgstr "Etkinlikleri Listele"
+
+#: tools/activities/activitieslisttool.cpp:68
+#, kde-format
+msgid "Unable to query the current activity: %1"
+msgstr "Geçerli etkinlik sorgulanamadı: %1"
+
+#: tools/activities/activitiesnexttool.cpp:23
+#, kde-format
+msgid "Next Activity"
+msgstr "Sonraki Etkinlik"
+
+#: tools/activities/activitiesnexttool.cpp:38
+#, kde-format
+msgid "Unable to switch to the next activity: %1"
+msgstr "Sonraki etkinliğe geçilemedi: %1"
+
+#: tools/activities/activitiesnexttool.cpp:42
+#, kde-format
+msgid "Unable to switch to the next activity"
+msgstr "Sonraki etkinliğe geçilemedi"
+
+#: tools/activities/activitiesnexttool.cpp:45
+#, kde-format
+msgid "Switched to the next activity"
+msgstr "Sonraki etkinliğe geçildi"
+
+#: tools/activities/activitiesprevioustool.cpp:23
+#, kde-format
+msgid "Previous Activity"
+msgstr "Önceki Etkinlik"
+
+#: tools/activities/activitiesprevioustool.cpp:38
+#, kde-format
+msgid "Unable to switch to the previous activity: %1"
+msgstr "Önceki etkinliğe geçilemedi: %1"
+
+#: tools/activities/activitiesprevioustool.cpp:42
+#, kde-format
+msgid "Unable to switch to the previous activity"
+msgstr "Önceki etkinliğe geçilemedi"
+
+#: tools/activities/activitiesprevioustool.cpp:45
+#, kde-format
+msgid "Switched to the previous activity"
+msgstr "Önceki etkinliğe geçildi"
+
+#: tools/activities/activitiesremovetool.cpp:23
+#, kde-format
+msgid "Unable to remove activity: %1"
+msgstr "Etkinlik kaldırılamadı: %1"
+
+#: tools/activities/activitiesremovetool.cpp:26
+#, kde-format
+msgid "Activity \"%1\" removed"
+msgstr "“%1” etkinliği kaldırıldı"
+
+#: tools/activities/activitiesremovetool.cpp:38
+#, kde-format
+msgid "Remove Activity"
+msgstr "Etkinliği Kaldır"
+
+#: tools/activities/activitiesremovetool.cpp:55
+#: tools/activities/activitiessetdescriptiontool.cpp:70
+#: tools/activities/activitiessetnametool.cpp:64
+#: tools/activities/activitiesswitchtool.cpp:61
+#, kde-format
+msgid "Argument activity must be a non-empty string"
+msgstr "activity argümanı, boş olmayan bir dizge olmalıdır"
+
+#: tools/activities/activitiesremovetool.cpp:74
+#, kde-format
+msgid "Activity \"%1\" is the last one and cannot be removed"
+msgstr "“%1” son etkinlik olduğundan kaldırılamaz"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:22
+#, kde-format
+msgid "Activity \"%1\" already has this description"
+msgstr "“%1” etkinliğinin açıklaması zaten bu"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:29
+#, kde-format
+msgid "Unable to set activity description: %1"
+msgstr "Etkinlik açıklaması ayarlanamadı: %1"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:33
+#, kde-format
+msgid "Description of activity \"%1\" cleared"
+msgstr "“%1” etkinliğinin açıklaması temizlendi"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:35
+#, kde-format
+msgid "Description of activity \"%1\" set to \"%2\""
+msgstr "“%1” etkinliğinin açıklaması “%2” olarak ayarlandı"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:48
+#, kde-format
+msgid "Set Activity Description"
+msgstr "Etkinlik Açıklamasını Ayarla"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:76
+#, kde-format
+msgid "Argument description must be a string of at most %1 characters"
+msgstr "description argümanı, en çok %1 karakterlik bir dizge olmalıdır"
+
+#: tools/activities/activitiessetnametool.cpp:20
+#, kde-format
+msgid "Activity is already named \"%1\""
+msgstr "Etkinliğin adı hâlihazırda “%1”"
+
+#: tools/activities/activitiessetnametool.cpp:27
+#, kde-format
+msgid "Unable to rename activity: %1"
+msgstr "Etkinlik yeniden adlandırılamadı: %1"
+
+#: tools/activities/activitiessetnametool.cpp:30
+#, kde-format
+msgid "Activity \"%1\" renamed to \"%2\""
+msgstr "“%1” etkinliğinin adı “%2” olarak değiştirildi"
+
+#: tools/activities/activitiessetnametool.cpp:42
+#, kde-format
+msgid "Set Activity Name"
+msgstr "Etkinlik Adını Ayarla"
+
+#: tools/activities/activitiesswitchtool.cpp:25
+#, kde-format
+msgid "Unable to switch activity: %1"
+msgstr "Etkinlik değiştirilemedi: %1"
+
+#: tools/activities/activitiesswitchtool.cpp:29
+#, kde-format
+msgid "Activity \"%1\" could not be made the current one"
+msgstr "“%1” etkinliği geçerli etkinlik yapılamadı"
+
+#: tools/activities/activitiesswitchtool.cpp:32
+#, kde-format
+msgid "Switched to activity \"%1\""
+msgstr " “%1” etkinliğine geçildi"
+
+#: tools/activities/activitiesswitchtool.cpp:44
+#, kde-format
+msgid "Switch Activity"
+msgstr "Etkinlik Değiştir"
+
+#: tools/colorscheme/colorschemegetthemestool.cpp:23
+#, kde-format
+msgid "List Color Schemes"
+msgstr "Renk Şemalarını Listele"
+
+#: tools/colorscheme/colorschemegetthemestool.cpp:34
+#, kde-format
+msgid "Unable to find the \"plasma-apply-colorscheme\" program"
+msgstr "“plasma-apply-colorscheme” programı bulunamadı"
+
+#: tools/colorscheme/colorschemegetthemestool.cpp:47
+#, kde-format
+msgid "Unable to start \"plasma-apply-colorscheme\": %1"
+msgstr "“plasma-apply-colorscheme” başlatılamadı: %1"
+
+#: tools/colorscheme/colorschemegetthemestool.cpp:53
+#, kde-format
+msgid "Unable to list color schemes: %1"
+msgstr "Renk şemaları listelenemedi: %1"
+
+#: tools/colorscheme/colorschemesetthemetool.cpp:21
+#, kde-format
+msgid "Set Color Scheme"
+msgstr "Renk Şemasını Ayarla"
+
+#: tools/colorscheme/colorschemesetthemetool.cpp:38
+#: tools/cursortheme/cursorthemesetthemetool.cpp:38
+#: tools/desktoptheme/desktopthemesetthemetool.cpp:38
+#, kde-format
+msgid "Argument name must be a non-empty string"
+msgstr "name argümanı, boş olmayan bir dizge olmalıdır"
+
+#: tools/cursortheme/cursorthemegetthemestool.cpp:23
+#, kde-format
+msgid "List Cursor Themes"
+msgstr "İmleç Temalarını Listele"
+
+#: tools/cursortheme/cursorthemegetthemestool.cpp:34
+#, kde-format
+msgid "Unable to find the \"plasma-apply-cursortheme\" program"
+msgstr "“plasma-apply-cursortheme” programı bulunamadı"
+
+#: tools/cursortheme/cursorthemegetthemestool.cpp:47
+#, kde-format
+msgid "Unable to start \"plasma-apply-cursortheme\": %1"
+msgstr "“plasma-apply-cursortheme” başlatılamadı: %1"
+
+#: tools/cursortheme/cursorthemegetthemestool.cpp:53
+#, kde-format
+msgid "Unable to list cursor themes: %1"
+msgstr "İmleç temaları listelenemedi: %1"
+
+#: tools/cursortheme/cursorthemesetthemetool.cpp:21
+#, kde-format
+msgid "Set Cursor Theme"
+msgstr "İmleç Temasını Ayarla"
+
+#: tools/desktoptheme/desktopthemegetthemestool.cpp:23
+#, kde-format
+msgid "List Desktop Themes"
+msgstr "Masaüstü Temalarını Listele"
+
+#: tools/desktoptheme/desktopthemegetthemestool.cpp:34
+#, kde-format
+msgid "Unable to find the \"plasma-apply-desktoptheme\" program"
+msgstr "“plasma-apply-desktoptheme” programı bulunamadı"
+
+#: tools/desktoptheme/desktopthemegetthemestool.cpp:47
+#, kde-format
+msgid "Unable to start \"plasma-apply-desktoptheme\": %1"
+msgstr "“plasma-apply-desktoptheme” başlatılamadı: %1"
+
+#: tools/desktoptheme/desktopthemegetthemestool.cpp:53
+#, kde-format
+msgid "Unable to list desktop themes: %1"
+msgstr "Masaüstü temaları listelenemedi: %1"
+
+#: tools/desktoptheme/desktopthemesetthemetool.cpp:21
+#, kde-format
+msgid "Set Desktop Theme"
+msgstr "Masaüstü Temasını Ayarla"
+
+#: tools/klipper/klipperclearhistorytool.cpp:23
+#, kde-format
+msgid "Clear Clipboard History"
+msgstr "Pano Geçmişini Temizle"
+
+#: tools/klipper/klipperclearhistorytool.cpp:38
+#, kde-format
+msgid "Unable to call Klipper clearClipboardHistory: %1"
+msgstr "Klipper clearClipboardHistory çağrılamadı: %1"
+
+#: tools/klipper/klipperclearhistorytool.cpp:41
+#, kde-format
+msgid "Clipboard history cleared"
+msgstr "Pano geçmişi temizlendi"
+
+#: tools/klipper/klippergetcontentstool.cpp:23
+#, kde-format
+msgid "Get Clipboard Contents"
+msgstr "Pano İçeriğini Al"
+
+#: tools/klipper/klippergetcontentstool.cpp:38
+#, kde-format
+msgid "Unable to call Klipper getClipboardContents: %1"
+msgstr "Klipper getClipboardContents çağrılamadı: %1"
+
+#: tools/klipper/klippergethistorytool.cpp:25
+#, kde-format
+msgid "Get Clipboard History"
+msgstr "Pano Geçmişini Al"
+
+#: tools/klipper/klippergethistorytool.cpp:40
+#, kde-format
+msgid "Unable to call Klipper getClipboardHistoryMenu: %1"
+msgstr "Klipper getClipboardHistoryMenu çağrılamadı: %1"
+
+#: tools/klipper/klippersetcontentstool.cpp:24
+#, kde-format
+msgid "Set Clipboard Contents"
+msgstr "Pano İçeriğini Ayarla"
+
+#: tools/klipper/klippersetcontentstool.cpp:38
+#, kde-format
+msgid "Argument text must be a string"
+msgstr "text argümanı, bir dizge olmalıdır"
+
+#: tools/klipper/klippersetcontentstool.cpp:47
+#, kde-format
+msgid "Unable to call Klipper setClipboardContents: %1"
+msgstr "Klipper setClipboardContents çağrılamadı: %1"
+
+#: tools/klipper/klippersetcontentstool.cpp:50
+#, kde-format
+msgid "Clipboard contents set"
+msgstr "Pano içeriği ayarlandı"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:24
+#, kde-format
+msgid "Is KWin Effect Loaded"
+msgstr "KWin Efekti Yüklü mü"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:40
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:40
+#: tools/kwineffects/kwineffectsloadtool.cpp:40
+#: tools/kwineffects/kwineffectstoggletool.cpp:40
+#: tools/kwineffects/kwineffectsunloadtool.cpp:40
+#, kde-format
+msgid "Argument effect must be a non-empty string of at most %1 characters"
+msgstr ""
+"effect argümanı, en çok %1 karakterlik, boş olmayan bir dizge olmalıdır"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:50
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:50
+#, kde-format
+msgid "Unable to query KWin effect \"%1\": %2"
+msgstr "“%1” KWin efekti sorgulanamadı: %2"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" is loaded"
+msgstr "“%1” KWin efekti yüklü"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" is not loaded"
+msgstr "“%1” KWin efekti yüklü değil"
+
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:24
+#, kde-format
+msgid "Is KWin Effect Supported"
+msgstr "KWin Efekti Destekleniyor mu"
+
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" is supported"
+msgstr "“%1” KWin efekti destekleniyor"
+
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" is not supported"
+msgstr "“%1” KWin efekti desteklenmiyor"
+
+#: tools/kwineffects/kwineffectslisttool.cpp:24
+#, kde-format
+msgid "List KWin Effects"
+msgstr "KWin Efektlerini Listele"
+
+#: tools/kwineffects/kwineffectslisttool.cpp:39
+#, kde-format
+msgid "Unable to list KWin effects: %1"
+msgstr "KWin efektleri listelenemedi: %1"
+
+#: tools/kwineffects/kwineffectsloadtool.cpp:24
+#, kde-format
+msgid "Load KWin Effect"
+msgstr "KWin Efektini Yükle"
+
+#: tools/kwineffects/kwineffectsloadtool.cpp:50
+#, kde-format
+msgid "Unable to load KWin effect \"%1\": %2"
+msgstr "“%1” KWin efekti yüklenemedi: %2"
+
+#: tools/kwineffects/kwineffectsloadtool.cpp:54
+#, kde-format
+msgid ""
+"KWin effect \"%1\" could not be loaded (unknown, unsupported or already "
+"loaded)"
+msgstr ""
+"“%1” KWin efekti yüklenemedi (bilinmiyor, desteklenmiyor veya zaten yüklü)"
+
+#: tools/kwineffects/kwineffectsloadtool.cpp:57
+#, kde-format
+msgid "KWin effect \"%1\" loaded"
+msgstr "“%1” KWin efekti yüklendi"
+
+#: tools/kwineffects/kwineffectstoggletool.cpp:24
+#, kde-format
+msgid "Toggle KWin Effect"
+msgstr "KWin Efektini Aç/Kapat"
+
+#: tools/kwineffects/kwineffectstoggletool.cpp:50
+#, kde-format
+msgid "Unable to toggle KWin effect \"%1\": %2"
+msgstr "“%1” KWin efekti açılıp kapatılamadı: %2"
+
+#: tools/kwineffects/kwineffectstoggletool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" toggled"
+msgstr "“%1” KWin efektinin durumu değiştirildi"
+
+#: tools/kwineffects/kwineffectsunloadtool.cpp:24
+#, kde-format
+msgid "Unload KWin Effect"
+msgstr "KWin Efektini Bellekten Kaldır"
+
+#: tools/kwineffects/kwineffectsunloadtool.cpp:50
+#, kde-format
+msgid "Unable to unload KWin effect \"%1\": %2"
+msgstr "“%1” KWin efekti bellekten kaldırılamadı: %2"
+
+#: tools/kwineffects/kwineffectsunloadtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" unloaded"
+msgstr "“%1” KWin efekti bellekten kaldırıldı"
+
+#: tools/notifications/notificationsgetinhibitedtool.cpp:24
+#, kde-format
+msgid "Notifications Get Do Not Disturb"
+msgstr "Bildirimler: Rahatsız Etmeyin Durumunu Al"
+
+#: tools/notifications/notificationsgetinhibitedtool.cpp:39
+#, kde-format
+msgid "Unable to query notifications Inhibited: %1"
+msgstr "Bildirimlerin Inhibited özelliği sorgulanamadı: %1"
+
+#: tools/notifications/notificationsgetinhibitedtool.cpp:42
+#, kde-format
+msgid "Do not disturb is enabled"
+msgstr "Rahatsız Etmeyin kipi etkin"
+
+#: tools/notifications/notificationsgetinhibitedtool.cpp:42
+#, kde-format
+msgid "Do not disturb is disabled"
+msgstr "Rahatsız Etmeyin kipi devre dışı"
+
+#: tools/notifications/notificationsinhibittool.cpp:28
+#, kde-format
+msgid "Notifications Enable Do Not Disturb"
+msgstr "Bildirimler: Rahatsız Etmeyin Kipini Etkinleştir"
+
+#: tools/notifications/notificationsinhibittool.cpp:47
+#, kde-format
+msgid "Argument reason must be a string of at most %1 characters"
+msgstr "reason argümanı, en çok %1 karakterlik bir dizge olmalıdır"
+
+#: tools/notifications/notificationsinhibittool.cpp:57
+#, kde-format
+msgid "Unable to call notifications Inhibit: %1"
+msgstr "Bildirimlerin Inhibit yöntemi çağrılamadı: %1"
+
+#: tools/notifications/notificationsinhibittool.cpp:60
+#, kde-format
+msgid "Do not disturb enabled, cookie: %1"
+msgstr "Rahatsız Etmeyin kipi etkinleştirildi, çerez: %1"
+
+#: tools/notifications/notificationsuninhibittool.cpp:24
+#, kde-format
+msgid "Notifications Release Do Not Disturb"
+msgstr "Bildirimler: Rahatsız Etmeyin Kipini Bırak"
+
+#: tools/notifications/notificationsuninhibittool.cpp:40
+#, kde-format
+msgid ""
+"Argument cookie must be a positive integer returned by notifications_inhibit"
+msgstr ""
+"cookie argümanı, notifications_inhibit tarafından döndürülen pozitif bir tam "
+"sayı olmalıdır"
+
+#: tools/notifications/notificationsuninhibittool.cpp:48
+#, kde-format
+msgid "Unable to call notifications UnInhibit: %1"
+msgstr "Bildirimlerin UnInhibit yöntemi çağrılamadı: %1"
+
+#: tools/notifications/notificationsuninhibittool.cpp:51
+#, kde-format
+msgid "Do not disturb inhibition released"
+msgstr "Rahatsız Etmeyin engellemesi bırakıldı"
+
+#: tools/plasma/plasmashellgeteditmodetool.cpp:24
+#, kde-format
+msgid "Plasma Get Edit Mode"
+msgstr "Plasma: Düzenleme Kipi Durumunu Al"
+
+#: tools/plasma/plasmashellgeteditmodetool.cpp:39
+#, kde-format
+msgid "Unable to query Plasma edit mode: %1"
+msgstr "Plasma düzenleme kipi sorgulanamadı: %1"
+
+#: tools/plasma/plasmashellgeteditmodetool.cpp:42
+#, kde-format
+msgid "Edit mode is enabled"
+msgstr "Düzenleme kipi etkin"
+
+#: tools/plasma/plasmashellgeteditmodetool.cpp:42
+#, kde-format
+msgid "Edit mode is disabled"
+msgstr "Düzenleme kipi devre dışı"
+
+#: tools/plasma/plasmashellimmutabletool.cpp:23
+#, kde-format
+msgid "Plasma Get Immutable"
+msgstr "Plasma: Değiştirilemezlik Durumunu Al"
+
+#: tools/plasma/plasmashellimmutabletool.cpp:38
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:88
+#, kde-format
+msgid "Unable to query Plasma immutable: %1"
+msgstr "Plasma’nın değiştirilemezlik durumu sorgulanamadı: %1"
+
+#: tools/plasma/plasmashellimmutabletool.cpp:41
+#, kde-format
+msgid "Plasma is immutable"
+msgstr "Plasma değiştirilemez durumda"
+
+#: tools/plasma/plasmashellimmutabletool.cpp:41
+#, kde-format
+msgid "Plasma is not immutable"
+msgstr "Plasma değiştirilebilir durumda"
+
+#: tools/plasma/plasmashelltoggleactivitymanagertool.cpp:23
+#, kde-format
+msgid "Plasma Toggle Activity Manager"
+msgstr "Plasma: Etkinlik Yöneticisini Aç/Kapat"
+
+#: tools/plasma/plasmashelltoggleactivitymanagertool.cpp:38
+#, kde-format
+msgid "Unable to toggle the Plasma activity manager: %1"
+msgstr "Plasma etkinlik yöneticisi açılıp kapatılamadı: %1"
+
+#: tools/plasma/plasmashelltoggleactivitymanagertool.cpp:41
+#, kde-format
+msgid "Plasma activity manager toggled"
+msgstr "Plasma etkinlik yöneticisinin durumu değiştirildi"
+
+#: tools/plasma/plasmashelltoggledashboardtool.cpp:23
+#, kde-format
+msgid "Plasma Toggle Dashboard"
+msgstr "Plasma: Denetim Panelini Aç/Kapat"
+
+#: tools/plasma/plasmashelltoggledashboardtool.cpp:38
+#, kde-format
+msgid "Unable to toggle the Plasma dashboard: %1"
+msgstr "Plasma denetim paneli açılıp kapatılamadı: %1"
+
+#: tools/plasma/plasmashelltoggledashboardtool.cpp:41
+#, kde-format
+msgid "Plasma dashboard toggled"
+msgstr "Plasma denetim panelinin durumu değiştirildi"
+
+#: tools/plasma/plasmashelltogglewidgetexplorertool.cpp:23
+#, kde-format
+msgid "Plasma Toggle Widget Explorer"
+msgstr "Plasma: Araç Takımı Gezginini Aç/Kapat"
+
+#: tools/plasma/plasmashelltogglewidgetexplorertool.cpp:38
+#, kde-format
+msgid "Unable to toggle the Plasma widget explorer: %1"
+msgstr "Plasma araç takımı gezgini açılıp kapatılamadı: %1"
+
+#: tools/plasma/plasmashelltogglewidgetexplorertool.cpp:41
+#, kde-format
+msgid "Plasma widget explorer toggled"
+msgstr "Plasma araç takımı gezgininin durumu değiştirildi"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:46
+#, kde-format
+msgid "Add Plasma Desktop Widget"
+msgstr "Plasma Masaüstü Araç Takımı Ekle"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:68
+#, kde-format
+msgid "Argument plugin must be a non-empty string"
+msgstr "plugin argümanı, boş olmayan bir dizge olmalıdır"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:72
+#, kde-format
+msgid "Plasma widget %1 is not installed"
+msgstr "%1 Plasma araç takımı kurulu değil"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:78
+#: tools/wallpaper/wallpapergettool.cpp:43
+#: tools/wallpaper/wallpapersettool.cpp:58
+#, kde-format
+msgid "Argument screen must be an integer between 0 and %1"
+msgstr "screen argümanı, 0 ile %1 arasında bir tam sayı olmalıdır"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:92
+#, kde-format
+msgid "Plasma is immutable (widgets are locked): unable to add widget %1"
+msgstr ""
+"Plasma değiştirilemez durumda (araç takımları kilitli): %1 araç takımı "
+"eklenemedi"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:101
+#, kde-format
+msgid "Unable to add Plasma widget %1: %2"
+msgstr "%1 Plasma araç takımı eklenemedi: %2"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:104
+#, kde-format
+msgid "Plasma widget %1 added to the desktop of screen %2"
+msgstr "%1 Plasma araç takımı, %2 numaralı ekranın masaüstüne eklendi"
+
+#: tools/plasmawidget/plasmawidgetlistavailabletool.cpp:21
+#, kde-format
+msgid "List Available Plasma Widgets"
+msgstr "Kullanılabilir Plasma Araç Takımlarını Listele"
+
+#: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:24
+#, kde-format
+msgid "Get Battery Remaining Time"
+msgstr "Kalan Pil Süresini Al"
+
+#: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:39
+#, kde-format
+msgid "Unable to call power management smoothedBatteryRemainingTime: %1"
+msgstr "Güç yönetimi smoothedBatteryRemainingTime çağrılamadı: %1"
+
+#: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:45
+#, kde-format
+msgid ""
+"No battery remaining time estimate (running on AC power, battery charging or "
+"no battery)"
+msgstr ""
+"Kalan pil süresi kestirilemiyor (şebeke gücüyle çalışıyor, pil şarj oluyor "
+"veya pil yok)"
+
+#: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:48
+#, kde-format
+msgid "Battery remaining time: %1 (%2 seconds)"
+msgstr "Kalan pil süresi: %1 (%2 saniye)"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:22
+#, kde-format
+msgid "Get Battery Charge Thresholds"
+msgstr "Pil Şarj Eşiklerini Al"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:40
+#, kde-format
+msgid "Unable to query battery charge thresholds: %1"
+msgstr "Pil şarj eşikleri sorgulanamadı: %1"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:46
+#, kde-format
+msgid "Charge start threshold: %1%"
+msgstr "Şarja başlama eşiği: %​%1"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:47
+#, kde-format
+msgid "Charge stop threshold: %1%"
+msgstr "Şarjı durdurma eşiği: %​%1"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:48
+#, kde-format
+msgid "Battery conservation mode: enabled"
+msgstr "Pil koruma kipi: Etkin"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:48
+#, kde-format
+msgid "Battery conservation mode: disabled"
+msgstr "Pil koruma kipi: Devre dışı"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:21
+#, kde-format
+msgid "Get Screen Brightness"
+msgstr "Ekran Parlaklığını Al"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:32
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:103
+#, kde-format
+msgid "Unable to query screen brightness: %1"
+msgstr "Ekran parlaklığı sorgulanamadı: %1"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:36
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:39
+#, kde-format
+msgid "No display supports brightness control"
+msgstr "Hiçbir ekran, parlaklık denetimini desteklemiyor"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:42
+#, kde-format
+msgid "%1: %2 (built-in), brightness %3%"
+msgstr "%1: %2 (yerleşik), parlaklık %​%3"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:43
+#, kde-format
+msgid "%1: %2 (external), brightness %3%"
+msgstr "%1: %2 (dış), parlaklık %​%3"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:22
+#, kde-format
+msgid "Get Lid State"
+msgstr "Kapak Durumunu Al"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:38
+#, kde-format
+msgid "Unable to query lid state: %1"
+msgstr "Kapak durumu sorgulanamadı: %1"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:43
+#, kde-format
+msgid "No lid present"
+msgstr "Kapak yok"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:46
+#, kde-format
+msgid "Lid is closed"
+msgstr "Kapak kapalı"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:46
+#, kde-format
+msgid "Lid is open"
+msgstr "Kapak açık"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:34
+#, kde-format
+msgid "Display \"%1\" not found or does not support brightness control"
+msgstr "“%1” ekranı bulunamadı veya parlaklık denetimini desteklemiyor"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:54
+#, kde-format
+msgid "Unable to set screen brightness: %1"
+msgstr "Ekran parlaklığı ayarlanamadı: %1"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:58
+#, kde-format
+msgid "Brightness of %1 set to %2%"
+msgstr "%1 parlaklığı %​%2 olarak ayarlandı"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:70
+#, kde-format
+msgid "Set Screen Brightness"
+msgstr "Ekran Parlaklığını Ayarla"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:90
+#, kde-format
+msgid "Argument brightness must be an integer between 0 and 100"
+msgstr "brightness argümanı, 0 ile 100 arasında bir tam sayı olmalıdır"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:95
+#, kde-format
+msgid "Argument display must be a string"
+msgstr "display argümanı, bir dizge olmalıdır"
+
+#: tools/screensaver/locktool.cpp:22
+#, kde-format
+msgid "Lock Screen"
+msgstr "Ekranı Kilitle"
+
+#: tools/screensaver/locktool.cpp:36
+#, kde-format
+msgid "Unable to lock the screen: %1"
+msgstr "Ekran kilitlenemedi: %1"
+
+#: tools/screensaver/locktool.cpp:39
+#, kde-format
+msgid "Screen locked"
+msgstr "Ekran kilitlendi"
+
+#: tools/screensaver/screensavergetactivetool.cpp:23
+#, kde-format
+msgid "Screen Saver Get Active"
+msgstr "Ekran Koruyucusu: Etkinlik Durumunu Al"
+
+#: tools/screensaver/screensavergetactivetool.cpp:38
+#, kde-format
+msgid "Unable to query Screen Saver GetActive: %1"
+msgstr "Ekran koruyucusu GetActive sorgulanamadı: %1"
+
+#: tools/screensaver/screensavergetactivetool.cpp:41
+#, kde-format
+msgid "Screen saver is active"
+msgstr "Ekran koruyucusu etkin"
+
+#: tools/screensaver/screensavergetactivetool.cpp:41
+#, kde-format
+msgid "Screen saver is inactive"
+msgstr "Ekran koruyucusu etkin değil"
+
+#: tools/screensaver/screensaversetactivetool.cpp:24
+#, kde-format
+msgid "Screen Saver Set Active"
+msgstr "Ekran Koruyucusu: Etkinlik Durumunu Ayarla"
+
+#: tools/screensaver/screensaversetactivetool.cpp:41
+#, kde-format
+msgid "Argument active must be a boolean"
+msgstr "active argümanı, bir Boole olmalıdır"
+
+#: tools/screensaver/screensaversetactivetool.cpp:50
+#, kde-format
+msgid "Unable to call Screen Saver SetActive: %1"
+msgstr "Ekran koruyucusu SetActive çağrılamadı: %1"
+
+#: tools/screensaver/screensaversetactivetool.cpp:53
+#, kde-format
+msgid "Screen saver activated"
+msgstr "Ekran koruyucusu etkinleştirildi"
+
+#: tools/screensaver/screensaversetactivetool.cpp:53
+#, kde-format
+msgid "Screen saver state was not changed"
+msgstr "Ekran koruyucusunun durumu değiştirilmedi"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:25
+#, kde-format
+msgid ""
+"Unable to create a virtual desktop: the maximum of %1 virtual desktops is "
+"reached"
+msgstr ""
+"Sanal masaüstü oluşturulamadı: En çok %1 olan sanal masaüstü sayısına "
+"ulaşıldı"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:31
+#, kde-format
+msgid "Invalid position %1: it must be between 1 and %2"
+msgstr "Geçersiz konum %1: 1 ile %2 arasında olmalıdır"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:34
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:53
+#, kde-format
+msgid "Desktop %1"
+msgstr "Masaüstü %1"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:40
+#, kde-format
+msgid "Unable to create virtual desktop: %1"
+msgstr "Sanal masaüstü oluşturulamadı: %1"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:43
+#, kde-format
+msgid "Virtual desktop \"%1\" created at position %2"
+msgstr "“%1” sanal masaüstü, %2. konumda oluşturuldu"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:55
+#, kde-format
+msgid "Create Virtual Desktop"
+msgstr "Sanal Masaüstü Oluştur"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:80
+#, kde-format
+msgid "Argument name must be a string of at most %1 characters"
+msgstr "name argümanı, en çok %1 karakterlik bir dizge olmalıdır"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:89
+#, kde-format
+msgid "Argument position must be an integer between 1 and %1"
+msgstr "position argümanı, 1 ile %1 arasında bir tam sayı olmalıdır"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:101
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:83
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:108
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:97
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:84
+#: tools/virtualdesktop/virtualdesktopcounttool.cpp:38
+#: tools/windowmanager/windowgetinfotool.cpp:64
+#, kde-format
+msgid "Unable to query KWin virtual desktops: %1"
+msgstr "KWin sanal masaüstleri sorgulanamadı: %1"
+
+#: tools/virtualdesktop/nextvirtualdesktoptool.cpp:23
+#, kde-format
+msgid "Next Virtual Desktop"
+msgstr "Sonraki Sanal Masaüstü"
+
+#: tools/virtualdesktop/nextvirtualdesktoptool.cpp:38
+#, kde-format
+msgid "Unable to switch to the next virtual desktop: %1"
+msgstr "Sonraki sanal masaüstüne geçilemedi: %1"
+
+#: tools/virtualdesktop/nextvirtualdesktoptool.cpp:41
+#, kde-format
+msgid "Switched to the next virtual desktop"
+msgstr "Sonraki sanal masaüstüne geçildi"
+
+#: tools/virtualdesktop/previousvirtualdesktoptool.cpp:23
+#, kde-format
+msgid "Previous Virtual Desktop"
+msgstr "Önceki Sanal Masaüstü"
+
+#: tools/virtualdesktop/previousvirtualdesktoptool.cpp:38
+#, kde-format
+msgid "Unable to switch to the previous virtual desktop: %1"
+msgstr "Önceki sanal masaüstüne geçilemedi: %1"
+
+#: tools/virtualdesktop/previousvirtualdesktoptool.cpp:41
+#, kde-format
+msgid "Switched to the previous virtual desktop"
+msgstr "Önceki sanal masaüstüne geçildi"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:22
+#, kde-format
+msgid "Unable to remove the only virtual desktop"
+msgstr "Tek sanal masaüstü kaldırılamaz"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:28
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:27
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:24
+#, kde-format
+msgid "Invalid desktop %2: there is only %1 virtual desktop"
+msgid_plural "Invalid desktop %2: there are only %1 virtual desktops"
+msgstr[0] "Geçersiz masaüstü %2: Yalnızca %1 sanal masaüstü var"
+msgstr[1] "Geçersiz masaüstü %2: Yalnızca %1 sanal masaüstü var"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:40
+#, kde-format
+msgid "Unable to remove virtual desktop: %1"
+msgstr "Sanal masaüstü kaldırılamadı: %1"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:43
+#, kde-format
+msgid "Virtual desktop %1 (\"%2\") removed"
+msgstr "%1. sanal masaüstü (“%2”) kaldırıldı"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:55
+#, kde-format
+msgid "Remove Virtual Desktop"
+msgstr "Sanal Masaüstünü Kaldır"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:72
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:79
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:73
+#, kde-format
+msgid "Argument desktop must be an integer between 1 and %1"
+msgstr "desktop argümanı, 1 ile %1 arasında bir tam sayı olmalıdır"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:46
+#, kde-format
+msgid "There is already %1 virtual desktop"
+msgid_plural "There are already %1 virtual desktops"
+msgstr[0] "Hâlihazırda %1 sanal masaüstü var"
+msgstr[1] "Hâlihazırda %1 sanal masaüstü var"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:66
+#, kde-format
+msgid "Number of virtual desktops set to %1"
+msgid_plural "Number of virtual desktops set to %1"
+msgstr[0] "Sanal masaüstü sayısı %1 olarak ayarlandı"
+msgstr[1] "Sanal masaüstü sayısı %1 olarak ayarlandı"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:68
+#, kde-format
+msgid "Unable to change the number of virtual desktops: %1"
+msgstr "Sanal masaüstü sayısı değiştirilemedi: %1"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:81
+#, kde-format
+msgid "Set Virtual Desktop Count"
+msgstr "Sanal Masaüstü Sayısını Ayarla"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:97
+#, kde-format
+msgid "Argument count must be an integer between 1 and %1"
+msgstr "count argümanı, 1 ile %1 arasında bir tam sayı olmalıdır"
+
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:35
+#, kde-format
+msgid "Virtual desktop %1 is already named \"%2\""
+msgstr "%1. sanal masaüstünün adı hâlihazırda “%2”"
+
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:43
+#, kde-format
+msgid "Unable to rename virtual desktop: %1"
+msgstr "Sanal masaüstü yeniden adlandırılamadı: %1"
+
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:46
+#, kde-format
+msgid "Virtual desktop %1 renamed to \"%2\""
+msgstr "%1. sanal masaüstünün adı “%2” olarak değiştirildi"
+
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:58
+#, kde-format
+msgid "Set Virtual Desktop Name"
+msgstr "Sanal Masaüstü Adını Ayarla"
+
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:33
+#, kde-format
+msgid "Virtual desktop %1 (%2) is already the current one"
+msgstr "%1. sanal masaüstü (%2) hâlihazırda geçerli masaüstü"
+
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:41
+#, kde-format
+msgid "Unable to switch virtual desktop: %1"
+msgstr "Sanal masaüstü değiştirilemedi: %1"
+
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:44
+#, kde-format
+msgid "Switched to virtual desktop %1 (%2)"
+msgstr "%1. sanal masaüstüne geçildi (%2)"
+
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:56
+#, kde-format
+msgid "Switch Virtual Desktop"
+msgstr "Sanal Masaüstü Değiştir"
+
+#: tools/virtualdesktop/virtualdesktopcounttool.cpp:23
+#, kde-format
+msgid "Virtual Desktop Count"
+msgstr "Sanal Masaüstü Sayısı"
+
+#: tools/wallpaper/wallpapergettool.cpp:27
+#, kde-format
+msgid "Get Wallpaper"
+msgstr "Duvar Kâğıdını Al"
+
+#: tools/wallpaper/wallpapergettool.cpp:52
+#, kde-format
+msgid "Unable to call Plasma wallpaper: %1"
+msgstr "Plasma duvar kâğıdı çağrılamadı: %1"
+
+#: tools/wallpaper/wallpapergettool.cpp:57
+#, kde-format
+msgid "No wallpaper found for screen %1"
+msgstr "%1 numaralı ekran için duvar kâğıdı bulunamadı"
+
+#: tools/wallpaper/wallpaperlisttool.cpp:70
+#, kde-format
+msgid "List Wallpapers"
+msgstr "Duvar Kâğıtlarını Listele"
+
+#: tools/wallpaper/wallpapersettool.cpp:26
+#, kde-format
+msgid "Set Wallpaper"
+msgstr "Duvar Kâğıdını Ayarla"
+
+#: tools/wallpaper/wallpapersettool.cpp:47
+#, kde-format
+msgid "Argument image must be a non-empty string"
+msgstr "image argümanı, boş olmayan bir dizge olmalıdır"
+
+#: tools/wallpaper/wallpapersettool.cpp:52
+#, kde-format
+msgid "Argument image must be an absolute path or a URL"
+msgstr "image argümanı, mutlak bir yol veya bir URL olmalıdır"
+
+#: tools/wallpaper/wallpapersettool.cpp:69
+#, kde-format
+msgid "Unable to call Plasma setWallpaper: %1"
+msgstr "Plasma setWallpaper çağrılamadı: %1"
+
+#: tools/wallpaper/wallpapersettool.cpp:72
+#, kde-format
+msgid "Wallpaper of screen %1 set to %2"
+msgstr "%1 numaralı ekranın duvar kâğıdı %2 olarak ayarlandı"
+
+#: tools/windowmanager/showdesktoptool.cpp:24
+#, kde-format
+msgid "Show Desktop"
+msgstr "Masaüstünü Göster"
+
+#: tools/windowmanager/showdesktoptool.cpp:40
+#, kde-format
+msgid "Argument show must be a boolean"
+msgstr "show argümanı, bir Boole olmalıdır"
+
+#: tools/windowmanager/showdesktoptool.cpp:50
+#, kde-format
+msgid "Unable to call KWin showDesktop: %1"
+msgstr "KWin showDesktop çağrılamadı: %1"
+
+#: tools/windowmanager/showdesktoptool.cpp:53
+#, kde-format
+msgid "Desktop shown"
+msgstr "Masaüstü gösterildi"
+
+#: tools/windowmanager/showdesktoptool.cpp:53
+#, kde-format
+msgid "Windows restored"
+msgstr "Pencereler geri yüklendi"
+
+#: tools/windowmanager/windowactivatetool.cpp:23
+#, kde-format
+msgid "Activate Window"
+msgstr "Pencereyi Etkinleştir"
+
+#: tools/windowmanager/windowactivatetool.cpp:38
+#: tools/windowmanager/windowclosetool.cpp:42
+#: tools/windowmanager/windowgetinfotool.cpp:42
+#, kde-format
+msgid "Argument window must be a window id"
+msgstr "window argümanı, bir pencere kimliği olmalıdır"
+
+#: tools/windowmanager/windowactivatetool.cpp:46
+#: tools/windowmanager/windowclosetool.cpp:55
+#: tools/windowmanager/windowlisttool.cpp:37
+#, kde-format
+msgid "Unable to list windows: %1"
+msgstr "Pencereler listelenemedi: %1"
+
+#: tools/windowmanager/windowactivatetool.cpp:52
+#: tools/windowmanager/windowclosetool.cpp:61
+#: tools/windowmanager/windowgetinfotool.cpp:56
+#, kde-format
+msgid "No window found with id %1"
+msgstr "%1 kimlikli bir pencere bulunamadı"
+
+#: tools/windowmanager/windowactivatetool.cpp:59
+#, kde-format
+msgid "Unable to activate window \"%1\": %2"
+msgstr "“%1” penceresi etkinleştirilemedi: %2"
+
+#: tools/windowmanager/windowactivatetool.cpp:62
+#, kde-format
+msgid "Window \"%1\" activated"
+msgstr "“%1” penceresi etkinleştirildi"
+
+#: tools/windowmanager/windowclosetool.cpp:23
+#, kde-format
+msgid "Close Window"
+msgstr "Pencereyi Kapat"
+
+#: tools/windowmanager/windowclosetool.cpp:47
+#, kde-format
+msgid "Argument title must be a non-empty string"
+msgstr "title argümanı, boş olmayan bir dizge olmalıdır"
+
+#: tools/windowmanager/windowclosetool.cpp:66
+#, kde-format
+msgid "Title does not match: the window is now named \"%1\""
+msgstr "Başlık eşleşmiyor: Pencerenin adı artık “%1”"
+
+#: tools/windowmanager/windowclosetool.cpp:73
+#, kde-format
+msgid "Unable to close window \"%1\": %2"
+msgstr "“%1” penceresi kapatılamadı: %2"
+
+#: tools/windowmanager/windowclosetool.cpp:76
+#, kde-format
+msgid "Window \"%1\" asked to close"
+msgstr "“%1” penceresinden kapanması istendi"
+
+#: tools/windowmanager/windowgetinfotool.cpp:27
+#, kde-format
+msgid "Get Window Information"
+msgstr "Pencere Bilgisini Al"
+
+#: tools/windowmanager/windowgetinfotool.cpp:51
+#, kde-format
+msgid "Unable to get window information: %1"
+msgstr "Pencere bilgisi alınamadı: %1"
+
+#: tools/windowmanager/windowlisttool.cpp:23
+#, kde-format
+msgid "List Windows"
+msgstr "Pencereleri Listele"

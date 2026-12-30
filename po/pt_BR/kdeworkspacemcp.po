@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: workspace-mcp-server\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 01:03+0000\n"
-"PO-Revision-Date: 2026-12-27 07:11-0300\n"
+"POT-Creation-Date: 2026-12-30 01:16+0000\n"
+"PO-Revision-Date: 2026-12-29 05:56-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -27,28 +27,28 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "marcus.gama@kde.org"
 
-#: apps/main.cpp:35 apps/main.cpp:37
+#: apps/main.cpp:36 apps/main.cpp:38
 #, kde-format
 msgid "KDE Workspace MCP Server"
 msgstr "Servidor MCP do espaço de trabalho KDE"
 
-#: apps/main.cpp:39
+#: apps/main.cpp:40
 #, kde-format
 msgid "Copyright © 2026 Laurent Montel"
 msgstr "Copyright © 2026 Laurent Montel"
 
-#: apps/main.cpp:40
+#: apps/main.cpp:41
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Laurent Montel"
 
-#: apps/main.cpp:40
+#: apps/main.cpp:41
 #, kde-format
 msgid "Maintainer"
 msgstr "Mantenedor"
 
-#: apps/main.cpp:105
+#: apps/main.cpp:106
 #, kde-format
 msgid "KDE Workspace MCP Server is already running."
 msgstr "O servidor MCP do espaço de trabalho KDE já está em execução."
@@ -144,7 +144,7 @@ msgstr "Substituir uma instância existente."
 msgid "List of Tools:"
 msgstr "Lista de ferramentas:"
 
-#: kdeworkspacemcpprotocolmanager.cpp:90
+#: kdeworkspacemcpprotocolmanager.cpp:92
 #, kde-format
 msgid "Manage the KDE workspace"
 msgstr "Gerencia o espaço de trabalho KDE"
@@ -1284,82 +1284,75 @@ msgstr "Janelas restauradas"
 #: tools/windowmanager/windowactivatetool.cpp:23
 #, kde-format
 msgid "Activate Window"
-msgstr ""
+msgstr "Ativar a janela"
 
 #: tools/windowmanager/windowactivatetool.cpp:38
 #: tools/windowmanager/windowclosetool.cpp:42
 #: tools/windowmanager/windowgetinfotool.cpp:42
-#, fuzzy, kde-format
-#| msgid "Argument show must be a boolean"
+#, kde-format
 msgid "Argument window must be a window id"
-msgstr "O argumento “mostrar“ deve ser um booleano"
+msgstr "O argumento “janela“ deve ser um ID de janela"
 
 #: tools/windowmanager/windowactivatetool.cpp:46
 #: tools/windowmanager/windowclosetool.cpp:55
 #: tools/windowmanager/windowlisttool.cpp:37
-#, fuzzy, kde-format
-#| msgid "Unable to list KWin effects: %1"
+#, kde-format
 msgid "Unable to list windows: %1"
-msgstr "Não foi possível listar os efeitos do KWin: %1"
+msgstr "Não foi possível listar as janelas: %1"
 
 #: tools/windowmanager/windowactivatetool.cpp:52
 #: tools/windowmanager/windowclosetool.cpp:61
 #: tools/windowmanager/windowgetinfotool.cpp:56
 #, kde-format
 msgid "No window found with id %1"
-msgstr ""
+msgstr "Nenhuma janela encontrada com o ID %1"
 
 #: tools/windowmanager/windowactivatetool.cpp:59
-#, fuzzy, kde-format
-#| msgid "Unable to start \"%1\": %2"
+#, kde-format
 msgid "Unable to activate window \"%1\": %2"
-msgstr "Não foi possível iniciar \"%1\": %2"
+msgstr "Não foi possível ativar a janela \"%1\": %2"
 
 #: tools/windowmanager/windowactivatetool.cpp:62
 #, kde-format
 msgid "Window \"%1\" activated"
-msgstr ""
+msgstr "Janela \"%1\" ativada"
 
 #: tools/windowmanager/windowclosetool.cpp:23
 #, kde-format
 msgid "Close Window"
-msgstr ""
+msgstr "Fechar janela"
 
 #: tools/windowmanager/windowclosetool.cpp:47
-#, fuzzy, kde-format
-#| msgid "Argument image must be a non-empty string"
+#, kde-format
 msgid "Argument title must be a non-empty string"
-msgstr "O argumento “imagem“ deve ser uma string não vazia"
+msgstr "O argumento “título“ deve ser uma string não vazia"
 
 #: tools/windowmanager/windowclosetool.cpp:66
 #, kde-format
 msgid "Title does not match: the window is now named \"%1\""
-msgstr ""
+msgstr "O título não corresponde: a janela agora se chama \"%1\""
 
 #: tools/windowmanager/windowclosetool.cpp:73
-#, fuzzy, kde-format
-#| msgid "Unable to start \"%1\": %2"
+#, kde-format
 msgid "Unable to close window \"%1\": %2"
-msgstr "Não foi possível iniciar \"%1\": %2"
+msgstr "Não foi possível fechar a janela \"%1\": %2"
 
 #: tools/windowmanager/windowclosetool.cpp:76
 #, kde-format
 msgid "Window \"%1\" asked to close"
-msgstr ""
+msgstr "Janela \"%1\" solicitou o fechamento"
 
 #: tools/windowmanager/windowgetinfotool.cpp:27
 #, kde-format
 msgid "Get Window Information"
-msgstr ""
+msgstr "Obter informações da janela"
 
 #: tools/windowmanager/windowgetinfotool.cpp:51
-#, fuzzy, kde-format
-#| msgid "Unable to set activity description: %1"
+#, kde-format
 msgid "Unable to get window information: %1"
-msgstr "Não foi possível definir a descrição da atividade: %1"
+msgstr "Não foi possível obter informações da janela: %1"
 
 #: tools/windowmanager/windowlisttool.cpp:23
-#, fuzzy, kde-format
-#| msgid "List KWin Effects"
+#, kde-format
 msgid "List Windows"
-msgstr "Listar efeitos do KWin"
+msgstr "Listar janelas"
