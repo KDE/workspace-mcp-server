@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: workspace-mcp-server\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:16+0000\n"
-"PO-Revision-Date: 2026-12-27 17:20+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -1277,82 +1277,75 @@ msgstr "Logi atjaunoti"
 #: tools/windowmanager/windowactivatetool.cpp:23
 #, kde-format
 msgid "Activate Window"
-msgstr ""
+msgstr "Aktivizēt logu"
 
 #: tools/windowmanager/windowactivatetool.cpp:38
 #: tools/windowmanager/windowclosetool.cpp:42
 #: tools/windowmanager/windowgetinfotool.cpp:42
-#, fuzzy, kde-format
-#| msgid "Argument show must be a boolean"
+#, kde-format
 msgid "Argument window must be a window id"
-msgstr "Argumentam „show“ jābūt Būla vērtībai"
+msgstr "Argumentam „window“ jābūt loga identifikatoram"
 
 #: tools/windowmanager/windowactivatetool.cpp:46
 #: tools/windowmanager/windowclosetool.cpp:55
 #: tools/windowmanager/windowlisttool.cpp:37
-#, fuzzy, kde-format
-#| msgid "Unable to list KWin effects: %1"
+#, kde-format
 msgid "Unable to list windows: %1"
-msgstr "Neizdevās iegūt „KWin“ efektu sarakstu: %1"
+msgstr "Neizdevās iegūt logu sarakstu: %1"
 
 #: tools/windowmanager/windowactivatetool.cpp:52
 #: tools/windowmanager/windowclosetool.cpp:61
 #: tools/windowmanager/windowgetinfotool.cpp:56
 #, kde-format
 msgid "No window found with id %1"
-msgstr ""
+msgstr "Nav atrasts logs ar identifikatoru %1"
 
 #: tools/windowmanager/windowactivatetool.cpp:59
-#, fuzzy, kde-format
-#| msgid "Unable to start \"%1\": %2"
+#, kde-format
 msgid "Unable to activate window \"%1\": %2"
-msgstr "Neizdevās palaist „%1“: %2"
+msgstr "Neizdevās aktivizēt logu „%1“: %2"
 
 #: tools/windowmanager/windowactivatetool.cpp:62
 #, kde-format
 msgid "Window \"%1\" activated"
-msgstr ""
+msgstr "Logs „%1“ ir aktivizēts"
 
 #: tools/windowmanager/windowclosetool.cpp:23
 #, kde-format
 msgid "Close Window"
-msgstr ""
+msgstr "Aizvērt logu"
 
 #: tools/windowmanager/windowclosetool.cpp:47
-#, fuzzy, kde-format
-#| msgid "Argument image must be a non-empty string"
+#, kde-format
 msgid "Argument title must be a non-empty string"
-msgstr "Argumentam „image“ jābūt netukšai virknei"
+msgstr "Argumentam „title“ jābūt netukšai virknei"
 
 #: tools/windowmanager/windowclosetool.cpp:66
 #, kde-format
 msgid "Title does not match: the window is now named \"%1\""
-msgstr ""
+msgstr "Virsraksts neatbilst: loga nosaukums tagad ir „%1“"
 
 #: tools/windowmanager/windowclosetool.cpp:73
-#, fuzzy, kde-format
-#| msgid "Unable to start \"%1\": %2"
+#, kde-format
 msgid "Unable to close window \"%1\": %2"
-msgstr "Neizdevās palaist „%1“: %2"
+msgstr "Neizdevās aizvērt logu „%1“: %2"
 
 #: tools/windowmanager/windowclosetool.cpp:76
 #, kde-format
 msgid "Window \"%1\" asked to close"
-msgstr ""
+msgstr "Logam „%1“ nosūtīts aizvēršanas pieprasījums"
 
 #: tools/windowmanager/windowgetinfotool.cpp:27
 #, kde-format
 msgid "Get Window Information"
-msgstr ""
+msgstr "Iegūt informāciju par logu"
 
 #: tools/windowmanager/windowgetinfotool.cpp:51
-#, fuzzy, kde-format
-#| msgid "Unable to set activity description: %1"
+#, kde-format
 msgid "Unable to get window information: %1"
-msgstr "Neizdevās iestatīt aktivitātes aprakstu: %1"
+msgstr "Neizdevās iegūt informāciju par logu: %1"
 
 #: tools/windowmanager/windowlisttool.cpp:23
-#, fuzzy, kde-format
-#| msgid "List KWin Effects"
+#, kde-format
 msgid "List Windows"
-msgstr "Parādīt „KWin“ efektu sarakstu"
+msgstr "Parādīt logu sarakstu"
