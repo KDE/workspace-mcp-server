@@ -18,3 +18,4 @@ Options:
   require-passing-tests-on: [ '@all' ]
   cppcheck-arguments: '--enable=warning,style,performance --inline-suppr --suppress=passedByValue --suppress=nullPointer'
   enable-lsan: True
+  enable-ubsan: true
