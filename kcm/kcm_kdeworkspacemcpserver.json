@@ -1,6 +1,7 @@
 {
     "KPlugin": {
         "Description": "Configuration of KDE Workspace MCP Server",
+        "Description[ar]": "إعداد خادم MCP لمساحة عمل كيدي",
         "Description[ca]": "Configuració del servidor MCP de l'espai de treball de KDE",
         "Description[cs]": "Nastavení serveru MCP pro pracovní prostředí KDE",
         "Description[es]": "Configuración del servidor MCP del espacio de trabajo de KDE",
@@ -11,8 +12,10 @@
         "Description[sl]": "Konfiguracija strežnika MCP za delovno okolje KDE",
         "Description[tr]": "KDE Çalışma Alanı MCP Sunucusu yapılandırması",
         "Description[uk]": "Налаштувати сервер MCP робочого простору KDE",
+        "Description[zh_CN]": "配置 KDE 工作区 MCP 服务器",
         "Icon": "preferences-desktop",
         "Name": "KDE Workspace MCP Server",
+        "Name[ar]": "خادم MCP لبيئة عمل كيدي",
         "Name[ca]": "Servidor MCP de l'espai de treball de KDE",
         "Name[cs]": "Server MCP pro pracovní prostředí KDE",
         "Name[es]": "Servidor MCP del espacio de trabajo de KDE",
@@ -22,9 +25,11 @@
         "Name[pt_BR]": "Servidor MCP do espaço de trabalho KDE",
         "Name[sl]": "KDE Workspace MCP Server",
         "Name[tr]": "KDE Çalışma Alanı MCP Sunucusu",
-        "Name[uk]": "Сервер MCP робочого простору KDE"
+        "Name[uk]": "Сервер MCP робочого простору KDE",
+        "Name[zh_CN]": "KDE 工作区 MCP 服务器"
     },
     "X-KDE-Keywords": "MCP,AI,LLM,Workspace",
+    "X-KDE-Keywords[ar]": "MCP,AI,LLM,مساحة العمل",
     "X-KDE-Keywords[ca]": "MCP,IA,LLM,Espai de treball",
     "X-KDE-Keywords[cs]": "MCP,AI,LLM,Workspace",
     "X-KDE-Keywords[es]": "MCP,AI,LLM,Espacio de trabajo",
@@ -35,6 +40,7 @@
     "X-KDE-Keywords[sl]": "MCP,umetna inteligenca,LLM,delovni prostor",
     "X-KDE-Keywords[tr]": "MCP,AI,LLM,Workspace,yapay zekâ,YZ,BDM,çalışma alanı",
     "X-KDE-Keywords[uk]": "MCP,AI,LLM,Workspace,ШІ,ВММ,Робочий простір",
+    "X-KDE-Keywords[zh_CN]": "MCP,AI,LLM,Workspace,rengongzhineng,dayuyanmoxing,damoxing,zhinengti,人工智能,大语言模型,大模型,智能体,工作区",
     "X-KDE-System-Settings-Parent-Category": "security-privacy",
     "X-KDE-Weight": 700
 }

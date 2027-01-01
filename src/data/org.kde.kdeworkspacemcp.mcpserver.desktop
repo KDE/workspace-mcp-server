@@ -4,6 +4,7 @@
 [Desktop Entry]
 Type=Service
 Name=KDE Workspace MCP
+Name[ar]=خادم MCP لمساحة عمل كيدي
 Name[ca]=MCP de l'espai de treball de KDE
 Name[cs]=MCP pro pracovní prostředí KDE
 Name[es]=MCP del espacio de trabajo de KDE
@@ -14,7 +15,9 @@ Name[pt_BR]=MCP do espaço de trabalho KDE
 Name[sl]=KDE Workspace MCP
 Name[tr]=KDE Çalışma Alanı MCP
 Name[uk]=MCP робочого простору KDE
+Name[zh_CN]=KDE 工作区 MCP
 Comment=Control the Plasma workspace (KWin, widgets, …)
+Comment[ar]=تحكم في مساحة عمل بلازما (كوين، الودجات، …)
 Comment[ca]=Control de l'espai de treball del Plasma (KWin, ginys…)
 Comment[cs]=Ovládání pracovního prostředí Plasma (KWin, ovládací prvky, …)
 Comment[es]=Controlar el espacio de trabajo Plasma (KWin, widgets…)
@@ -25,6 +28,7 @@ Comment[pt_BR]=Controle o espaço de trabalho Plasma (KWin, widgets, …)
 Comment[sl]=Upravlja delovni prostor Plasma (KWin, gradniki, …)
 Comment[tr]=Plasma çalışma alanını denetleyin (KWin, araç takımları, …)
 Comment[uk]=Керування робочим простором Плазми (KWin, віджети…)
+Comment[zh_CN]=控制 Plasma 工作区 (KWin、小部件等)
 Icon=plasma
 X-KDE-MCP-Transport=http
 X-KDE-MCP-Url=http://127.0.0.1:8765/mcp

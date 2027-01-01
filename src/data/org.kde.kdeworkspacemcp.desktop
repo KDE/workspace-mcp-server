@@ -3,6 +3,7 @@
 
 [Desktop Entry]
 Name=KDE Workspace MCP Server
+Name[ar]=خادم MCP لبيئة عمل كيدي
 Name[ca]=Servidor MCP de l'espai de treball de KDE
 Name[cs]=Server MCP pro pracovní prostředí KDE
 Name[es]=Servidor MCP del espacio de trabajo de KDE
@@ -13,6 +14,7 @@ Name[pt_BR]=Servidor MCP do espaço de trabalho KDE
 Name[sl]=KDE Workspace MCP Server
 Name[tr]=KDE Çalışma Alanı MCP Sunucusu
 Name[uk]=Сервер MCP робочого простору KDE
+Name[zh_CN]=KDE 工作区 MCP 服务器
 Exec=kdeworkspacemcp
 Icon=akonadi
 Type=Application
