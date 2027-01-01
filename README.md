@@ -1,5 +1,5 @@
 <!--
-SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+SPDX-FileCopyrightText: 2026-2027 Laurent Montel <montel@kde.org>
 SPDX-License-Identifier: CC0-1.0
 -->
 
