@@ -21,195 +21,195 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr ""
+msgstr "Tyson Tan"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr ""
+msgstr "tds00@qq.com"
 
 #: apps/main.cpp:36 apps/main.cpp:38
 #, kde-format
 msgid "KDE Workspace MCP Server"
-msgstr ""
+msgstr "KDE 工作区 MCP 服务器"
 
 #: apps/main.cpp:40
 #, kde-format
 msgid "Copyright © 2026 Laurent Montel"
-msgstr ""
+msgstr "Copyright © 2026 Laurent Montel"
 
 #: apps/main.cpp:41
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
-msgstr ""
+msgstr "Laurent Montel"
 
 #: apps/main.cpp:41
 #, kde-format
 msgid "Maintainer"
-msgstr ""
+msgstr "维护者"
 
 #: apps/main.cpp:106
 #, kde-format
 msgid "KDE Workspace MCP Server is already running."
-msgstr ""
+msgstr "KDE 工作区 MCP 服务器已在运行"
 
 #: common/plasmaapplyprocess.cpp:18
 #, kde-format
 msgid "Unable to find the \"%1\" program"
-msgstr ""
+msgstr "无法找到“%1”程序"
 
 #: common/plasmaapplyprocess.cpp:31
 #, kde-format
 msgid "Unable to start \"%1\": %2"
-msgstr ""
+msgstr "无法启动“%1”：%2"
 
 #: common/plasmaapplyprocess.cpp:38
 #, kde-format
 msgid "\"%1\" failed: %2"
-msgstr ""
+msgstr "“%1”失败：%2"
 
 #: common/toolutils.cpp:19
 #, kde-format
 msgid "ScreenSaver"
-msgstr ""
+msgstr "屏幕保护程序"
 
 #: common/toolutils.cpp:21
 #, kde-format
 msgid "Virtual Desktop"
-msgstr ""
+msgstr "虚拟桌面"
 
 #: common/toolutils.cpp:23
 #, kde-format
 msgid "Activities"
-msgstr ""
+msgstr "活动"
 
 #: common/toolutils.cpp:25
 #, kde-format
 msgid "Window Manager"
-msgstr ""
+msgstr "窗口管理器"
 
 #: common/toolutils.cpp:27
 #, kde-format
 msgid "Plasma"
-msgstr ""
+msgstr "Plasma"
 
 #: common/toolutils.cpp:29
 #, kde-format
 msgid "KWin Effects"
-msgstr ""
+msgstr "KWin 特效"
 
 #: common/toolutils.cpp:31
 #, kde-format
 msgid "Notifications"
-msgstr ""
+msgstr "通知"
 
 #: common/toolutils.cpp:33
 #, kde-format
 msgid "Power Management"
-msgstr ""
+msgstr "电源管理"
 
 #: kdeworkspacemcpcommandlineparser.cpp:27
 #, kde-format
 msgctxt "@info:shell"
 msgid "Url where server listens."
-msgstr ""
+msgstr "服务器监听的 URL。"
 
 #: kdeworkspacemcpcommandlineparser.cpp:29
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
-msgstr ""
+msgstr "列出支持的 MCP 工具并退出。"
 
 #: kdeworkspacemcpcommandlineparser.cpp:32
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools with their arguments and exit."
-msgstr ""
+msgstr "列出支持的 MCP 工具和参数并退出。"
 
 #: kdeworkspacemcpcommandlineparser.cpp:36
 #, kde-format
 msgctxt "@info:shell"
 msgid "Show the description and arguments of the given MCP tool and exit."
-msgstr ""
+msgstr "显示 MCP 工具的描述和参数并退出。"
 
 #: kdeworkspacemcpcommandlineparser.cpp:43
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "替换已有实例。"
 
 #: kdeworkspacemcpcommandlineparser.cpp:77
 #, kde-format
 msgid "List of Tools:"
-msgstr ""
+msgstr "工具列表："
 
 #: kdeworkspacemcpprotocolmanager.cpp:92
 #, kde-format
 msgid "Manage the KDE workspace"
-msgstr ""
+msgstr "管理 KDE 工作区"
 
 #: tools/activities/activitiescreatetool.cpp:23
 #, kde-format
 msgid "Create Activity"
-msgstr ""
+msgstr "创建活动"
 
 #: tools/activities/activitiescreatetool.cpp:40
 #: tools/activities/activitiessetnametool.cpp:70
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:87
 #, kde-format
 msgid "Argument name must be a non-empty string of at most %1 characters"
-msgstr ""
+msgstr "参数 name  必须是非空字符串，最多不超过 %1 个字符"
 
 #: tools/activities/activitiescreatetool.cpp:50
 #, kde-format
 msgid "Unable to create activity: %1"
-msgstr ""
+msgstr "无法创建活动：%1"
 
 #: tools/activities/activitiescreatetool.cpp:54
 #, kde-format
 msgid "Activity \"%1\" could not be created"
-msgstr ""
+msgstr "活动“%1”无法创建"
 
 #: tools/activities/activitiescreatetool.cpp:57
 #, kde-format
 msgid "Activity \"%1\" created (id: %2)"
-msgstr ""
+msgstr "活动“%1”已创建 (ID：%2)"
 
 #: tools/activities/activitiesdbus.cpp:58
 #, kde-format
 msgid "running"
-msgstr ""
+msgstr "正在运行"
 
 #: tools/activities/activitiesdbus.cpp:60
 #, kde-format
 msgid "starting"
-msgstr ""
+msgstr "正在启动"
 
 #: tools/activities/activitiesdbus.cpp:62
 #, kde-format
 msgid "stopped"
-msgstr ""
+msgstr "已停止"
 
 #: tools/activities/activitiesdbus.cpp:64
 #, kde-format
 msgid "stopping"
-msgstr ""
+msgstr "正在停止"
 
 #: tools/activities/activitiesdbus.cpp:66
 #, kde-format
 msgid "invalid"
-msgstr ""
+msgstr "无效"
 
 #: tools/activities/activitiesdbus.cpp:83
 #, kde-format
 msgid "Several activities are named \"%1\": use the activity id"
-msgstr ""
+msgstr "多个活动在使用相同的名称“%1”：请使用活动 ID"
 
 #: tools/activities/activitiesdbus.cpp:90
 #, kde-format
 msgid "No activity named \"%1\""
-msgstr ""
+msgstr "没有名称为“%1”的活动"
 
 #: tools/activities/activitieslisttool.cpp:24
 #: tools/activities/activitiesremovetool.cpp:64
@@ -218,72 +218,72 @@ msgstr ""
 #: tools/activities/activitiesswitchtool.cpp:70
 #, kde-format
 msgid "Unable to list activities: %1"
-msgstr ""
+msgstr "无法列出活动：%1"
 
 #: tools/activities/activitieslisttool.cpp:53
 #, kde-format
 msgid "List Activities"
-msgstr ""
+msgstr "列出活动"
 
 #: tools/activities/activitieslisttool.cpp:68
 #, kde-format
 msgid "Unable to query the current activity: %1"
-msgstr ""
+msgstr "无法查询当前活动状态：%1"
 
 #: tools/activities/activitiesnexttool.cpp:23
 #, kde-format
 msgid "Next Activity"
-msgstr ""
+msgstr "下一个活动"
 
 #: tools/activities/activitiesnexttool.cpp:38
 #, kde-format
 msgid "Unable to switch to the next activity: %1"
-msgstr ""
+msgstr "无法切换到下一个活动：%1"
 
 #: tools/activities/activitiesnexttool.cpp:42
 #, kde-format
 msgid "Unable to switch to the next activity"
-msgstr ""
+msgstr "无法切换到下一个活动"
 
 #: tools/activities/activitiesnexttool.cpp:45
 #, kde-format
 msgid "Switched to the next activity"
-msgstr ""
+msgstr "已切换到下一个活动"
 
 #: tools/activities/activitiesprevioustool.cpp:23
 #, kde-format
 msgid "Previous Activity"
-msgstr ""
+msgstr "上一个活动"
 
 #: tools/activities/activitiesprevioustool.cpp:38
 #, kde-format
 msgid "Unable to switch to the previous activity: %1"
-msgstr ""
+msgstr "无法切换到上一个活动：%1"
 
 #: tools/activities/activitiesprevioustool.cpp:42
 #, kde-format
 msgid "Unable to switch to the previous activity"
-msgstr ""
+msgstr "无法切换到上一个活动"
 
 #: tools/activities/activitiesprevioustool.cpp:45
 #, kde-format
 msgid "Switched to the previous activity"
-msgstr ""
+msgstr "已切换到上一个活动"
 
 #: tools/activities/activitiesremovetool.cpp:23
 #, kde-format
 msgid "Unable to remove activity: %1"
-msgstr ""
+msgstr "无法移除活动：%1"
 
 #: tools/activities/activitiesremovetool.cpp:26
 #, kde-format
 msgid "Activity \"%1\" removed"
-msgstr ""
+msgstr "活动“%1”已移除"
 
 #: tools/activities/activitiesremovetool.cpp:38
 #, kde-format
 msgid "Remove Activity"
-msgstr ""
+msgstr "移除活动"
 
 #: tools/activities/activitiesremovetool.cpp:55
 #: tools/activities/activitiessetdescriptiontool.cpp:70
@@ -291,224 +291,224 @@ msgstr ""
 #: tools/activities/activitiesswitchtool.cpp:61
 #, kde-format
 msgid "Argument activity must be a non-empty string"
-msgstr ""
+msgstr "参数 activity 必须是非空字符串"
 
 #: tools/activities/activitiesremovetool.cpp:74
 #, kde-format
 msgid "Activity \"%1\" is the last one and cannot be removed"
-msgstr ""
+msgstr "活动“%1”是最后一个活动，无法移除"
 
 #: tools/activities/activitiessetdescriptiontool.cpp:22
 #, kde-format
 msgid "Activity \"%1\" already has this description"
-msgstr ""
+msgstr "活动“%1”已经具有此描述"
 
 #: tools/activities/activitiessetdescriptiontool.cpp:29
 #, kde-format
 msgid "Unable to set activity description: %1"
-msgstr ""
+msgstr "无法设置活动描述：%1"
 
 #: tools/activities/activitiessetdescriptiontool.cpp:33
 #, kde-format
 msgid "Description of activity \"%1\" cleared"
-msgstr ""
+msgstr "已清除活动“%1”的描述"
 
 #: tools/activities/activitiessetdescriptiontool.cpp:35
 #, kde-format
 msgid "Description of activity \"%1\" set to \"%2\""
-msgstr ""
+msgstr "活动“%1”的描述已设置为“%2”"
 
 #: tools/activities/activitiessetdescriptiontool.cpp:48
 #, kde-format
 msgid "Set Activity Description"
-msgstr ""
+msgstr "设置活动描述"
 
 #: tools/activities/activitiessetdescriptiontool.cpp:76
 #, kde-format
 msgid "Argument description must be a string of at most %1 characters"
-msgstr ""
+msgstr "参数 description 必须是字符串，最多不超过 %1 个字符"
 
 #: tools/activities/activitiessetnametool.cpp:20
 #, kde-format
 msgid "Activity is already named \"%1\""
-msgstr ""
+msgstr "活动名称已是“%1”"
 
 #: tools/activities/activitiessetnametool.cpp:27
 #, kde-format
 msgid "Unable to rename activity: %1"
-msgstr ""
+msgstr "无法重命名活动：%1"
 
 #: tools/activities/activitiessetnametool.cpp:30
 #, kde-format
 msgid "Activity \"%1\" renamed to \"%2\""
-msgstr ""
+msgstr "活动“%1”已重命名为“%2”"
 
 #: tools/activities/activitiessetnametool.cpp:42
 #, kde-format
 msgid "Set Activity Name"
-msgstr ""
+msgstr "设置活动名称"
 
 #: tools/activities/activitiesswitchtool.cpp:25
 #, kde-format
 msgid "Unable to switch activity: %1"
-msgstr ""
+msgstr "无法切换活动：%1"
 
 #: tools/activities/activitiesswitchtool.cpp:29
 #, kde-format
 msgid "Activity \"%1\" could not be made the current one"
-msgstr ""
+msgstr "活动“%1”无法设置为当前活动"
 
 #: tools/activities/activitiesswitchtool.cpp:32
 #, kde-format
 msgid "Switched to activity \"%1\""
-msgstr ""
+msgstr "已切换到活动“%1”"
 
 #: tools/activities/activitiesswitchtool.cpp:44
 #, kde-format
 msgid "Switch Activity"
-msgstr ""
+msgstr "切换活动"
 
 #: tools/colorscheme/colorschemegetthemestool.cpp:23
 #, kde-format
 msgid "List Color Schemes"
-msgstr ""
+msgstr "列出配色方案"
 
 #: tools/colorscheme/colorschemegetthemestool.cpp:34
 #, kde-format
 msgid "Unable to find the \"plasma-apply-colorscheme\" program"
-msgstr ""
+msgstr "无法找到“plasma-apply-colorscheme”程序"
 
 #: tools/colorscheme/colorschemegetthemestool.cpp:47
 #, kde-format
 msgid "Unable to start \"plasma-apply-colorscheme\": %1"
-msgstr ""
+msgstr "无法找启动“plasma-apply-colorscheme”：%1"
 
 #: tools/colorscheme/colorschemegetthemestool.cpp:53
 #, kde-format
 msgid "Unable to list color schemes: %1"
-msgstr ""
+msgstr "无法列出配色方案：%1"
 
 #: tools/colorscheme/colorschemesetthemetool.cpp:21
 #, kde-format
 msgid "Set Color Scheme"
-msgstr ""
+msgstr "设置配色方案"
 
 #: tools/colorscheme/colorschemesetthemetool.cpp:38
 #: tools/cursortheme/cursorthemesetthemetool.cpp:38
 #: tools/desktoptheme/desktopthemesetthemetool.cpp:38
 #, kde-format
 msgid "Argument name must be a non-empty string"
-msgstr ""
+msgstr "参数 name 必须是非空字符串"
 
 #: tools/cursortheme/cursorthemegetthemestool.cpp:23
 #, kde-format
 msgid "List Cursor Themes"
-msgstr ""
+msgstr "列出光标主题"
 
 #: tools/cursortheme/cursorthemegetthemestool.cpp:34
 #, kde-format
 msgid "Unable to find the \"plasma-apply-cursortheme\" program"
-msgstr ""
+msgstr "无法找到“plasma-apply-cursortheme”程序"
 
 #: tools/cursortheme/cursorthemegetthemestool.cpp:47
 #, kde-format
 msgid "Unable to start \"plasma-apply-cursortheme\": %1"
-msgstr ""
+msgstr "无法启动“plasma-apply-cursortheme”：%1"
 
 #: tools/cursortheme/cursorthemegetthemestool.cpp:53
 #, kde-format
 msgid "Unable to list cursor themes: %1"
-msgstr ""
+msgstr "无法列出光标主题：%1"
 
 #: tools/cursortheme/cursorthemesetthemetool.cpp:21
 #, kde-format
 msgid "Set Cursor Theme"
-msgstr ""
+msgstr "设置光标主题"
 
 #: tools/desktoptheme/desktopthemegetthemestool.cpp:23
 #, kde-format
 msgid "List Desktop Themes"
-msgstr ""
+msgstr "列出桌面主题"
 
 #: tools/desktoptheme/desktopthemegetthemestool.cpp:34
 #, kde-format
 msgid "Unable to find the \"plasma-apply-desktoptheme\" program"
-msgstr ""
+msgstr "无法找到“plasma-apply-desktoptheme”程序"
 
 #: tools/desktoptheme/desktopthemegetthemestool.cpp:47
 #, kde-format
 msgid "Unable to start \"plasma-apply-desktoptheme\": %1"
-msgstr ""
+msgstr "无法启动“plasma-apply-desktoptheme”：%1"
 
 #: tools/desktoptheme/desktopthemegetthemestool.cpp:53
 #, kde-format
 msgid "Unable to list desktop themes: %1"
-msgstr ""
+msgstr "无法列出桌面主题：%1"
 
 #: tools/desktoptheme/desktopthemesetthemetool.cpp:21
 #, kde-format
 msgid "Set Desktop Theme"
-msgstr ""
+msgstr "设置桌面主题"
 
 #: tools/klipper/klipperclearhistorytool.cpp:23
 #, kde-format
 msgid "Clear Clipboard History"
-msgstr ""
+msgstr "清除剪贴板历史记录"
 
 #: tools/klipper/klipperclearhistorytool.cpp:38
 #, kde-format
 msgid "Unable to call Klipper clearClipboardHistory: %1"
-msgstr ""
+msgstr "无法调用 Klipper clearClipboardHistory：%1"
 
 #: tools/klipper/klipperclearhistorytool.cpp:41
 #, kde-format
 msgid "Clipboard history cleared"
-msgstr ""
+msgstr "剪贴板历史记录已清除"
 
 #: tools/klipper/klippergetcontentstool.cpp:23
 #, kde-format
 msgid "Get Clipboard Contents"
-msgstr ""
+msgstr "获取剪贴板内容"
 
 #: tools/klipper/klippergetcontentstool.cpp:38
 #, kde-format
 msgid "Unable to call Klipper getClipboardContents: %1"
-msgstr ""
+msgstr "无法调用 Klipper getClipboardContents：%1"
 
 #: tools/klipper/klippergethistorytool.cpp:25
 #, kde-format
 msgid "Get Clipboard History"
-msgstr ""
+msgstr "获取剪贴板历史记录"
 
 #: tools/klipper/klippergethistorytool.cpp:40
 #, kde-format
 msgid "Unable to call Klipper getClipboardHistoryMenu: %1"
-msgstr ""
+msgstr "无法调用 Klipper getClipboardHistoryMenu：%1"
 
 #: tools/klipper/klippersetcontentstool.cpp:24
 #, kde-format
 msgid "Set Clipboard Contents"
-msgstr ""
+msgstr "设置剪贴板内容"
 
 #: tools/klipper/klippersetcontentstool.cpp:38
 #, kde-format
 msgid "Argument text must be a string"
-msgstr ""
+msgstr "参数 text 必须是字符串"
 
 #: tools/klipper/klippersetcontentstool.cpp:47
 #, kde-format
 msgid "Unable to call Klipper setClipboardContents: %1"
-msgstr ""
+msgstr "无法调用 Klipper setClipboardContents：%1"
 
 #: tools/klipper/klippersetcontentstool.cpp:50
 #, kde-format
 msgid "Clipboard contents set"
-msgstr ""
+msgstr "剪贴板内容已设置"
 
 #: tools/kwineffects/kwineffectsisloadedtool.cpp:24
 #, kde-format
 msgid "Is KWin Effect Loaded"
-msgstr ""
+msgstr "KWin 特效是否已加载"
 
 #: tools/kwineffects/kwineffectsisloadedtool.cpp:40
 #: tools/kwineffects/kwineffectsissupportedtool.cpp:40
@@ -517,526 +517,526 @@ msgstr ""
 #: tools/kwineffects/kwineffectsunloadtool.cpp:40
 #, kde-format
 msgid "Argument effect must be a non-empty string of at most %1 characters"
-msgstr ""
+msgstr "参数 effect 必须是非空字符串，最多不超过 %1 个字符"
 
 #: tools/kwineffects/kwineffectsisloadedtool.cpp:50
 #: tools/kwineffects/kwineffectsissupportedtool.cpp:50
 #, kde-format
 msgid "Unable to query KWin effect \"%1\": %2"
-msgstr ""
+msgstr "无法查询 KWin 特效“%1”状态：%2"
 
 #: tools/kwineffects/kwineffectsisloadedtool.cpp:53
 #, kde-format
 msgid "KWin effect \"%1\" is loaded"
-msgstr ""
+msgstr "KWin 特效“%1”已加载"
 
 #: tools/kwineffects/kwineffectsisloadedtool.cpp:53
 #, kde-format
 msgid "KWin effect \"%1\" is not loaded"
-msgstr ""
+msgstr "KWin 特效“%1”没有加载"
 
 #: tools/kwineffects/kwineffectsissupportedtool.cpp:24
 #, kde-format
 msgid "Is KWin Effect Supported"
-msgstr ""
+msgstr "KWin 特效是否支持"
 
 #: tools/kwineffects/kwineffectsissupportedtool.cpp:53
 #, kde-format
 msgid "KWin effect \"%1\" is supported"
-msgstr ""
+msgstr "KWin 特效“%1”支持"
 
 #: tools/kwineffects/kwineffectsissupportedtool.cpp:53
 #, kde-format
 msgid "KWin effect \"%1\" is not supported"
-msgstr ""
+msgstr "KWin 特效“%1”不支持"
 
 #: tools/kwineffects/kwineffectslisttool.cpp:24
 #, kde-format
 msgid "List KWin Effects"
-msgstr ""
+msgstr "列出 KWin 特效"
 
 #: tools/kwineffects/kwineffectslisttool.cpp:39
 #, kde-format
 msgid "Unable to list KWin effects: %1"
-msgstr ""
+msgstr "无法列出 KWin 特效：%1"
 
 #: tools/kwineffects/kwineffectsloadtool.cpp:24
 #, kde-format
 msgid "Load KWin Effect"
-msgstr ""
+msgstr "加载 KWin 特效"
 
 #: tools/kwineffects/kwineffectsloadtool.cpp:50
 #, kde-format
 msgid "Unable to load KWin effect \"%1\": %2"
-msgstr ""
+msgstr "无法加载 KWin 特效“%1”：%2"
 
 #: tools/kwineffects/kwineffectsloadtool.cpp:54
 #, kde-format
 msgid ""
 "KWin effect \"%1\" could not be loaded (unknown, unsupported or already "
 "loaded)"
-msgstr ""
+msgstr "无法加载 KWin 特效“%1”(未知、不支持或已加载)"
 
 #: tools/kwineffects/kwineffectsloadtool.cpp:57
 #, kde-format
 msgid "KWin effect \"%1\" loaded"
-msgstr ""
+msgstr "KWin 特效“%1”已加载"
 
 #: tools/kwineffects/kwineffectstoggletool.cpp:24
 #, kde-format
 msgid "Toggle KWin Effect"
-msgstr ""
+msgstr "启用/禁用 KWin 特效"
 
 #: tools/kwineffects/kwineffectstoggletool.cpp:50
 #, kde-format
 msgid "Unable to toggle KWin effect \"%1\": %2"
-msgstr ""
+msgstr "无法启用/禁用 KWin 特效“%1”：%2"
 
 #: tools/kwineffects/kwineffectstoggletool.cpp:53
 #, kde-format
 msgid "KWin effect \"%1\" toggled"
-msgstr ""
+msgstr "KWin 特效“%1”已启用/禁用"
 
 #: tools/kwineffects/kwineffectsunloadtool.cpp:24
 #, kde-format
 msgid "Unload KWin Effect"
-msgstr ""
+msgstr "卸载 KWin 特效"
 
 #: tools/kwineffects/kwineffectsunloadtool.cpp:50
 #, kde-format
 msgid "Unable to unload KWin effect \"%1\": %2"
-msgstr ""
+msgstr "无法卸载 KWin 特效“%1”：%2"
 
 #: tools/kwineffects/kwineffectsunloadtool.cpp:53
 #, kde-format
 msgid "KWin effect \"%1\" unloaded"
-msgstr ""
+msgstr "KWin 特效“%1”已卸载"
 
 #: tools/notifications/notificationsgetinhibitedtool.cpp:24
 #, kde-format
 msgid "Notifications Get Do Not Disturb"
-msgstr ""
+msgstr "通知获取勿扰模式"
 
 #: tools/notifications/notificationsgetinhibitedtool.cpp:39
 #, kde-format
 msgid "Unable to query notifications Inhibited: %1"
-msgstr ""
+msgstr "无法查询通知抑制状态：%1"
 
 #: tools/notifications/notificationsgetinhibitedtool.cpp:42
 #, kde-format
 msgid "Do not disturb is enabled"
-msgstr ""
+msgstr "勿扰模式已启用"
 
 #: tools/notifications/notificationsgetinhibitedtool.cpp:42
 #, kde-format
 msgid "Do not disturb is disabled"
-msgstr ""
+msgstr "勿扰模式已禁用"
 
 #: tools/notifications/notificationsinhibittool.cpp:28
 #, kde-format
 msgid "Notifications Enable Do Not Disturb"
-msgstr ""
+msgstr "通知启用勿扰模式"
 
 #: tools/notifications/notificationsinhibittool.cpp:47
 #, kde-format
 msgid "Argument reason must be a string of at most %1 characters"
-msgstr ""
+msgstr "参数 reason 必须是字符串，最多不超过 %1 个字符"
 
 #: tools/notifications/notificationsinhibittool.cpp:57
 #, kde-format
 msgid "Unable to call notifications Inhibit: %1"
-msgstr ""
+msgstr "无法调用通知抑制：%1"
 
 #: tools/notifications/notificationsinhibittool.cpp:60
 #, kde-format
 msgid "Do not disturb enabled, cookie: %1"
-msgstr ""
+msgstr "勿扰模式已启用，cookie：%1"
 
 #: tools/notifications/notificationsuninhibittool.cpp:24
 #, kde-format
 msgid "Notifications Release Do Not Disturb"
-msgstr ""
+msgstr "通知释放勿扰模式"
 
 #: tools/notifications/notificationsuninhibittool.cpp:40
 #, kde-format
 msgid ""
 "Argument cookie must be a positive integer returned by notifications_inhibit"
-msgstr ""
+msgstr "参数 cookie 必须是 notifications_inhibit 返回的正整数"
 
 #: tools/notifications/notificationsuninhibittool.cpp:48
 #, kde-format
 msgid "Unable to call notifications UnInhibit: %1"
-msgstr ""
+msgstr "无法调用通知取消抑制：%1"
 
 #: tools/notifications/notificationsuninhibittool.cpp:51
 #, kde-format
 msgid "Do not disturb inhibition released"
-msgstr ""
+msgstr "勿扰模式抑制已释放"
 
 #: tools/plasma/plasmashellgeteditmodetool.cpp:24
 #, kde-format
 msgid "Plasma Get Edit Mode"
-msgstr ""
+msgstr "Plasma 获取编辑模式"
 
 #: tools/plasma/plasmashellgeteditmodetool.cpp:39
 #, kde-format
 msgid "Unable to query Plasma edit mode: %1"
-msgstr ""
+msgstr "无法查询 Plasma 编辑模式状态：%1"
 
 #: tools/plasma/plasmashellgeteditmodetool.cpp:42
 #, kde-format
 msgid "Edit mode is enabled"
-msgstr ""
+msgstr "编辑模式已启用"
 
 #: tools/plasma/plasmashellgeteditmodetool.cpp:42
 #, kde-format
 msgid "Edit mode is disabled"
-msgstr ""
+msgstr "编辑模式已禁用"
 
 #: tools/plasma/plasmashellimmutabletool.cpp:23
 #, kde-format
 msgid "Plasma Get Immutable"
-msgstr ""
+msgstr "Plasma 获取不可变状态"
 
 #: tools/plasma/plasmashellimmutabletool.cpp:38
 #: tools/plasmawidget/plasmawidgetaddtool.cpp:88
 #, kde-format
 msgid "Unable to query Plasma immutable: %1"
-msgstr ""
+msgstr "无法查询 Plasma 不可变状态：%1"
 
 #: tools/plasma/plasmashellimmutabletool.cpp:41
 #, kde-format
 msgid "Plasma is immutable"
-msgstr ""
+msgstr "Plasma 处于不可变状态"
 
 #: tools/plasma/plasmashellimmutabletool.cpp:41
 #, kde-format
 msgid "Plasma is not immutable"
-msgstr ""
+msgstr "Plasma 不处于不可变状态"
 
 #: tools/plasma/plasmashelltoggleactivitymanagertool.cpp:23
 #, kde-format
 msgid "Plasma Toggle Activity Manager"
-msgstr ""
+msgstr "Plasma 显示/隐藏活动管理器"
 
 #: tools/plasma/plasmashelltoggleactivitymanagertool.cpp:38
 #, kde-format
 msgid "Unable to toggle the Plasma activity manager: %1"
-msgstr ""
+msgstr "无法显示/隐藏 Plasma 活动管理器：%1"
 
 #: tools/plasma/plasmashelltoggleactivitymanagertool.cpp:41
 #, kde-format
 msgid "Plasma activity manager toggled"
-msgstr ""
+msgstr "Plasma 活动管理器已显示/隐藏"
 
 #: tools/plasma/plasmashelltoggledashboardtool.cpp:23
 #, kde-format
 msgid "Plasma Toggle Dashboard"
-msgstr ""
+msgstr "Plasma 显示/隐藏仪表板"
 
 #: tools/plasma/plasmashelltoggledashboardtool.cpp:38
 #, kde-format
 msgid "Unable to toggle the Plasma dashboard: %1"
-msgstr ""
+msgstr "无法显示/隐藏 Plasma 仪表板：%1"
 
 #: tools/plasma/plasmashelltoggledashboardtool.cpp:41
 #, kde-format
 msgid "Plasma dashboard toggled"
-msgstr ""
+msgstr "Plasma 仪表板已显示/隐藏"
 
 #: tools/plasma/plasmashelltogglewidgetexplorertool.cpp:23
 #, kde-format
 msgid "Plasma Toggle Widget Explorer"
-msgstr ""
+msgstr "Plasma 显示/隐藏小部件浏览器"
 
 #: tools/plasma/plasmashelltogglewidgetexplorertool.cpp:38
 #, kde-format
 msgid "Unable to toggle the Plasma widget explorer: %1"
-msgstr ""
+msgstr "无法显示/隐藏 Plasma 小部件浏览器：%1"
 
 #: tools/plasma/plasmashelltogglewidgetexplorertool.cpp:41
 #, kde-format
 msgid "Plasma widget explorer toggled"
-msgstr ""
+msgstr "Plasma 小部件浏览器已显示/隐藏"
 
 #: tools/plasmawidget/plasmawidgetaddtool.cpp:46
 #, kde-format
 msgid "Add Plasma Desktop Widget"
-msgstr ""
+msgstr "添加 Plasma 桌面小部件"
 
 #: tools/plasmawidget/plasmawidgetaddtool.cpp:68
 #, kde-format
 msgid "Argument plugin must be a non-empty string"
-msgstr ""
+msgstr "参数 plugin 必须是非空字符串"
 
 #: tools/plasmawidget/plasmawidgetaddtool.cpp:72
 #, kde-format
 msgid "Plasma widget %1 is not installed"
-msgstr ""
+msgstr "Plasma 小部件 %1 没有安装"
 
 #: tools/plasmawidget/plasmawidgetaddtool.cpp:78
 #: tools/wallpaper/wallpapergettool.cpp:43
 #: tools/wallpaper/wallpapersettool.cpp:58
 #, kde-format
 msgid "Argument screen must be an integer between 0 and %1"
-msgstr ""
+msgstr "参数 screen 必须是介于 0 和 %1 之间的整数"
 
 #: tools/plasmawidget/plasmawidgetaddtool.cpp:92
 #, kde-format
 msgid "Plasma is immutable (widgets are locked): unable to add widget %1"
-msgstr ""
+msgstr "Plasma 处于不可变状态 (小部件已锁定)：无法添加小部件 %1"
 
 #: tools/plasmawidget/plasmawidgetaddtool.cpp:101
 #, kde-format
 msgid "Unable to add Plasma widget %1: %2"
-msgstr ""
+msgstr "无法添加 Plasma 小部件 %1：%2"
 
 #: tools/plasmawidget/plasmawidgetaddtool.cpp:104
 #, kde-format
 msgid "Plasma widget %1 added to the desktop of screen %2"
-msgstr ""
+msgstr "Plasma 小部件 %1 已添加到屏幕 %2 的桌面"
 
 #: tools/plasmawidget/plasmawidgetlistavailabletool.cpp:21
 #, kde-format
 msgid "List Available Plasma Widgets"
-msgstr ""
+msgstr "列出可用的 Plasma 小部件"
 
 #: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:24
 #, kde-format
 msgid "Get Battery Remaining Time"
-msgstr ""
+msgstr "获取电池剩余时间"
 
 #: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:39
 #, kde-format
 msgid "Unable to call power management smoothedBatteryRemainingTime: %1"
-msgstr ""
+msgstr "无法调用电源管理 smoothedBatteryRemainingTime：%1"
 
 #: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:45
 #, kde-format
 msgid ""
 "No battery remaining time estimate (running on AC power, battery charging or "
 "no battery)"
-msgstr ""
+msgstr "没有电池剩余时间估计值 (正在使用交流电源、电池正在充电或没有电池)"
 
 #: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:48
 #, kde-format
 msgid "Battery remaining time: %1 (%2 seconds)"
-msgstr ""
+msgstr "电池剩余时间：%1 (%2 秒)"
 
 #: tools/powermanagement/powermanagementchargethresholdstool.cpp:22
 #, kde-format
 msgid "Get Battery Charge Thresholds"
-msgstr ""
+msgstr "获取电池充电阈值"
 
 #: tools/powermanagement/powermanagementchargethresholdstool.cpp:40
 #, kde-format
 msgid "Unable to query battery charge thresholds: %1"
-msgstr ""
+msgstr "无法查询电池充电阈值：%1"
 
 #: tools/powermanagement/powermanagementchargethresholdstool.cpp:46
 #, kde-format
 msgid "Charge start threshold: %1%"
-msgstr ""
+msgstr "充电开始阈值：%1%"
 
 #: tools/powermanagement/powermanagementchargethresholdstool.cpp:47
 #, kde-format
 msgid "Charge stop threshold: %1%"
-msgstr ""
+msgstr "充电停止阈值：%1%"
 
 #: tools/powermanagement/powermanagementchargethresholdstool.cpp:48
 #, kde-format
 msgid "Battery conservation mode: enabled"
-msgstr ""
+msgstr "电池寿命保护：已启用"
 
 #: tools/powermanagement/powermanagementchargethresholdstool.cpp:48
 #, kde-format
 msgid "Battery conservation mode: disabled"
-msgstr ""
+msgstr "电池寿命保护模式：已禁用"
 
 #: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:21
 #, kde-format
 msgid "Get Screen Brightness"
-msgstr ""
+msgstr "获取屏幕亮度"
 
 #: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:32
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:103
 #, kde-format
 msgid "Unable to query screen brightness: %1"
-msgstr ""
+msgstr "无法查询屏幕亮度：%1"
 
 #: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:36
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:39
 #, kde-format
 msgid "No display supports brightness control"
-msgstr ""
+msgstr "没有支持亮度控制的显示器"
 
 #: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:42
 #, kde-format
 msgid "%1: %2 (built-in), brightness %3%"
-msgstr ""
+msgstr "%1：%2 (自带)，亮度 %3%"
 
 #: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:43
 #, kde-format
 msgid "%1: %2 (external), brightness %3%"
-msgstr ""
+msgstr "%1：%2 (外接)，亮度 %3%"
 
 #: tools/powermanagement/powermanagementlidstatetool.cpp:22
 #, kde-format
 msgid "Get Lid State"
-msgstr ""
+msgstr "获取笔记本上盖状态"
 
 #: tools/powermanagement/powermanagementlidstatetool.cpp:38
 #, kde-format
 msgid "Unable to query lid state: %1"
-msgstr ""
+msgstr "无法查询笔记本上盖状态：%1"
 
 #: tools/powermanagement/powermanagementlidstatetool.cpp:43
 #, kde-format
 msgid "No lid present"
-msgstr ""
+msgstr "笔记本上盖不存在"
 
 #: tools/powermanagement/powermanagementlidstatetool.cpp:46
 #, kde-format
 msgid "Lid is closed"
-msgstr ""
+msgstr "笔记本上盖已合上"
 
 #: tools/powermanagement/powermanagementlidstatetool.cpp:46
 #, kde-format
 msgid "Lid is open"
-msgstr ""
+msgstr "笔记本上盖已掀开"
 
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:34
 #, kde-format
 msgid "Display \"%1\" not found or does not support brightness control"
-msgstr ""
+msgstr "显示器“%1”没有找到或不支持亮度控制"
 
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:54
 #, kde-format
 msgid "Unable to set screen brightness: %1"
-msgstr ""
+msgstr "无法设置屏幕亮度：%1"
 
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:58
 #, kde-format
 msgid "Brightness of %1 set to %2%"
-msgstr ""
+msgstr "%1 的亮度已设置为 %2%"
 
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:70
 #, kde-format
 msgid "Set Screen Brightness"
-msgstr ""
+msgstr "设置屏幕亮度"
 
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:90
 #, kde-format
 msgid "Argument brightness must be an integer between 0 and 100"
-msgstr ""
+msgstr "参数 brightness 必须是介于 0 和 100 之间的整数"
 
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:95
 #, kde-format
 msgid "Argument display must be a string"
-msgstr ""
+msgstr "参数 display 必须是字符串"
 
 #: tools/screensaver/locktool.cpp:22
 #, kde-format
 msgid "Lock Screen"
-msgstr ""
+msgstr "锁定屏幕"
 
 #: tools/screensaver/locktool.cpp:36
 #, kde-format
 msgid "Unable to lock the screen: %1"
-msgstr ""
+msgstr "无法锁定屏幕：%1"
 
 #: tools/screensaver/locktool.cpp:39
 #, kde-format
 msgid "Screen locked"
-msgstr ""
+msgstr "屏幕已锁定"
 
 #: tools/screensaver/screensavergetactivetool.cpp:23
 #, kde-format
 msgid "Screen Saver Get Active"
-msgstr ""
+msgstr "屏幕保护程序获取活动状态"
 
 #: tools/screensaver/screensavergetactivetool.cpp:38
 #, kde-format
 msgid "Unable to query Screen Saver GetActive: %1"
-msgstr ""
+msgstr "无法查询屏幕保护程序 GetActive：%1"
 
 #: tools/screensaver/screensavergetactivetool.cpp:41
 #, kde-format
 msgid "Screen saver is active"
-msgstr ""
+msgstr "屏幕保护程序处于活动状态"
 
 #: tools/screensaver/screensavergetactivetool.cpp:41
 #, kde-format
 msgid "Screen saver is inactive"
-msgstr ""
+msgstr "屏幕保护程序处于非活动状态"
 
 #: tools/screensaver/screensaversetactivetool.cpp:24
 #, kde-format
 msgid "Screen Saver Set Active"
-msgstr ""
+msgstr "屏幕保护程序设置活动状态"
 
 #: tools/screensaver/screensaversetactivetool.cpp:41
 #, kde-format
 msgid "Argument active must be a boolean"
-msgstr ""
+msgstr "参数 active 必须是布尔值"
 
 #: tools/screensaver/screensaversetactivetool.cpp:50
 #, kde-format
 msgid "Unable to call Screen Saver SetActive: %1"
-msgstr ""
+msgstr "无法调用屏幕保护程序 SetActive：%1"
 
 #: tools/screensaver/screensaversetactivetool.cpp:53
 #, kde-format
 msgid "Screen saver activated"
-msgstr ""
+msgstr "屏幕保护程序已激活"
 
 #: tools/screensaver/screensaversetactivetool.cpp:53
 #, kde-format
 msgid "Screen saver state was not changed"
-msgstr ""
+msgstr "屏幕保护程序状态没有更改"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:25
 #, kde-format
 msgid ""
 "Unable to create a virtual desktop: the maximum of %1 virtual desktops is "
 "reached"
-msgstr ""
+msgstr "无法创建虚拟桌面：已达到 %1 个虚拟桌面的最大值"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:31
 #, kde-format
 msgid "Invalid position %1: it must be between 1 and %2"
-msgstr ""
+msgstr "无效位置 %1：它必须介于 1 和 %2 之间"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:34
 #: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:53
 #, kde-format
 msgid "Desktop %1"
-msgstr ""
+msgstr "桌面 %1"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:40
 #, kde-format
 msgid "Unable to create virtual desktop: %1"
-msgstr ""
+msgstr "无法创建虚拟桌面：%1"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:43
 #, kde-format
 msgid "Virtual desktop \"%1\" created at position %2"
-msgstr ""
+msgstr "虚拟桌面“%1”已创建到位置 %2"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:55
 #, kde-format
 msgid "Create Virtual Desktop"
-msgstr ""
+msgstr "创建虚拟桌面"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:80
 #, kde-format
 msgid "Argument name must be a string of at most %1 characters"
-msgstr ""
+msgstr "参数 name 必须是字符串，最多不超过 %1 个字符"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:89
 #, kde-format
 msgid "Argument position must be an integer between 1 and %1"
-msgstr ""
+msgstr "参数 position 必须是介于 1 和 %1 之间的整数"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:101
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:83
@@ -1047,42 +1047,42 @@ msgstr ""
 #: tools/windowmanager/windowgetinfotool.cpp:64
 #, kde-format
 msgid "Unable to query KWin virtual desktops: %1"
-msgstr ""
+msgstr "无法查询 KWin 虚拟桌面状态：%1"
 
 #: tools/virtualdesktop/nextvirtualdesktoptool.cpp:23
 #, kde-format
 msgid "Next Virtual Desktop"
-msgstr ""
+msgstr "下一个虚拟桌面"
 
 #: tools/virtualdesktop/nextvirtualdesktoptool.cpp:38
 #, kde-format
 msgid "Unable to switch to the next virtual desktop: %1"
-msgstr ""
+msgstr "无法切换到下一个虚拟桌面：%1"
 
 #: tools/virtualdesktop/nextvirtualdesktoptool.cpp:41
 #, kde-format
 msgid "Switched to the next virtual desktop"
-msgstr ""
+msgstr "已切换到下一个虚拟桌面"
 
 #: tools/virtualdesktop/previousvirtualdesktoptool.cpp:23
 #, kde-format
 msgid "Previous Virtual Desktop"
-msgstr ""
+msgstr "上一个虚拟桌面"
 
 #: tools/virtualdesktop/previousvirtualdesktoptool.cpp:38
 #, kde-format
 msgid "Unable to switch to the previous virtual desktop: %1"
-msgstr ""
+msgstr "无法切换到上一个虚拟桌面：%1"
 
 #: tools/virtualdesktop/previousvirtualdesktoptool.cpp:41
 #, kde-format
 msgid "Switched to the previous virtual desktop"
-msgstr ""
+msgstr "已切换到上一个虚拟桌面"
 
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:22
 #, kde-format
 msgid "Unable to remove the only virtual desktop"
-msgstr ""
+msgstr "无法移除唯一的虚拟桌面"
 
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:28
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:27
@@ -1090,171 +1090,171 @@ msgstr ""
 #, kde-format
 msgid "Invalid desktop %2: there is only %1 virtual desktop"
 msgid_plural "Invalid desktop %2: there are only %1 virtual desktops"
-msgstr[0] ""
+msgstr[0] "无效虚拟桌面 %2：只有 %1 个虚拟桌面"
 
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:40
 #, kde-format
 msgid "Unable to remove virtual desktop: %1"
-msgstr ""
+msgstr "无法移除虚拟桌面：%1"
 
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:43
 #, kde-format
 msgid "Virtual desktop %1 (\"%2\") removed"
-msgstr ""
+msgstr "虚拟桌面 %1 (“%2”) 已移除"
 
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:55
 #, kde-format
 msgid "Remove Virtual Desktop"
-msgstr ""
+msgstr "移除虚拟桌面"
 
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:72
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:79
 #: tools/virtualdesktop/switchvirtualdesktoptool.cpp:73
 #, kde-format
 msgid "Argument desktop must be an integer between 1 and %1"
-msgstr ""
+msgstr "参数 desktop 必须是介于 1 和 %1 之间的整数"
 
 #: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:46
 #, kde-format
 msgid "There is already %1 virtual desktop"
 msgid_plural "There are already %1 virtual desktops"
-msgstr[0] ""
+msgstr[0] "已存在 %1 个虚拟桌面"
 
 #: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:66
 #, kde-format
 msgid "Number of virtual desktops set to %1"
 msgid_plural "Number of virtual desktops set to %1"
-msgstr[0] ""
+msgstr[0] "虚拟桌面数量已设置为 %1"
 
 #: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:68
 #, kde-format
 msgid "Unable to change the number of virtual desktops: %1"
-msgstr ""
+msgstr "无法更改虚拟桌面数量：%1"
 
 #: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:81
 #, kde-format
 msgid "Set Virtual Desktop Count"
-msgstr ""
+msgstr "设置虚拟桌面数量"
 
 #: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:97
 #, kde-format
 msgid "Argument count must be an integer between 1 and %1"
-msgstr ""
+msgstr "参数 count 必须是介于 1 和 %1 之间的整数"
 
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:35
 #, kde-format
 msgid "Virtual desktop %1 is already named \"%2\""
-msgstr ""
+msgstr "虚拟桌面 %1 已在使用名称“%2”"
 
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:43
 #, kde-format
 msgid "Unable to rename virtual desktop: %1"
-msgstr ""
+msgstr "无法重命名虚拟桌面：%1"
 
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:46
 #, kde-format
 msgid "Virtual desktop %1 renamed to \"%2\""
-msgstr ""
+msgstr "虚拟桌面 %1 已重命名为“%2”"
 
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:58
 #, kde-format
 msgid "Set Virtual Desktop Name"
-msgstr ""
+msgstr "设置虚拟桌面名称"
 
 #: tools/virtualdesktop/switchvirtualdesktoptool.cpp:33
 #, kde-format
 msgid "Virtual desktop %1 (%2) is already the current one"
-msgstr ""
+msgstr "虚拟桌面 %1 (%2) 已是当前桌面"
 
 #: tools/virtualdesktop/switchvirtualdesktoptool.cpp:41
 #, kde-format
 msgid "Unable to switch virtual desktop: %1"
-msgstr ""
+msgstr "无法切换虚拟桌面：%1"
 
 #: tools/virtualdesktop/switchvirtualdesktoptool.cpp:44
 #, kde-format
 msgid "Switched to virtual desktop %1 (%2)"
-msgstr ""
+msgstr "已切换到虚拟桌面 %1 (%2)"
 
 #: tools/virtualdesktop/switchvirtualdesktoptool.cpp:56
 #, kde-format
 msgid "Switch Virtual Desktop"
-msgstr ""
+msgstr "切换虚拟桌面"
 
 #: tools/virtualdesktop/virtualdesktopcounttool.cpp:23
 #, kde-format
 msgid "Virtual Desktop Count"
-msgstr ""
+msgstr "虚拟桌面数量"
 
 #: tools/wallpaper/wallpapergettool.cpp:27
 #, kde-format
 msgid "Get Wallpaper"
-msgstr ""
+msgstr "获取壁纸"
 
 #: tools/wallpaper/wallpapergettool.cpp:52
 #, kde-format
 msgid "Unable to call Plasma wallpaper: %1"
-msgstr ""
+msgstr "无法调用 Plasma 壁纸：%1"
 
 #: tools/wallpaper/wallpapergettool.cpp:57
 #, kde-format
 msgid "No wallpaper found for screen %1"
-msgstr ""
+msgstr "没有找到屏幕 %1 的壁纸"
 
 #: tools/wallpaper/wallpaperlisttool.cpp:70
 #, kde-format
 msgid "List Wallpapers"
-msgstr ""
+msgstr "列出壁纸"
 
 #: tools/wallpaper/wallpapersettool.cpp:26
 #, kde-format
 msgid "Set Wallpaper"
-msgstr ""
+msgstr "设置壁纸"
 
 #: tools/wallpaper/wallpapersettool.cpp:47
 #, kde-format
 msgid "Argument image must be a non-empty string"
-msgstr ""
+msgstr "参数 image 必须是非空字符串"
 
 #: tools/wallpaper/wallpapersettool.cpp:52
 #, kde-format
 msgid "Argument image must be an absolute path or a URL"
-msgstr ""
+msgstr "参数 image 必须是绝对路径或 URL"
 
 #: tools/wallpaper/wallpapersettool.cpp:69
 #, kde-format
 msgid "Unable to call Plasma setWallpaper: %1"
-msgstr ""
+msgstr "无法调用 Plasma setWallpaper：%1"
 
 #: tools/wallpaper/wallpapersettool.cpp:72
 #, kde-format
 msgid "Wallpaper of screen %1 set to %2"
-msgstr ""
+msgstr "屏幕 %1 的壁纸已设置为 %2"
 
 #: tools/windowmanager/showdesktoptool.cpp:24
 #, kde-format
 msgid "Show Desktop"
-msgstr ""
+msgstr "显示桌面"
 
 #: tools/windowmanager/showdesktoptool.cpp:40
 #, kde-format
 msgid "Argument show must be a boolean"
-msgstr ""
+msgstr "参数 show 必须是布尔值"
 
 #: tools/windowmanager/showdesktoptool.cpp:50
 #, kde-format
 msgid "Unable to call KWin showDesktop: %1"
-msgstr ""
+msgstr "无法调用 KWin showDesktop：%1"
 
 #: tools/windowmanager/showdesktoptool.cpp:53
 #, kde-format
 msgid "Desktop shown"
-msgstr ""
+msgstr "桌面已显示"
 
 #: tools/windowmanager/showdesktoptool.cpp:53
 #, kde-format
 msgid "Windows restored"
-msgstr ""
+msgstr "窗口已还原"
 
 #: tools/windowmanager/windowactivatetool.cpp:23
 #, kde-format

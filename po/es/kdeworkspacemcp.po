@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kdeworkspacemcp\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:16+0000\n"
-"PO-Revision-Date: 2026-12-27 19:45+0100\n"
+"PO-Revision-Date: 2026-12-31 22:25+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -209,12 +209,12 @@ msgstr "no válida"
 #: tools/activities/activitiesdbus.cpp:83
 #, kde-format
 msgid "Several activities are named \"%1\": use the activity id"
-msgstr ""
+msgstr "Varias actividades tienen el nombre «%1»: use el ID de la actividad"
 
 #: tools/activities/activitiesdbus.cpp:90
 #, kde-format
 msgid "No activity named \"%1\""
-msgstr ""
+msgstr "No hay ninguna actividad con el nombre «%1»"
 
 #: tools/activities/activitieslisttool.cpp:24
 #: tools/activities/activitiesremovetool.cpp:64
@@ -223,7 +223,7 @@ msgstr ""
 #: tools/activities/activitiesswitchtool.cpp:70
 #, kde-format
 msgid "Unable to list activities: %1"
-msgstr ""
+msgstr "No se pueden listar las actividades: %1"
 
 #: tools/activities/activitieslisttool.cpp:53
 #, kde-format
@@ -233,7 +233,7 @@ msgstr "Listar actividades"
 #: tools/activities/activitieslisttool.cpp:68
 #, kde-format
 msgid "Unable to query the current activity: %1"
-msgstr ""
+msgstr "No se puede consultar la actividad actual: %1"
 
 #: tools/activities/activitiesnexttool.cpp:23
 #, kde-format
@@ -243,17 +243,17 @@ msgstr "Siguiente actividad"
 #: tools/activities/activitiesnexttool.cpp:38
 #, kde-format
 msgid "Unable to switch to the next activity: %1"
-msgstr ""
+msgstr "No se puede cambiar a la siguiente actividad: %1"
 
 #: tools/activities/activitiesnexttool.cpp:42
 #, kde-format
 msgid "Unable to switch to the next activity"
-msgstr ""
+msgstr "No se puede cambiar a la siguiente actividad"
 
 #: tools/activities/activitiesnexttool.cpp:45
 #, kde-format
 msgid "Switched to the next activity"
-msgstr ""
+msgstr "Se ha cambiado a la siguiente actividad"
 
 #: tools/activities/activitiesprevioustool.cpp:23
 #, kde-format
@@ -263,17 +263,17 @@ msgstr "Anterior actividad"
 #: tools/activities/activitiesprevioustool.cpp:38
 #, kde-format
 msgid "Unable to switch to the previous activity: %1"
-msgstr ""
+msgstr "No se puede cambiar a la anterior actividad: %1"
 
 #: tools/activities/activitiesprevioustool.cpp:42
 #, kde-format
 msgid "Unable to switch to the previous activity"
-msgstr ""
+msgstr "No se puede cambiar a la anterior actividad"
 
 #: tools/activities/activitiesprevioustool.cpp:45
 #, kde-format
 msgid "Switched to the previous activity"
-msgstr ""
+msgstr "Se ha cambiado a la anterior actividad"
 
 #: tools/activities/activitiesremovetool.cpp:23
 #, kde-format
@@ -311,7 +311,7 @@ msgstr "La actividad «%1» ya tiene esta descripción"
 #: tools/activities/activitiessetdescriptiontool.cpp:29
 #, kde-format
 msgid "Unable to set activity description: %1"
-msgstr ""
+msgstr "No se puede definir la descripción de la actividad: %1"
 
 #: tools/activities/activitiessetdescriptiontool.cpp:33
 #, kde-format
@@ -321,12 +321,12 @@ msgstr "Se ha borrado la descripción de la actividad «%1»"
 #: tools/activities/activitiessetdescriptiontool.cpp:35
 #, kde-format
 msgid "Description of activity \"%1\" set to \"%2\""
-msgstr ""
+msgstr "Se ha definido la descripción de la actividad «%1» a «%2»"
 
 #: tools/activities/activitiessetdescriptiontool.cpp:48
 #, kde-format
 msgid "Set Activity Description"
-msgstr ""
+msgstr "Definir la descripción de la actividad"
 
 #: tools/activities/activitiessetdescriptiontool.cpp:76
 #, kde-format
@@ -352,17 +352,17 @@ msgstr "Se ha cambiado el nombre de la actividad «%1» a «%2»"
 #: tools/activities/activitiessetnametool.cpp:42
 #, kde-format
 msgid "Set Activity Name"
-msgstr ""
+msgstr "Definir el nombre de la actividad"
 
 #: tools/activities/activitiesswitchtool.cpp:25
 #, kde-format
 msgid "Unable to switch activity: %1"
-msgstr ""
+msgstr "No se puede cambiar a la actividad: %1"
 
 #: tools/activities/activitiesswitchtool.cpp:29
 #, kde-format
 msgid "Activity \"%1\" could not be made the current one"
-msgstr ""
+msgstr "La actividad «%1» no se puede convertir en la actual"
 
 #: tools/activities/activitiesswitchtool.cpp:32
 #, kde-format
@@ -382,17 +382,17 @@ msgstr "Listar esquemas de color"
 #: tools/colorscheme/colorschemegetthemestool.cpp:34
 #, kde-format
 msgid "Unable to find the \"plasma-apply-colorscheme\" program"
-msgstr ""
+msgstr "No se puede encontrar el programa «plasma-apply-colorscheme»"
 
 #: tools/colorscheme/colorschemegetthemestool.cpp:47
 #, kde-format
 msgid "Unable to start \"plasma-apply-colorscheme\": %1"
-msgstr ""
+msgstr "No se puede iniciar «plasma-apply-colorscheme»: %1"
 
 #: tools/colorscheme/colorschemegetthemestool.cpp:53
 #, kde-format
 msgid "Unable to list color schemes: %1"
-msgstr ""
+msgstr "No se pueden listar los esquemas de color: %1"
 
 #: tools/colorscheme/colorschemesetthemetool.cpp:21
 #, kde-format
@@ -429,7 +429,7 @@ msgstr ""
 #: tools/cursortheme/cursorthemesetthemetool.cpp:21
 #, kde-format
 msgid "Set Cursor Theme"
-msgstr ""
+msgstr "Definir tema de cursores"
 
 #: tools/desktoptheme/desktopthemegetthemestool.cpp:23
 #, kde-format
@@ -454,7 +454,7 @@ msgstr ""
 #: tools/desktoptheme/desktopthemesetthemetool.cpp:21
 #, kde-format
 msgid "Set Desktop Theme"
-msgstr ""
+msgstr "Definir tema del escritorio"
 
 #: tools/klipper/klipperclearhistorytool.cpp:23
 #, kde-format
@@ -494,7 +494,7 @@ msgstr ""
 #: tools/klipper/klippersetcontentstool.cpp:24
 #, kde-format
 msgid "Set Clipboard Contents"
-msgstr ""
+msgstr "Definir contenido del portapapeles"
 
 #: tools/klipper/klippersetcontentstool.cpp:38
 #, kde-format
@@ -810,7 +810,7 @@ msgstr ""
 #: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:24
 #, kde-format
 msgid "Get Battery Remaining Time"
-msgstr ""
+msgstr "Obtener el tiempo restante de batería"
 
 #: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:39
 #, kde-format
@@ -827,134 +827,134 @@ msgstr ""
 #: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:48
 #, kde-format
 msgid "Battery remaining time: %1 (%2 seconds)"
-msgstr ""
+msgstr "Tiempo restante de batería: %1 (%2 segundos)"
 
 #: tools/powermanagement/powermanagementchargethresholdstool.cpp:22
 #, kde-format
 msgid "Get Battery Charge Thresholds"
-msgstr ""
+msgstr "Obtener los umbrales de carga de la batería"
 
 #: tools/powermanagement/powermanagementchargethresholdstool.cpp:40
 #, kde-format
 msgid "Unable to query battery charge thresholds: %1"
-msgstr ""
+msgstr "No se han podido consultar los umbrales de carga de la batería: %1"
 
 #: tools/powermanagement/powermanagementchargethresholdstool.cpp:46
 #, kde-format
 msgid "Charge start threshold: %1%"
-msgstr ""
+msgstr "Umbral de inicio de carga: %1 %"
 
 #: tools/powermanagement/powermanagementchargethresholdstool.cpp:47
 #, kde-format
 msgid "Charge stop threshold: %1%"
-msgstr ""
+msgstr "Umbral de detención de carga: %1 %"
 
 #: tools/powermanagement/powermanagementchargethresholdstool.cpp:48
 #, kde-format
 msgid "Battery conservation mode: enabled"
-msgstr ""
+msgstr "Modo de conservación de la batería: activado"
 
 #: tools/powermanagement/powermanagementchargethresholdstool.cpp:48
 #, kde-format
 msgid "Battery conservation mode: disabled"
-msgstr ""
+msgstr "Modo de conservación de la batería: desactivado"
 
 #: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:21
 #, kde-format
 msgid "Get Screen Brightness"
-msgstr ""
+msgstr "Obtener el brillo de la pantalla"
 
 #: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:32
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:103
 #, kde-format
 msgid "Unable to query screen brightness: %1"
-msgstr ""
+msgstr "No se ha podido consultar el brillo de la pantalla: %1"
 
 #: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:36
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:39
 #, kde-format
 msgid "No display supports brightness control"
-msgstr ""
+msgstr "Ninguna pantalla permite controlar el brillo"
 
 #: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:42
 #, kde-format
 msgid "%1: %2 (built-in), brightness %3%"
-msgstr ""
+msgstr "%1: %2 (integrada), brillo al %3 %"
 
 #: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:43
 #, kde-format
 msgid "%1: %2 (external), brightness %3%"
-msgstr ""
+msgstr "%1: %2 (externa), brillo al %3 %"
 
 #: tools/powermanagement/powermanagementlidstatetool.cpp:22
 #, kde-format
 msgid "Get Lid State"
-msgstr ""
+msgstr "Obtener el estado de la tapa"
 
 #: tools/powermanagement/powermanagementlidstatetool.cpp:38
 #, kde-format
 msgid "Unable to query lid state: %1"
-msgstr ""
+msgstr "No se ha podido consultar el estado de la tapa: %1"
 
 #: tools/powermanagement/powermanagementlidstatetool.cpp:43
 #, kde-format
 msgid "No lid present"
-msgstr ""
+msgstr "No hay tapa"
 
 #: tools/powermanagement/powermanagementlidstatetool.cpp:46
 #, kde-format
 msgid "Lid is closed"
-msgstr ""
+msgstr "La tapa está cerrada"
 
 #: tools/powermanagement/powermanagementlidstatetool.cpp:46
 #, kde-format
 msgid "Lid is open"
-msgstr ""
+msgstr "La tapa está abierta"
 
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:34
 #, kde-format
 msgid "Display \"%1\" not found or does not support brightness control"
-msgstr ""
+msgstr "No se ha encontrado la pantalla «%1» o no permite controlar el brillo"
 
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:54
 #, kde-format
 msgid "Unable to set screen brightness: %1"
-msgstr ""
+msgstr "No se puede ajustar el brillo de la pantalla: %1"
 
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:58
 #, kde-format
 msgid "Brightness of %1 set to %2%"
-msgstr ""
+msgstr "Brillo de %1 ajustado al %2 %"
 
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:70
 #, kde-format
 msgid "Set Screen Brightness"
-msgstr ""
+msgstr "Ajustar el brillo de la pantalla"
 
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:90
 #, kde-format
 msgid "Argument brightness must be an integer between 0 and 100"
-msgstr ""
+msgstr "El argumento del brillo debe ser un entero entre 0 y 100"
 
 #: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:95
 #, kde-format
 msgid "Argument display must be a string"
-msgstr ""
+msgstr "El argumento de la pantalla debe ser una cadena de texto"
 
 #: tools/screensaver/locktool.cpp:22
 #, kde-format
 msgid "Lock Screen"
-msgstr ""
+msgstr "Bloquear pantalla"
 
 #: tools/screensaver/locktool.cpp:36
 #, kde-format
 msgid "Unable to lock the screen: %1"
-msgstr ""
+msgstr "No se puede bloquear la pantalla: %1"
 
 #: tools/screensaver/locktool.cpp:39
 #, kde-format
 msgid "Screen locked"
-msgstr ""
+msgstr "Pantalla bloqueada"
 
 #: tools/screensaver/screensavergetactivetool.cpp:23
 #, kde-format
@@ -969,12 +969,12 @@ msgstr ""
 #: tools/screensaver/screensavergetactivetool.cpp:41
 #, kde-format
 msgid "Screen saver is active"
-msgstr ""
+msgstr "El salvapantallas está activado"
 
 #: tools/screensaver/screensavergetactivetool.cpp:41
 #, kde-format
 msgid "Screen saver is inactive"
-msgstr ""
+msgstr "El salvapantallas no está activado"
 
 #: tools/screensaver/screensaversetactivetool.cpp:24
 #, kde-format
@@ -984,7 +984,7 @@ msgstr ""
 #: tools/screensaver/screensaversetactivetool.cpp:41
 #, kde-format
 msgid "Argument active must be a boolean"
-msgstr ""
+msgstr "El argumento de activación debe ser un valor lógico"
 
 #: tools/screensaver/screensaversetactivetool.cpp:50
 #, kde-format
@@ -994,12 +994,12 @@ msgstr ""
 #: tools/screensaver/screensaversetactivetool.cpp:53
 #, kde-format
 msgid "Screen saver activated"
-msgstr ""
+msgstr "Salvapantallas activado"
 
 #: tools/screensaver/screensaversetactivetool.cpp:53
 #, kde-format
 msgid "Screen saver state was not changed"
-msgstr ""
+msgstr "El estado del salvapantallas no ha cambiado"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:25
 #, kde-format
@@ -1017,22 +1017,22 @@ msgstr ""
 #: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:53
 #, kde-format
 msgid "Desktop %1"
-msgstr ""
+msgstr "Escritorio %1"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:40
 #, kde-format
 msgid "Unable to create virtual desktop: %1"
-msgstr ""
+msgstr "No se puede crear el escritorio virtual: %1"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:43
 #, kde-format
 msgid "Virtual desktop \"%1\" created at position %2"
-msgstr ""
+msgstr "Escritorio virtual «%1» creado en la posición %2"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:55
 #, kde-format
 msgid "Create Virtual Desktop"
-msgstr ""
+msgstr "Crear escritorio virtual"
 
 #: tools/virtualdesktop/createvirtualdesktoptool.cpp:80
 #, kde-format
@@ -1058,7 +1058,7 @@ msgstr ""
 #: tools/virtualdesktop/nextvirtualdesktoptool.cpp:23
 #, kde-format
 msgid "Next Virtual Desktop"
-msgstr ""
+msgstr "Siguiente escritorio virtual"
 
 #: tools/virtualdesktop/nextvirtualdesktoptool.cpp:38
 #, kde-format
@@ -1068,12 +1068,12 @@ msgstr ""
 #: tools/virtualdesktop/nextvirtualdesktoptool.cpp:41
 #, kde-format
 msgid "Switched to the next virtual desktop"
-msgstr ""
+msgstr "Se ha cambiado al siguiente escritorio virtual"
 
 #: tools/virtualdesktop/previousvirtualdesktoptool.cpp:23
 #, kde-format
 msgid "Previous Virtual Desktop"
-msgstr ""
+msgstr "Anterior escritorio virtual"
 
 #: tools/virtualdesktop/previousvirtualdesktoptool.cpp:38
 #, kde-format
@@ -1083,12 +1083,12 @@ msgstr ""
 #: tools/virtualdesktop/previousvirtualdesktoptool.cpp:41
 #, kde-format
 msgid "Switched to the previous virtual desktop"
-msgstr ""
+msgstr "Se ha cambiado al anterior escritorio virtual"
 
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:22
 #, kde-format
 msgid "Unable to remove the only virtual desktop"
-msgstr ""
+msgstr "No se puede eliminar el único escritorio virtual"
 
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:28
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:27
@@ -1102,17 +1102,17 @@ msgstr[1] ""
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:40
 #, kde-format
 msgid "Unable to remove virtual desktop: %1"
-msgstr ""
+msgstr "No se puede eliminar el escritorio virtual: %1"
 
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:43
 #, kde-format
 msgid "Virtual desktop %1 (\"%2\") removed"
-msgstr ""
+msgstr "Escritorio virtual %1 («%2») eliminado"
 
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:55
 #, kde-format
 msgid "Remove Virtual Desktop"
-msgstr ""
+msgstr "Eliminar escritorio virtual"
 
 #: tools/virtualdesktop/removevirtualdesktoptool.cpp:72
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:79
@@ -1132,8 +1132,8 @@ msgstr[1] ""
 #, kde-format
 msgid "Number of virtual desktops set to %1"
 msgid_plural "Number of virtual desktops set to %1"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Número de escritorios virtuales definido a %1"
+msgstr[1] "Número de escritorios virtuales definido a %1"
 
 #: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:68
 #, kde-format
@@ -1143,7 +1143,7 @@ msgstr ""
 #: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:81
 #, kde-format
 msgid "Set Virtual Desktop Count"
-msgstr ""
+msgstr "Definir contador de escritorios virtuales"
 
 #: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:97
 #, kde-format
@@ -1153,12 +1153,12 @@ msgstr ""
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:35
 #, kde-format
 msgid "Virtual desktop %1 is already named \"%2\""
-msgstr ""
+msgstr "El escritorio virtual %1 ya tiene el nombre «%2»"
 
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:43
 #, kde-format
 msgid "Unable to rename virtual desktop: %1"
-msgstr ""
+msgstr "No se puede cambiar el nombre del escritorio virtual: %1"
 
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:46
 #, kde-format
@@ -1168,12 +1168,12 @@ msgstr ""
 #: tools/virtualdesktop/setvirtualdesktopnametool.cpp:58
 #, kde-format
 msgid "Set Virtual Desktop Name"
-msgstr ""
+msgstr "Definir nombre de escritorio virtual"
 
 #: tools/virtualdesktop/switchvirtualdesktoptool.cpp:33
 #, kde-format
 msgid "Virtual desktop %1 (%2) is already the current one"
-msgstr ""
+msgstr "El escritorio virtual %1 (%2) ya es el actual"
 
 #: tools/virtualdesktop/switchvirtualdesktoptool.cpp:41
 #, kde-format
@@ -1188,7 +1188,7 @@ msgstr ""
 #: tools/virtualdesktop/switchvirtualdesktoptool.cpp:56
 #, kde-format
 msgid "Switch Virtual Desktop"
-msgstr ""
+msgstr "Cambiar escritorio virtual"
 
 #: tools/virtualdesktop/virtualdesktopcounttool.cpp:23
 #, kde-format
@@ -1198,7 +1198,7 @@ msgstr ""
 #: tools/wallpaper/wallpapergettool.cpp:27
 #, kde-format
 msgid "Get Wallpaper"
-msgstr ""
+msgstr "Obtener fondo del escritorio"
 
 #: tools/wallpaper/wallpapergettool.cpp:52
 #, kde-format
@@ -1213,12 +1213,12 @@ msgstr ""
 #: tools/wallpaper/wallpaperlisttool.cpp:70
 #, kde-format
 msgid "List Wallpapers"
-msgstr ""
+msgstr "Listar fondos de escritorio"
 
 #: tools/wallpaper/wallpapersettool.cpp:26
 #, kde-format
 msgid "Set Wallpaper"
-msgstr ""
+msgstr "Definir fondo del escritorio"
 
 #: tools/wallpaper/wallpapersettool.cpp:47
 #, kde-format
@@ -1238,12 +1238,12 @@ msgstr ""
 #: tools/wallpaper/wallpapersettool.cpp:72
 #, kde-format
 msgid "Wallpaper of screen %1 set to %2"
-msgstr ""
+msgstr "Fondo de la pantalla %1 definido a %2"
 
 #: tools/windowmanager/showdesktoptool.cpp:24
 #, kde-format
 msgid "Show Desktop"
-msgstr ""
+msgstr "Mostrar escritorio"
 
 #: tools/windowmanager/showdesktoptool.cpp:40
 #, kde-format
@@ -1258,17 +1258,17 @@ msgstr ""
 #: tools/windowmanager/showdesktoptool.cpp:53
 #, kde-format
 msgid "Desktop shown"
-msgstr ""
+msgstr "Escritorio mostrado"
 
 #: tools/windowmanager/showdesktoptool.cpp:53
 #, kde-format
 msgid "Windows restored"
-msgstr ""
+msgstr "Ventanas restauradas"
 
 #: tools/windowmanager/windowactivatetool.cpp:23
 #, kde-format
 msgid "Activate Window"
-msgstr ""
+msgstr "Activar ventana"
 
 #: tools/windowmanager/windowactivatetool.cpp:38
 #: tools/windowmanager/windowclosetool.cpp:42
@@ -1302,12 +1302,12 @@ msgstr "No se ha podido iniciar «%1»: %2"
 #: tools/windowmanager/windowactivatetool.cpp:62
 #, kde-format
 msgid "Window \"%1\" activated"
-msgstr ""
+msgstr "Ventana «%1» activada"
 
 #: tools/windowmanager/windowclosetool.cpp:23
 #, kde-format
 msgid "Close Window"
-msgstr ""
+msgstr "Cerrar ventana"
 
 #: tools/windowmanager/windowclosetool.cpp:47
 #, fuzzy, kde-format
@@ -1334,15 +1334,14 @@ msgstr ""
 #: tools/windowmanager/windowgetinfotool.cpp:27
 #, kde-format
 msgid "Get Window Information"
-msgstr ""
+msgstr "Obtener información de la ventana"
 
 #: tools/windowmanager/windowgetinfotool.cpp:51
-#, fuzzy, kde-format
-#| msgid "Unable to create activity: %1"
+#, kde-format
 msgid "Unable to get window information: %1"
-msgstr "No se ha podido crear la actividad: %1"
+msgstr "No se ha podido obtener información de la ventana: %1"
 
 #: tools/windowmanager/windowlisttool.cpp:23
 #, kde-format
 msgid "List Windows"
-msgstr ""
+msgstr "Listar ventanas"
