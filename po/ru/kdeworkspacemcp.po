@@ -1,0 +1,1367 @@
+# Translation of kdeworkspacemcp into Russian.
+# This file is distributed under the same license as the workspace-mcp-server package.
+# Alexander Yavorsky <kekcuha@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdeworkspacemcp\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2027-01-02 01:03+0000\n"
+"PO-Revision-Date: 2026-12-27 07:52+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
+"Language-Team: Russian <kde-russian@lists.kde.ru>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Александр Яворский"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "kekcuha@gmail.com"
+
+#: apps/main.cpp:36 apps/main.cpp:38
+#, kde-format
+msgid "KDE Workspace MCP Server"
+msgstr "Сервер MCP рабочей среды KDE"
+
+#: apps/main.cpp:40
+#, fuzzy, kde-format
+#| msgid "Copyright © 2026 Laurent Montel"
+msgid "Copyright © 2026-2027 Laurent Montel"
+msgstr "© Laurent Montel, 2026"
+
+#: apps/main.cpp:41
+#, kde-format
+msgctxt "@info:credit"
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: apps/main.cpp:41
+#, kde-format
+msgid "Maintainer"
+msgstr "Сопровождающий"
+
+#: apps/main.cpp:106
+#, kde-format
+msgid "KDE Workspace MCP Server is already running."
+msgstr "Сервер MCP рабочей среды KDE уже запущен."
+
+#: common/plasmaapplyprocess.cpp:18
+#, kde-format
+msgid "Unable to find the \"%1\" program"
+msgstr "Не удалось найти программу «%1»"
+
+#: common/plasmaapplyprocess.cpp:31
+#, kde-format
+msgid "Unable to start \"%1\": %2"
+msgstr "Не удалось запустить «%1»: %2"
+
+#: common/plasmaapplyprocess.cpp:38
+#, kde-format
+msgid "\"%1\" failed: %2"
+msgstr "Ошибка «%1»: %2"
+
+#: common/toolutils.cpp:19
+#, kde-format
+msgid "ScreenSaver"
+msgstr "Хранитель экрана"
+
+#: common/toolutils.cpp:21
+#, kde-format
+msgid "Virtual Desktop"
+msgstr "Виртуальный рабочий стол"
+
+#: common/toolutils.cpp:23
+#, kde-format
+msgid "Activities"
+msgstr "Комнаты"
+
+#: common/toolutils.cpp:25
+#, kde-format
+msgid "Window Manager"
+msgstr "Диспетчер окон"
+
+#: common/toolutils.cpp:27
+#, kde-format
+msgid "Plasma"
+msgstr "Plasma"
+
+#: common/toolutils.cpp:29
+#, kde-format
+msgid "KWin Effects"
+msgstr "Эффекты KWin"
+
+#: common/toolutils.cpp:31
+#, kde-format
+msgid "Notifications"
+msgstr "Уведомления"
+
+#: common/toolutils.cpp:33
+#, kde-format
+msgid "Power Management"
+msgstr "Управление питанием"
+
+#: kdeworkspacemcpcommandlineparser.cpp:27
+#, kde-format
+msgctxt "@info:shell"
+msgid "Url where server listens."
+msgstr "URL, на котором ожидает подключений сервер."
+
+#: kdeworkspacemcpcommandlineparser.cpp:29
+#, kde-format
+msgctxt "@info:shell"
+msgid "List supported MCP tools and exit."
+msgstr "Показать список поддерживаемых инструментов MCP и выйти."
+
+#: kdeworkspacemcpcommandlineparser.cpp:32
+#, kde-format
+msgctxt "@info:shell"
+msgid "List supported MCP tools with their arguments and exit."
+msgstr ""
+"Показать список поддерживаемых инструментов MCP с их аргументами и выйти."
+
+#: kdeworkspacemcpcommandlineparser.cpp:36
+#, kde-format
+msgctxt "@info:shell"
+msgid "Show the description and arguments of the given MCP tool and exit."
+msgstr "Показать описание и аргументы указанного инструмента MCP и выйти."
+
+#: kdeworkspacemcpcommandlineparser.cpp:43
+#, kde-format
+msgctxt "@info:shell"
+msgid "Replace an existing instance."
+msgstr "Заменить существующий запущенный процесс."
+
+#: kdeworkspacemcpcommandlineparser.cpp:77
+#, kde-format
+msgid "List of Tools:"
+msgstr "Список инструментов:"
+
+#: kdeworkspacemcpprotocolmanager.cpp:92
+#, kde-format
+msgid "Manage the KDE workspace"
+msgstr "Управление рабочей средой KDE"
+
+#: tools/activities/activitiescreatetool.cpp:23
+#, kde-format
+msgid "Create Activity"
+msgstr "Создание комнаты"
+
+#: tools/activities/activitiescreatetool.cpp:40
+#: tools/activities/activitiessetnametool.cpp:70
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:87
+#, kde-format
+msgid "Argument name must be a non-empty string of at most %1 characters"
+msgstr "Аргумент name должен быть непустой строкой длиной не более %1 символов"
+
+#: tools/activities/activitiescreatetool.cpp:50
+#, kde-format
+msgid "Unable to create activity: %1"
+msgstr "Не удалось создать комнату: %1"
+
+#: tools/activities/activitiescreatetool.cpp:54
+#, kde-format
+msgid "Activity \"%1\" could not be created"
+msgstr "Не удалось создать комнату «%1»"
+
+#: tools/activities/activitiescreatetool.cpp:57
+#, kde-format
+msgid "Activity \"%1\" created (id: %2)"
+msgstr "Комната «%1» создана (идентификатор: %2)"
+
+#: tools/activities/activitiesdbus.cpp:58
+#, kde-format
+msgid "running"
+msgstr "запущена"
+
+#: tools/activities/activitiesdbus.cpp:60
+#, kde-format
+msgid "starting"
+msgstr "запускается"
+
+#: tools/activities/activitiesdbus.cpp:62
+#, kde-format
+msgid "stopped"
+msgstr "остановлена"
+
+#: tools/activities/activitiesdbus.cpp:64
+#, kde-format
+msgid "stopping"
+msgstr "останавливается"
+
+#: tools/activities/activitiesdbus.cpp:66
+#, kde-format
+msgid "invalid"
+msgstr "недопустимое состояние"
+
+#: tools/activities/activitiesdbus.cpp:83
+#, kde-format
+msgid "Several activities are named \"%1\": use the activity id"
+msgstr "Несколько комнат называются «%1»: укажите идентификатор комнаты"
+
+#: tools/activities/activitiesdbus.cpp:90
+#, kde-format
+msgid "No activity named \"%1\""
+msgstr "Нет комнаты с названием «%1»"
+
+#: tools/activities/activitieslisttool.cpp:24
+#: tools/activities/activitiesremovetool.cpp:64
+#: tools/activities/activitiessetdescriptiontool.cpp:85
+#: tools/activities/activitiessetnametool.cpp:79
+#: tools/activities/activitiesswitchtool.cpp:70
+#, kde-format
+msgid "Unable to list activities: %1"
+msgstr "Не удалось получить список комнат: %1"
+
+#: tools/activities/activitieslisttool.cpp:53
+#, kde-format
+msgid "List Activities"
+msgstr "Список комнат"
+
+#: tools/activities/activitieslisttool.cpp:68
+#, kde-format
+msgid "Unable to query the current activity: %1"
+msgstr "Не удалось определить текущую комнату: %1"
+
+#: tools/activities/activitiesnexttool.cpp:23
+#, kde-format
+msgid "Next Activity"
+msgstr "Следующая комната"
+
+#: tools/activities/activitiesnexttool.cpp:38
+#, kde-format
+msgid "Unable to switch to the next activity: %1"
+msgstr "Не удалось перейти в следующую комнату: %1"
+
+#: tools/activities/activitiesnexttool.cpp:42
+#, kde-format
+msgid "Unable to switch to the next activity"
+msgstr "Не удалось перейти в следующую комнату"
+
+#: tools/activities/activitiesnexttool.cpp:45
+#, kde-format
+msgid "Switched to the next activity"
+msgstr "Выполнен переход в следующую комнату"
+
+#: tools/activities/activitiesprevioustool.cpp:23
+#, kde-format
+msgid "Previous Activity"
+msgstr "Предыдущая комната"
+
+#: tools/activities/activitiesprevioustool.cpp:38
+#, kde-format
+msgid "Unable to switch to the previous activity: %1"
+msgstr "Не удалось перейти в предыдущую комнату: %1"
+
+#: tools/activities/activitiesprevioustool.cpp:42
+#, kde-format
+msgid "Unable to switch to the previous activity"
+msgstr "Не удалось перейти в предыдущую комнату"
+
+#: tools/activities/activitiesprevioustool.cpp:45
+#, kde-format
+msgid "Switched to the previous activity"
+msgstr "Выполнен переход в предыдущую комнату"
+
+#: tools/activities/activitiesremovetool.cpp:23
+#, kde-format
+msgid "Unable to remove activity: %1"
+msgstr "Не удалось удалить комнату: %1"
+
+#: tools/activities/activitiesremovetool.cpp:26
+#, kde-format
+msgid "Activity \"%1\" removed"
+msgstr "Комната «%1» удалена"
+
+#: tools/activities/activitiesremovetool.cpp:38
+#, kde-format
+msgid "Remove Activity"
+msgstr "Удаление комнаты"
+
+#: tools/activities/activitiesremovetool.cpp:55
+#: tools/activities/activitiessetdescriptiontool.cpp:70
+#: tools/activities/activitiessetnametool.cpp:64
+#: tools/activities/activitiesswitchtool.cpp:61
+#, kde-format
+msgid "Argument activity must be a non-empty string"
+msgstr "Аргумент activity должен быть непустой строкой"
+
+#: tools/activities/activitiesremovetool.cpp:74
+#, kde-format
+msgid "Activity \"%1\" is the last one and cannot be removed"
+msgstr "Комната «%1» — последняя, её нельзя удалить"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:22
+#, kde-format
+msgid "Activity \"%1\" already has this description"
+msgstr "У комнаты «%1» уже такое описание"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:29
+#, kde-format
+msgid "Unable to set activity description: %1"
+msgstr "Не удалось задать описание комнаты: %1"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:33
+#, kde-format
+msgid "Description of activity \"%1\" cleared"
+msgstr "Описание комнаты «%1» удалено"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:35
+#, kde-format
+msgid "Description of activity \"%1\" set to \"%2\""
+msgstr "Описание комнаты «%1» изменено на «%2»"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:48
+#, kde-format
+msgid "Set Activity Description"
+msgstr "Описание комнаты"
+
+#: tools/activities/activitiessetdescriptiontool.cpp:76
+#, kde-format
+msgid "Argument description must be a string of at most %1 characters"
+msgstr "Аргумент description должен быть строкой длиной не более %1 символов"
+
+#: tools/activities/activitiessetnametool.cpp:20
+#, kde-format
+msgid "Activity is already named \"%1\""
+msgstr "Комната уже называется «%1»"
+
+#: tools/activities/activitiessetnametool.cpp:27
+#, kde-format
+msgid "Unable to rename activity: %1"
+msgstr "Не удалось переименовать комнату: %1"
+
+#: tools/activities/activitiessetnametool.cpp:30
+#, kde-format
+msgid "Activity \"%1\" renamed to \"%2\""
+msgstr "Комната «%1» переименована в «%2»"
+
+#: tools/activities/activitiessetnametool.cpp:42
+#, kde-format
+msgid "Set Activity Name"
+msgstr "Переименование комнаты"
+
+#: tools/activities/activitiesswitchtool.cpp:25
+#, kde-format
+msgid "Unable to switch activity: %1"
+msgstr "Не удалось сменить комнату: %1"
+
+#: tools/activities/activitiesswitchtool.cpp:29
+#, kde-format
+msgid "Activity \"%1\" could not be made the current one"
+msgstr "Не удалось сделать комнату «%1» текущей"
+
+#: tools/activities/activitiesswitchtool.cpp:32
+#, kde-format
+msgid "Switched to activity \"%1\""
+msgstr "Выполнен переход в комнату «%1»"
+
+#: tools/activities/activitiesswitchtool.cpp:44
+#, kde-format
+msgid "Switch Activity"
+msgstr "Смена комнаты"
+
+#: tools/colorscheme/colorschemegetthemestool.cpp:23
+#, kde-format
+msgid "List Color Schemes"
+msgstr "Список цветовых схем"
+
+#: tools/colorscheme/colorschemegetthemestool.cpp:34
+#, kde-format
+msgid "Unable to find the \"plasma-apply-colorscheme\" program"
+msgstr "Не удалось найти программу «plasma-apply-colorscheme»"
+
+#: tools/colorscheme/colorschemegetthemestool.cpp:47
+#, kde-format
+msgid "Unable to start \"plasma-apply-colorscheme\": %1"
+msgstr "Не удалось запустить «plasma-apply-colorscheme»: %1"
+
+#: tools/colorscheme/colorschemegetthemestool.cpp:53
+#, kde-format
+msgid "Unable to list color schemes: %1"
+msgstr "Не удалось получить список цветовых схем: %1"
+
+#: tools/colorscheme/colorschemesetthemetool.cpp:21
+#, kde-format
+msgid "Set Color Scheme"
+msgstr "Смена цветовой схемы"
+
+#: tools/colorscheme/colorschemesetthemetool.cpp:38
+#: tools/cursortheme/cursorthemesetthemetool.cpp:38
+#: tools/desktoptheme/desktopthemesetthemetool.cpp:38
+#, kde-format
+msgid "Argument name must be a non-empty string"
+msgstr "Аргумент name должен быть непустой строкой"
+
+#: tools/cursortheme/cursorthemegetthemestool.cpp:23
+#, kde-format
+msgid "List Cursor Themes"
+msgstr "Список тем курсоров"
+
+#: tools/cursortheme/cursorthemegetthemestool.cpp:34
+#, kde-format
+msgid "Unable to find the \"plasma-apply-cursortheme\" program"
+msgstr "Не удалось найти программу «plasma-apply-cursortheme»"
+
+#: tools/cursortheme/cursorthemegetthemestool.cpp:47
+#, kde-format
+msgid "Unable to start \"plasma-apply-cursortheme\": %1"
+msgstr "Не удалось запустить «plasma-apply-cursortheme»: %1"
+
+#: tools/cursortheme/cursorthemegetthemestool.cpp:53
+#, kde-format
+msgid "Unable to list cursor themes: %1"
+msgstr "Не удалось получить список тем курсоров: %1"
+
+#: tools/cursortheme/cursorthemesetthemetool.cpp:21
+#, kde-format
+msgid "Set Cursor Theme"
+msgstr "Смена темы курсоров"
+
+#: tools/desktoptheme/desktopthemegetthemestool.cpp:23
+#, kde-format
+msgid "List Desktop Themes"
+msgstr "Список оформлений рабочего стола"
+
+#: tools/desktoptheme/desktopthemegetthemestool.cpp:34
+#, kde-format
+msgid "Unable to find the \"plasma-apply-desktoptheme\" program"
+msgstr "Не удалось найти программу «plasma-apply-desktoptheme»"
+
+#: tools/desktoptheme/desktopthemegetthemestool.cpp:47
+#, kde-format
+msgid "Unable to start \"plasma-apply-desktoptheme\": %1"
+msgstr "Не удалось запустить «plasma-apply-desktoptheme»: %1"
+
+#: tools/desktoptheme/desktopthemegetthemestool.cpp:53
+#, kde-format
+msgid "Unable to list desktop themes: %1"
+msgstr "Не удалось получить список оформлений рабочего стола: %1"
+
+#: tools/desktoptheme/desktopthemesetthemetool.cpp:21
+#, kde-format
+msgid "Set Desktop Theme"
+msgstr "Смена оформления рабочего стола"
+
+#: tools/klipper/klipperclearhistorytool.cpp:23
+#, kde-format
+msgid "Clear Clipboard History"
+msgstr "Очистка журнала буфера обмена"
+
+#: tools/klipper/klipperclearhistorytool.cpp:38
+#, kde-format
+msgid "Unable to call Klipper clearClipboardHistory: %1"
+msgstr "Не удалось вызвать метод clearClipboardHistory службы Klipper: %1"
+
+#: tools/klipper/klipperclearhistorytool.cpp:41
+#, kde-format
+msgid "Clipboard history cleared"
+msgstr "Журнал буфера обмена очищен"
+
+#: tools/klipper/klippergetcontentstool.cpp:23
+#, kde-format
+msgid "Get Clipboard Contents"
+msgstr "Содержимое буфера обмена"
+
+#: tools/klipper/klippergetcontentstool.cpp:38
+#, kde-format
+msgid "Unable to call Klipper getClipboardContents: %1"
+msgstr "Не удалось вызвать метод getClipboardContents службы Klipper: %1"
+
+#: tools/klipper/klippergethistorytool.cpp:25
+#, kde-format
+msgid "Get Clipboard History"
+msgstr "Журнал буфера обмена"
+
+#: tools/klipper/klippergethistorytool.cpp:40
+#, kde-format
+msgid "Unable to call Klipper getClipboardHistoryMenu: %1"
+msgstr "Не удалось вызвать метод getClipboardHistoryMenu службы Klipper: %1"
+
+#: tools/klipper/klippersetcontentstool.cpp:24
+#, kde-format
+msgid "Set Clipboard Contents"
+msgstr "Изменение содержимого буфера обмена"
+
+#: tools/klipper/klippersetcontentstool.cpp:38
+#, kde-format
+msgid "Argument text must be a string"
+msgstr "Аргумент text должен быть строкой"
+
+#: tools/klipper/klippersetcontentstool.cpp:47
+#, kde-format
+msgid "Unable to call Klipper setClipboardContents: %1"
+msgstr "Не удалось вызвать метод setClipboardContents службы Klipper: %1"
+
+#: tools/klipper/klippersetcontentstool.cpp:50
+#, kde-format
+msgid "Clipboard contents set"
+msgstr "Содержимое буфера обмена изменено"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:24
+#, kde-format
+msgid "Is KWin Effect Loaded"
+msgstr "Загружен ли эффект KWin"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:40
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:40
+#: tools/kwineffects/kwineffectsloadtool.cpp:40
+#: tools/kwineffects/kwineffectstoggletool.cpp:40
+#: tools/kwineffects/kwineffectsunloadtool.cpp:40
+#, kde-format
+msgid "Argument effect must be a non-empty string of at most %1 characters"
+msgstr ""
+"Аргумент effect должен быть непустой строкой длиной не более %1 символов"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:50
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:50
+#, kde-format
+msgid "Unable to query KWin effect \"%1\": %2"
+msgstr "Не удалось получить сведения об эффекте KWin «%1»: %2"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" is loaded"
+msgstr "Эффект KWin «%1» загружен"
+
+#: tools/kwineffects/kwineffectsisloadedtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" is not loaded"
+msgstr "Эффект KWin «%1» не загружен"
+
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:24
+#, kde-format
+msgid "Is KWin Effect Supported"
+msgstr "Поддерживается ли эффект KWin"
+
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" is supported"
+msgstr "Эффект KWin «%1» поддерживается"
+
+#: tools/kwineffects/kwineffectsissupportedtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" is not supported"
+msgstr "Эффект KWin «%1» не поддерживается"
+
+#: tools/kwineffects/kwineffectslisttool.cpp:24
+#, kde-format
+msgid "List KWin Effects"
+msgstr "Список эффектов KWin"
+
+#: tools/kwineffects/kwineffectslisttool.cpp:39
+#, kde-format
+msgid "Unable to list KWin effects: %1"
+msgstr "Не удалось получить список эффектов KWin: %1"
+
+#: tools/kwineffects/kwineffectsloadtool.cpp:24
+#, kde-format
+msgid "Load KWin Effect"
+msgstr "Загрузка эффекта KWin"
+
+#: tools/kwineffects/kwineffectsloadtool.cpp:50
+#, kde-format
+msgid "Unable to load KWin effect \"%1\": %2"
+msgstr "Не удалось загрузить эффект KWin «%1»: %2"
+
+#: tools/kwineffects/kwineffectsloadtool.cpp:54
+#, kde-format
+msgid ""
+"KWin effect \"%1\" could not be loaded (unknown, unsupported or already "
+"loaded)"
+msgstr ""
+"Не удалось загрузить эффект KWin «%1» (он неизвестен, не поддерживается или "
+"уже загружен)"
+
+#: tools/kwineffects/kwineffectsloadtool.cpp:57
+#, kde-format
+msgid "KWin effect \"%1\" loaded"
+msgstr "Эффект KWin «%1» загружен"
+
+#: tools/kwineffects/kwineffectstoggletool.cpp:24
+#, kde-format
+msgid "Toggle KWin Effect"
+msgstr "Переключение эффекта KWin"
+
+#: tools/kwineffects/kwineffectstoggletool.cpp:50
+#, kde-format
+msgid "Unable to toggle KWin effect \"%1\": %2"
+msgstr "Не удалось переключить эффект KWin «%1»: %2"
+
+#: tools/kwineffects/kwineffectstoggletool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" toggled"
+msgstr "Эффект KWin «%1» переключён"
+
+#: tools/kwineffects/kwineffectsunloadtool.cpp:24
+#, kde-format
+msgid "Unload KWin Effect"
+msgstr "Выгрузка эффекта KWin"
+
+#: tools/kwineffects/kwineffectsunloadtool.cpp:50
+#, kde-format
+msgid "Unable to unload KWin effect \"%1\": %2"
+msgstr "Не удалось выгрузить эффект KWin «%1»: %2"
+
+#: tools/kwineffects/kwineffectsunloadtool.cpp:53
+#, kde-format
+msgid "KWin effect \"%1\" unloaded"
+msgstr "Эффект KWin «%1» выгружен"
+
+#: tools/notifications/notificationsgetinhibitedtool.cpp:24
+#, kde-format
+msgid "Notifications Get Do Not Disturb"
+msgstr "Состояние режима «Не беспокоить»"
+
+#: tools/notifications/notificationsgetinhibitedtool.cpp:39
+#, kde-format
+msgid "Unable to query notifications Inhibited: %1"
+msgstr "Не удалось получить свойство Inhibited службы уведомлений: %1"
+
+#: tools/notifications/notificationsgetinhibitedtool.cpp:42
+#, kde-format
+msgid "Do not disturb is enabled"
+msgstr "Режим «Не беспокоить» включён"
+
+#: tools/notifications/notificationsgetinhibitedtool.cpp:42
+#, kde-format
+msgid "Do not disturb is disabled"
+msgstr "Режим «Не беспокоить» отключён"
+
+#: tools/notifications/notificationsinhibittool.cpp:28
+#, kde-format
+msgid "Notifications Enable Do Not Disturb"
+msgstr "Включение режима «Не беспокоить»"
+
+#: tools/notifications/notificationsinhibittool.cpp:47
+#, kde-format
+msgid "Argument reason must be a string of at most %1 characters"
+msgstr "Аргумент reason должен быть строкой длиной не более %1 символов"
+
+#: tools/notifications/notificationsinhibittool.cpp:57
+#, kde-format
+msgid "Unable to call notifications Inhibit: %1"
+msgstr "Не удалось вызвать метод Inhibit службы уведомлений: %1"
+
+#: tools/notifications/notificationsinhibittool.cpp:60
+#, kde-format
+msgid "Do not disturb enabled, cookie: %1"
+msgstr "Режим «Не беспокоить» включён, идентификатор запроса: %1"
+
+#: tools/notifications/notificationsuninhibittool.cpp:24
+#, kde-format
+msgid "Notifications Release Do Not Disturb"
+msgstr "Отмена запроса режима «Не беспокоить»"
+
+#: tools/notifications/notificationsuninhibittool.cpp:40
+#, kde-format
+msgid ""
+"Argument cookie must be a positive integer returned by notifications_inhibit"
+msgstr ""
+"Аргумент cookie должен быть положительным целым числом, которое вернул "
+"инструмент notifications_inhibit"
+
+#: tools/notifications/notificationsuninhibittool.cpp:48
+#, kde-format
+msgid "Unable to call notifications UnInhibit: %1"
+msgstr "Не удалось вызвать метод UnInhibit службы уведомлений: %1"
+
+#: tools/notifications/notificationsuninhibittool.cpp:51
+#, kde-format
+msgid "Do not disturb inhibition released"
+msgstr "Запрос режима «Не беспокоить» отменён"
+
+#: tools/plasma/plasmashellgeteditmodetool.cpp:24
+#, kde-format
+msgid "Plasma Get Edit Mode"
+msgstr "Состояние режима редактирования Plasma"
+
+#: tools/plasma/plasmashellgeteditmodetool.cpp:39
+#, kde-format
+msgid "Unable to query Plasma edit mode: %1"
+msgstr "Не удалось определить состояние режима редактирования Plasma: %1"
+
+#: tools/plasma/plasmashellgeteditmodetool.cpp:42
+#, kde-format
+msgid "Edit mode is enabled"
+msgstr "Режим редактирования включён"
+
+#: tools/plasma/plasmashellgeteditmodetool.cpp:42
+#, kde-format
+msgid "Edit mode is disabled"
+msgstr "Режим редактирования отключён"
+
+#: tools/plasma/plasmashellimmutabletool.cpp:23
+#, kde-format
+msgid "Plasma Get Immutable"
+msgstr "Состояние блокировки изменений Plasma"
+
+#: tools/plasma/plasmashellimmutabletool.cpp:38
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:88
+#, kde-format
+msgid "Unable to query Plasma immutable: %1"
+msgstr "Не удалось определить, заблокированы ли изменения Plasma: %1"
+
+#: tools/plasma/plasmashellimmutabletool.cpp:41
+#, kde-format
+msgid "Plasma is immutable"
+msgstr "Изменения Plasma заблокированы"
+
+#: tools/plasma/plasmashellimmutabletool.cpp:41
+#, kde-format
+msgid "Plasma is not immutable"
+msgstr "Изменения Plasma не заблокированы"
+
+#: tools/plasma/plasmashelltoggleactivitymanagertool.cpp:23
+#, kde-format
+msgid "Plasma Toggle Activity Manager"
+msgstr "Показ и скрытие диспетчера комнат Plasma"
+
+#: tools/plasma/plasmashelltoggleactivitymanagertool.cpp:38
+#, kde-format
+msgid "Unable to toggle the Plasma activity manager: %1"
+msgstr "Не удалось показать или скрыть диспетчер комнат Plasma: %1"
+
+#: tools/plasma/plasmashelltoggleactivitymanagertool.cpp:41
+#, kde-format
+msgid "Plasma activity manager toggled"
+msgstr "Показ диспетчера комнат Plasma переключён"
+
+#: tools/plasma/plasmashelltoggledashboardtool.cpp:23
+#, kde-format
+msgid "Plasma Toggle Dashboard"
+msgstr "Показ и скрытие виджетов Plasma поверх окон"
+
+#: tools/plasma/plasmashelltoggledashboardtool.cpp:38
+#, kde-format
+msgid "Unable to toggle the Plasma dashboard: %1"
+msgstr "Не удалось показать или скрыть виджеты Plasma поверх окон: %1"
+
+#: tools/plasma/plasmashelltoggledashboardtool.cpp:41
+#, kde-format
+msgid "Plasma dashboard toggled"
+msgstr "Показ виджетов Plasma поверх окон переключён"
+
+#: tools/plasma/plasmashelltogglewidgetexplorertool.cpp:23
+#, kde-format
+msgid "Plasma Toggle Widget Explorer"
+msgstr "Показ и скрытие проводника виджетов Plasma"
+
+#: tools/plasma/plasmashelltogglewidgetexplorertool.cpp:38
+#, kde-format
+msgid "Unable to toggle the Plasma widget explorer: %1"
+msgstr "Не удалось показать или скрыть проводник виджетов Plasma: %1"
+
+#: tools/plasma/plasmashelltogglewidgetexplorertool.cpp:41
+#, kde-format
+msgid "Plasma widget explorer toggled"
+msgstr "Показ проводника виджетов Plasma переключён"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:46
+#, kde-format
+msgid "Add Plasma Desktop Widget"
+msgstr "Добавление виджета на рабочий стол Plasma"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:68
+#, kde-format
+msgid "Argument plugin must be a non-empty string"
+msgstr "Аргумент plugin должен быть непустой строкой"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:72
+#, kde-format
+msgid "Plasma widget %1 is not installed"
+msgstr "Виджет Plasma %1 не установлен"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:78
+#: tools/wallpaper/wallpapergettool.cpp:43
+#: tools/wallpaper/wallpapersettool.cpp:58
+#, kde-format
+msgid "Argument screen must be an integer between 0 and %1"
+msgstr "Аргумент screen должен быть целым числом от 0 до %1"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:92
+#, kde-format
+msgid "Plasma is immutable (widgets are locked): unable to add widget %1"
+msgstr ""
+"Изменения Plasma заблокированы (виджеты закреплены), поэтому виджет %1 "
+"нельзя добавить"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:101
+#, kde-format
+msgid "Unable to add Plasma widget %1: %2"
+msgstr "Не удалось добавить виджет Plasma %1: %2"
+
+#: tools/plasmawidget/plasmawidgetaddtool.cpp:104
+#, kde-format
+msgid "Plasma widget %1 added to the desktop of screen %2"
+msgstr "Виджет Plasma %1 добавлен на рабочий стол экрана %2"
+
+#: tools/plasmawidget/plasmawidgetlistavailabletool.cpp:21
+#, kde-format
+msgid "List Available Plasma Widgets"
+msgstr "Список доступных виджетов Plasma"
+
+#: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:24
+#, kde-format
+msgid "Get Battery Remaining Time"
+msgstr "Оставшееся время работы от аккумулятора"
+
+#: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:39
+#, kde-format
+msgid "Unable to call power management smoothedBatteryRemainingTime: %1"
+msgstr ""
+"Не удалось вызвать метод smoothedBatteryRemainingTime службы управления "
+"питанием: %1"
+
+#: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:45
+#, kde-format
+msgid ""
+"No battery remaining time estimate (running on AC power, battery charging or "
+"no battery)"
+msgstr ""
+"Нет оценки оставшегося времени работы (питание от сети, зарядка аккумулятора "
+"или аккумулятора нет)"
+
+#: tools/powermanagement/powermanagementbatteryremainingtimetool.cpp:48
+#, kde-format
+msgid "Battery remaining time: %1 (%2 seconds)"
+msgstr "Оставшееся время работы от аккумулятора: %1 (%2 с)"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:22
+#, kde-format
+msgid "Get Battery Charge Thresholds"
+msgstr "Пороги зарядки аккумулятора"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:40
+#, kde-format
+msgid "Unable to query battery charge thresholds: %1"
+msgstr "Не удалось получить пороги зарядки аккумулятора: %1"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:46
+#, kde-format
+msgid "Charge start threshold: %1%"
+msgstr "Порог начала зарядки: %1 %"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:47
+#, kde-format
+msgid "Charge stop threshold: %1%"
+msgstr "Порог окончания зарядки: %1 %"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:48
+#, kde-format
+msgid "Battery conservation mode: enabled"
+msgstr "Режим сбережения аккумулятора: включён"
+
+#: tools/powermanagement/powermanagementchargethresholdstool.cpp:48
+#, kde-format
+msgid "Battery conservation mode: disabled"
+msgstr "Режим сбережения аккумулятора: отключён"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:21
+#, kde-format
+msgid "Get Screen Brightness"
+msgstr "Яркость экрана"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:32
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:103
+#, kde-format
+msgid "Unable to query screen brightness: %1"
+msgstr "Не удалось определить яркость экрана: %1"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:36
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:39
+#, kde-format
+msgid "No display supports brightness control"
+msgstr "Ни один экран не поддерживает управление яркостью"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:42
+#, kde-format
+msgid "%1: %2 (built-in), brightness %3%"
+msgstr "%1: %2 (встроенный), яркость %3 %"
+
+#: tools/powermanagement/powermanagementgetscreenbrightnesstool.cpp:43
+#, kde-format
+msgid "%1: %2 (external), brightness %3%"
+msgstr "%1: %2 (внешний), яркость %3 %"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:22
+#, kde-format
+msgid "Get Lid State"
+msgstr "Состояние крышки ноутбука"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:38
+#, kde-format
+msgid "Unable to query lid state: %1"
+msgstr "Не удалось определить состояние крышки ноутбука: %1"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:43
+#, kde-format
+msgid "No lid present"
+msgstr "Крышки ноутбука нет"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:46
+#, kde-format
+msgid "Lid is closed"
+msgstr "Крышка ноутбука закрыта"
+
+#: tools/powermanagement/powermanagementlidstatetool.cpp:46
+#, kde-format
+msgid "Lid is open"
+msgstr "Крышка ноутбука открыта"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:34
+#, kde-format
+msgid "Display \"%1\" not found or does not support brightness control"
+msgstr "Экран «%1» не найден или не поддерживает управление яркостью"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:54
+#, kde-format
+msgid "Unable to set screen brightness: %1"
+msgstr "Не удалось изменить яркость экрана: %1"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:58
+#, kde-format
+msgid "Brightness of %1 set to %2%"
+msgstr "Яркость %1 изменена на %2 %"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:70
+#, kde-format
+msgid "Set Screen Brightness"
+msgstr "Изменение яркости экрана"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:90
+#, kde-format
+msgid "Argument brightness must be an integer between 0 and 100"
+msgstr "Аргумент brightness должен быть целым числом от 0 до 100"
+
+#: tools/powermanagement/powermanagementsetscreenbrightnesstool.cpp:95
+#, kde-format
+msgid "Argument display must be a string"
+msgstr "Аргумент display должен быть строкой"
+
+#: tools/screensaver/locktool.cpp:22
+#, kde-format
+msgid "Lock Screen"
+msgstr "Блокировка экрана"
+
+#: tools/screensaver/locktool.cpp:36
+#, kde-format
+msgid "Unable to lock the screen: %1"
+msgstr "Не удалось заблокировать экран: %1"
+
+#: tools/screensaver/locktool.cpp:39
+#, kde-format
+msgid "Screen locked"
+msgstr "Экран заблокирован"
+
+#: tools/screensaver/screensavergetactivetool.cpp:23
+#, kde-format
+msgid "Screen Saver Get Active"
+msgstr "Состояние хранителя экрана"
+
+#: tools/screensaver/screensavergetactivetool.cpp:38
+#, kde-format
+msgid "Unable to query Screen Saver GetActive: %1"
+msgstr "Не удалось вызвать метод GetActive хранителя экрана: %1"
+
+#: tools/screensaver/screensavergetactivetool.cpp:41
+#, kde-format
+msgid "Screen saver is active"
+msgstr "Хранитель экрана активен"
+
+#: tools/screensaver/screensavergetactivetool.cpp:41
+#, kde-format
+msgid "Screen saver is inactive"
+msgstr "Хранитель экрана неактивен"
+
+#: tools/screensaver/screensaversetactivetool.cpp:24
+#, kde-format
+msgid "Screen Saver Set Active"
+msgstr "Включение хранителя экрана"
+
+#: tools/screensaver/screensaversetactivetool.cpp:41
+#, kde-format
+msgid "Argument active must be a boolean"
+msgstr "Аргумент active должен быть логическим значением"
+
+#: tools/screensaver/screensaversetactivetool.cpp:50
+#, kde-format
+msgid "Unable to call Screen Saver SetActive: %1"
+msgstr "Не удалось вызвать метод SetActive хранителя экрана: %1"
+
+#: tools/screensaver/screensaversetactivetool.cpp:53
+#, kde-format
+msgid "Screen saver activated"
+msgstr "Хранитель экрана включён"
+
+#: tools/screensaver/screensaversetactivetool.cpp:53
+#, kde-format
+msgid "Screen saver state was not changed"
+msgstr "Состояние хранителя экрана не изменилось"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:25
+#, kde-format
+msgid ""
+"Unable to create a virtual desktop: the maximum of %1 virtual desktops is "
+"reached"
+msgstr ""
+"Не удалось создать виртуальный рабочий стол: достигнуто максимальное число "
+"виртуальных рабочих столов (%1)"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:31
+#, kde-format
+msgid "Invalid position %1: it must be between 1 and %2"
+msgstr "Недопустимая позиция %1: она должна быть от 1 до %2"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:34
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:53
+#, kde-format
+msgid "Desktop %1"
+msgstr "Рабочий стол %1"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:40
+#, kde-format
+msgid "Unable to create virtual desktop: %1"
+msgstr "Не удалось создать виртуальный рабочий стол: %1"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:43
+#, kde-format
+msgid "Virtual desktop \"%1\" created at position %2"
+msgstr "Виртуальный рабочий стол «%1» создан в позиции %2"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:55
+#, kde-format
+msgid "Create Virtual Desktop"
+msgstr "Создание виртуального рабочего стола"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:80
+#, kde-format
+msgid "Argument name must be a string of at most %1 characters"
+msgstr "Аргумент name должен быть строкой длиной не более %1 символов"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:89
+#, kde-format
+msgid "Argument position must be an integer between 1 and %1"
+msgstr "Аргумент position должен быть целым числом от 1 до %1"
+
+#: tools/virtualdesktop/createvirtualdesktoptool.cpp:101
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:83
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:108
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:97
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:84
+#: tools/virtualdesktop/virtualdesktopcounttool.cpp:38
+#: tools/windowmanager/windowgetinfotool.cpp:64
+#, kde-format
+msgid "Unable to query KWin virtual desktops: %1"
+msgstr "Не удалось получить список виртуальных рабочих столов KWin: %1"
+
+#: tools/virtualdesktop/nextvirtualdesktoptool.cpp:23
+#, kde-format
+msgid "Next Virtual Desktop"
+msgstr "Следующий виртуальный рабочий стол"
+
+#: tools/virtualdesktop/nextvirtualdesktoptool.cpp:38
+#, kde-format
+msgid "Unable to switch to the next virtual desktop: %1"
+msgstr "Не удалось перейти на следующий виртуальный рабочий стол: %1"
+
+#: tools/virtualdesktop/nextvirtualdesktoptool.cpp:41
+#, kde-format
+msgid "Switched to the next virtual desktop"
+msgstr "Выполнен переход на следующий виртуальный рабочий стол"
+
+#: tools/virtualdesktop/previousvirtualdesktoptool.cpp:23
+#, kde-format
+msgid "Previous Virtual Desktop"
+msgstr "Предыдущий виртуальный рабочий стол"
+
+#: tools/virtualdesktop/previousvirtualdesktoptool.cpp:38
+#, kde-format
+msgid "Unable to switch to the previous virtual desktop: %1"
+msgstr "Не удалось перейти на предыдущий виртуальный рабочий стол: %1"
+
+#: tools/virtualdesktop/previousvirtualdesktoptool.cpp:41
+#, kde-format
+msgid "Switched to the previous virtual desktop"
+msgstr "Выполнен переход на предыдущий виртуальный рабочий стол"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:22
+#, kde-format
+msgid "Unable to remove the only virtual desktop"
+msgstr "Нельзя удалить единственный виртуальный рабочий стол"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:28
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:27
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:24
+#, kde-format
+msgid "Invalid desktop %2: there is only %1 virtual desktop"
+msgid_plural "Invalid desktop %2: there are only %1 virtual desktops"
+msgstr[0] ""
+"Недопустимый рабочий стол %2: имеется только %1 виртуальный рабочий стол"
+msgstr[1] ""
+"Недопустимый рабочий стол %2: имеется только %1 виртуальных рабочих стола"
+msgstr[2] ""
+"Недопустимый рабочий стол %2: имеется только %1 виртуальных рабочих столов"
+msgstr[3] ""
+"Недопустимый рабочий стол %2: имеется только один виртуальный рабочий стол"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:40
+#, kde-format
+msgid "Unable to remove virtual desktop: %1"
+msgstr "Не удалось удалить виртуальный рабочий стол: %1"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:43
+#, kde-format
+msgid "Virtual desktop %1 (\"%2\") removed"
+msgstr "Виртуальный рабочий стол %1 («%2») удалён"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:55
+#, kde-format
+msgid "Remove Virtual Desktop"
+msgstr "Удаление виртуального рабочего стола"
+
+#: tools/virtualdesktop/removevirtualdesktoptool.cpp:72
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:79
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:73
+#, kde-format
+msgid "Argument desktop must be an integer between 1 and %1"
+msgstr "Аргумент desktop должен быть целым числом от 1 до %1"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:46
+#, kde-format
+msgid "There is already %1 virtual desktop"
+msgid_plural "There are already %1 virtual desktops"
+msgstr[0] "Уже имеется %1 виртуальный рабочий стол"
+msgstr[1] "Уже имеется %1 виртуальных рабочих стола"
+msgstr[2] "Уже имеется %1 виртуальных рабочих столов"
+msgstr[3] "Уже имеется один виртуальный рабочий стол"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:66
+#, kde-format
+msgid "Number of virtual desktops set to %1"
+msgid_plural "Number of virtual desktops set to %1"
+msgstr[0] "Число виртуальных рабочих столов теперь равно %1"
+msgstr[1] "Число виртуальных рабочих столов теперь равно %1"
+msgstr[2] "Число виртуальных рабочих столов теперь равно %1"
+msgstr[3] "Число виртуальных рабочих столов теперь равно %1"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:68
+#, kde-format
+msgid "Unable to change the number of virtual desktops: %1"
+msgstr "Не удалось изменить число виртуальных рабочих столов: %1"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:81
+#, kde-format
+msgid "Set Virtual Desktop Count"
+msgstr "Изменение числа виртуальных рабочих столов"
+
+#: tools/virtualdesktop/setvirtualdesktopcounttool.cpp:97
+#, kde-format
+msgid "Argument count must be an integer between 1 and %1"
+msgstr "Аргумент count должен быть целым числом от 1 до %1"
+
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:35
+#, kde-format
+msgid "Virtual desktop %1 is already named \"%2\""
+msgstr "Виртуальный рабочий стол %1 уже называется «%2»"
+
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:43
+#, kde-format
+msgid "Unable to rename virtual desktop: %1"
+msgstr "Не удалось переименовать виртуальный рабочий стол: %1"
+
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:46
+#, kde-format
+msgid "Virtual desktop %1 renamed to \"%2\""
+msgstr "Виртуальный рабочий стол %1 переименован в «%2»"
+
+#: tools/virtualdesktop/setvirtualdesktopnametool.cpp:58
+#, kde-format
+msgid "Set Virtual Desktop Name"
+msgstr "Переименование виртуального рабочего стола"
+
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:33
+#, kde-format
+msgid "Virtual desktop %1 (%2) is already the current one"
+msgstr "Виртуальный рабочий стол %1 (%2) уже является текущим"
+
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:41
+#, kde-format
+msgid "Unable to switch virtual desktop: %1"
+msgstr "Не удалось сменить виртуальный рабочий стол: %1"
+
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:44
+#, kde-format
+msgid "Switched to virtual desktop %1 (%2)"
+msgstr "Выполнен переход на виртуальный рабочий стол %1 (%2)"
+
+#: tools/virtualdesktop/switchvirtualdesktoptool.cpp:56
+#, kde-format
+msgid "Switch Virtual Desktop"
+msgstr "Смена виртуального рабочего стола"
+
+#: tools/virtualdesktop/virtualdesktopcounttool.cpp:23
+#, kde-format
+msgid "Virtual Desktop Count"
+msgstr "Число виртуальных рабочих столов"
+
+#: tools/wallpaper/wallpapergettool.cpp:27
+#, kde-format
+msgid "Get Wallpaper"
+msgstr "Текущие обои"
+
+#: tools/wallpaper/wallpapergettool.cpp:52
+#, kde-format
+msgid "Unable to call Plasma wallpaper: %1"
+msgstr "Не удалось вызвать метод wallpaper оболочки Plasma: %1"
+
+#: tools/wallpaper/wallpapergettool.cpp:57
+#, kde-format
+msgid "No wallpaper found for screen %1"
+msgstr "Для экрана %1 обои не найдены"
+
+#: tools/wallpaper/wallpaperlisttool.cpp:70
+#, kde-format
+msgid "List Wallpapers"
+msgstr "Список обоев"
+
+#: tools/wallpaper/wallpapersettool.cpp:26
+#, kde-format
+msgid "Set Wallpaper"
+msgstr "Смена обоев"
+
+#: tools/wallpaper/wallpapersettool.cpp:47
+#, kde-format
+msgid "Argument image must be a non-empty string"
+msgstr "Аргумент image должен быть непустой строкой"
+
+#: tools/wallpaper/wallpapersettool.cpp:52
+#, kde-format
+msgid "Argument image must be an absolute path or a URL"
+msgstr "Аргумент image должен быть абсолютным путём или URL-адресом"
+
+#: tools/wallpaper/wallpapersettool.cpp:69
+#, kde-format
+msgid "Unable to call Plasma setWallpaper: %1"
+msgstr "Не удалось вызвать метод setWallpaper оболочки Plasma: %1"
+
+#: tools/wallpaper/wallpapersettool.cpp:72
+#, kde-format
+msgid "Wallpaper of screen %1 set to %2"
+msgstr "Обои экрана %1 изменены на %2"
+
+#: tools/windowmanager/showdesktoptool.cpp:24
+#, kde-format
+msgid "Show Desktop"
+msgstr "Показ рабочего стола"
+
+#: tools/windowmanager/showdesktoptool.cpp:40
+#, kde-format
+msgid "Argument show must be a boolean"
+msgstr "Аргумент show должен быть логическим значением"
+
+#: tools/windowmanager/showdesktoptool.cpp:50
+#, kde-format
+msgid "Unable to call KWin showDesktop: %1"
+msgstr "Не удалось вызвать метод showDesktop KWin: %1"
+
+#: tools/windowmanager/showdesktoptool.cpp:53
+#, kde-format
+msgid "Desktop shown"
+msgstr "Рабочий стол показан"
+
+#: tools/windowmanager/showdesktoptool.cpp:53
+#, kde-format
+msgid "Windows restored"
+msgstr "Окна восстановлены"
+
+#: tools/windowmanager/windowactivatetool.cpp:23
+#, kde-format
+msgid "Activate Window"
+msgstr ""
+
+#: tools/windowmanager/windowactivatetool.cpp:38
+#: tools/windowmanager/windowclosetool.cpp:42
+#: tools/windowmanager/windowgetinfotool.cpp:42
+#, fuzzy, kde-format
+#| msgid "Argument show must be a boolean"
+msgid "Argument window must be a window id"
+msgstr "Аргумент show должен быть логическим значением"
+
+#: tools/windowmanager/windowactivatetool.cpp:46
+#: tools/windowmanager/windowclosetool.cpp:55
+#: tools/windowmanager/windowlisttool.cpp:37
+#, fuzzy, kde-format
+#| msgid "Unable to list KWin effects: %1"
+msgid "Unable to list windows: %1"
+msgstr "Не удалось получить список эффектов KWin: %1"
+
+#: tools/windowmanager/windowactivatetool.cpp:52
+#: tools/windowmanager/windowclosetool.cpp:61
+#: tools/windowmanager/windowgetinfotool.cpp:56
+#, kde-format
+msgid "No window found with id %1"
+msgstr ""
+
+#: tools/windowmanager/windowactivatetool.cpp:59
+#, fuzzy, kde-format
+#| msgid "Unable to start \"%1\": %2"
+msgid "Unable to activate window \"%1\": %2"
+msgstr "Не удалось запустить «%1»: %2"
+
+#: tools/windowmanager/windowactivatetool.cpp:62
+#, kde-format
+msgid "Window \"%1\" activated"
+msgstr ""
+
+#: tools/windowmanager/windowclosetool.cpp:23
+#, kde-format
+msgid "Close Window"
+msgstr ""
+
+#: tools/windowmanager/windowclosetool.cpp:47
+#, fuzzy, kde-format
+#| msgid "Argument image must be a non-empty string"
+msgid "Argument title must be a non-empty string"
+msgstr "Аргумент image должен быть непустой строкой"
+
+#: tools/windowmanager/windowclosetool.cpp:66
+#, kde-format
+msgid "Title does not match: the window is now named \"%1\""
+msgstr ""
+
+#: tools/windowmanager/windowclosetool.cpp:73
+#, fuzzy, kde-format
+#| msgid "Unable to start \"%1\": %2"
+msgid "Unable to close window \"%1\": %2"
+msgstr "Не удалось запустить «%1»: %2"
+
+#: tools/windowmanager/windowclosetool.cpp:76
+#, kde-format
+msgid "Window \"%1\" asked to close"
+msgstr ""
+
+#: tools/windowmanager/windowgetinfotool.cpp:27
+#, kde-format
+msgid "Get Window Information"
+msgstr ""
+
+#: tools/windowmanager/windowgetinfotool.cpp:51
+#, fuzzy, kde-format
+#| msgid "Unable to set activity description: %1"
+msgid "Unable to get window information: %1"
+msgstr "Не удалось задать описание комнаты: %1"
+
+#: tools/windowmanager/windowlisttool.cpp:23
+#, fuzzy, kde-format
+#| msgid "List KWin Effects"
+msgid "List Windows"
+msgstr "Список эффектов KWin"

@@ -1,13 +1,13 @@
 # Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the workspace-mcp-server package.
 #
-# SPDX-FileCopyrightText: 2026 Freek de Kruijf <freekdekruijf@kde.nl>
+# SPDX-FileCopyrightText: 2026-2027 Freek de Kruijf <freekdekruijf@kde.nl>
 msgid ""
 msgstr ""
 "Project-Id-Version: workspace-mcp-server\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:16+0000\n"
-"PO-Revision-Date: 2026-12-29 15:03+0100\n"
+"POT-Creation-Date: 2027-01-02 01:03+0000\n"
+"PO-Revision-Date: 2027-01-01 23:40+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -20,7 +20,7 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Freek de Kruijf - 2026"
+msgstr "Freek de Kruijf - 2026 - 2027"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -33,8 +33,9 @@ msgid "KDE Workspace MCP Server"
 msgstr "KDE-werkruimte MCP-server"
 
 #: apps/main.cpp:40
-#, kde-format
-msgid "Copyright © 2026 Laurent Montel"
+#, fuzzy, kde-format
+#| msgid "Copyright © 2026 Laurent Montel"
+msgid "Copyright © 2026-2027 Laurent Montel"
 msgstr "Copyright © 2026 Laurent Montel"
 
 #: apps/main.cpp:41

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:16+0000\n"
+"POT-Creation-Date: 2027-01-02 01:03+0000\n"
 "PO-Revision-Date: 2026-12-27 18:46\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -34,8 +34,9 @@ msgid "KDE Workspace MCP Server"
 msgstr "KDE 工作区 MCP 服务器"
 
 #: apps/main.cpp:40
-#, kde-format
-msgid "Copyright © 2026 Laurent Montel"
+#, fuzzy, kde-format
+#| msgid "Copyright © 2026 Laurent Montel"
+msgid "Copyright © 2026-2027 Laurent Montel"
 msgstr "Copyright © 2026 Laurent Montel"
 
 #: apps/main.cpp:41
